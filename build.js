@@ -123,6 +123,8 @@ function convTable(p) {
 // ---------- extra reference blocks (RJ45, USB-C, THHN, AWG configs) ----------
 const apps = load('applications.json');
 const ref = load('reference-tables.json');
+const coax = load('coax-tables.json');
+const COAX_SLUGS = ['rg6-vs-rg59', 'rg58-vs-lmr-400', '50-ohm-vs-75-ohm-coax'];
 const tbl = (head, rows) => table(head, rows.map((r) => r.map((c) => c)));
 const WC = { O: '#f60', G: '#090', B: '#06c', N: '#741' };
 const T568 = { A: ['wG', 'G', 'wO', 'B', 'wB', 'O', 'wN', 'N'], B: ['wO', 'O', 'wG', 'B', 'wB', 'G', 'wN', 'N'] };
@@ -192,7 +194,15 @@ function configBlock(p) {
   if (!p.configs) return '';
   return `<h2 id="uses">${esc(p.short)} Appliance &amp; Conductor Configurations</h2>\n${tbl(['Configuration', 'Cable Type', 'Typical US Household &amp; Solar Uses', 'Breaker'], p.configs.map((r) => r.map(esc)))}\n<p><small>"/2" = 2 insulated conductors + bare ground; "/3" = 3 insulated conductors + ground (needed for 120/240V loads like dryers and ranges). Confirm with the appliance nameplate and NEC 110.3(B).</small></p>`;
 }
+function coaxBlocks() {
+  return `<h2 id="coax-specs">Side-by-Side Spec Comparison (RG6 vs. RG59 vs. RG11 vs. RG58)</h2>
+${tbl(coax.spec_head, coax.spec.map((r) => [`<b>${r[0]}</b>`, ...r.slice(1)]))}
+<h2 id="signal-loss">Signal Loss (Attenuation per 100 ft) Table</h2>
+${tbl(coax.loss_head, coax.loss)}
+<p><small>${esc(coax.loss_note)}</small></p>`;
+}
 function extraBlocks(p) {
+  if (COAX_SLUGS.includes(p.slug)) return coaxBlocks();
   if (RJ45_SLUGS.includes(p.slug)) return rj45Blocks(p);
   if (p.slug === 'usb-c-24-pin') return usbcBlocks();
   if (['thhn-vs-thwn-2', 'thhn', 'thwn-2', 'xhhw-2'].includes(p.slug)) return thhnBlocks(p);
@@ -224,6 +234,8 @@ function page({ p, c, pageUrl, body, isHome }) {
 <title>${esc(c.title)}</title>
 <meta name="description" content="${esc(c.description)}">
 <meta name="geo.region" content="US">
+<link rel="icon" href="${BASE}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="${BASE}favicon.ico" sizes="48x48">
 <link rel="canonical" href="${pageUrl}">
 <link rel="alternate" hreflang="en-US" href="${pageUrl}">
 <script type="application/ld+json">${jsonld(p, c, pageUrl)}</script>
@@ -307,4 +319,5 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   [BASE, ...all.map(url)].map((u) => `<url><loc>${u}</loc><lastmod>${BUILD_DATE}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
 write('.nojekyll', '');
+for (const f of ['favicon.svg', 'favicon.ico']) fs.copyFileSync(path.join(__dirname, 'static', f), path.join(DIST, f));
 console.log(`Built ${all.length + 1} pages for ${BASE} on ${BUILD_DATE}`);

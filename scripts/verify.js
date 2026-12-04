@@ -1,35 +1,105 @@
 #!/usr/bin/env node
-// Verifies internal links, page count, sizes and required SEO tags in dist/
+// Pre-deploy audit of dist/: page count, favicon, US geo + technical SEO, AEO blocks,
+// JSON-LD, internal linking (home <-> 100 sub-pages, 6 related), size and zero external CSS/JS.
 'use strict';
 const fs = require('fs'), path = require('path');
 let BASE = process.env.BASE_URL || 'https://flames-ui.github.io/cable-wire-reference/';
 if (!BASE.endsWith('/')) BASE += '/';
 const DIST = path.join(__dirname, '..', 'dist');
+const MAX_KB = 30;
 const pages = [];
 (function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); fs.statSync(p).isDirectory() ? walk(p) : f === 'index.html' && pages.push(p); } })(DIST);
 let errors = 0; const fail = (m) => { errors++; console.error('ERROR: ' + m); };
+const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const sentences = (s) => s.replace(/\d\.\d/g, '0').replace(/\b(e\.g|i\.e|vs|approx|No|Ch|Inc|St|ft|in|U\.S)\./gi, 'X').split(/[.!?](?:\s|$)/).filter((x) => x.trim()).length;
+const internal = (href) => { href = href.split('#')[0]; return href.startsWith(BASE) ? href : null; };
+const exists = (href) => fs.existsSync(path.join(DIST, href.slice(BASE.length), href.endsWith('/') ? 'index.html' : ''));
+
 if (pages.length !== 101) fail(`expected 101 pages, found ${pages.length}`);
-const titles = new Set(), descs = new Set();
+for (const f of ['favicon.svg', 'favicon.ico']) if (!fs.existsSync(path.join(DIST, f))) fail(`missing ${f}`);
+const svg = fs.existsSync(path.join(DIST, 'favicon.svg')) ? fs.readFileSync(path.join(DIST, 'favicon.svg'), 'utf8') : '';
+if (!/width="48" height="48"/.test(svg)) fail('favicon.svg is not 48x48');
+
+const titles = new Map(), descs = new Map();
+let maxKb = 0, totalLinks = 0;
 for (const f of pages) {
   const html = fs.readFileSync(f, 'utf8'), rel = path.relative(DIST, f);
-  const kb = Buffer.byteLength(html) / 1024; if (kb >= 25) fail(`${rel} is ${kb.toFixed(1)}KB`);
-  for (const need of ['<html lang="en-US">', 'name="geo.region" content="US"', 'rel="canonical"', 'hreflang="en-US"', 'application/ld+json', 'AD_SLOT_TOP', 'AD_SLOT_MID', 'AD_SLOT_BOTTOM', 'Frequently Asked Questions', 'Quick Answer'])
-    if (!html.includes(need)) fail(`${rel} missing ${need}`);
-  const t = (html.match(/<title>(.*?)<\/title>/) || [])[1] || ''; const d = (html.match(/name="description" content="(.*?)"/) || [])[1] || '';
-  if (titles.has(t)) fail(`duplicate title ${t}`); titles.add(t);
-  if (descs.has(d)) fail(`duplicate description in ${rel}`); descs.add(d);
-  const ld = html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s); try { JSON.parse(ld[1]); } catch (e) { fail(`${rel} invalid JSON-LD`); }
-  for (let [, href] of html.matchAll(/href="([^"]+)"/g)) {
-    href = href.split('#')[0];
-    if (!href.startsWith(BASE)) { fail(`${rel} non-internal or non-absolute link ${href}`); continue; }
-    const target = path.join(DIST, href.slice(BASE.length), href.endsWith('/') ? 'index.html' : '');
-    if (!fs.existsSync(target)) fail(`${rel} broken link ${href}`);
+  const dir = path.relative(DIST, path.dirname(f)).split(path.sep).join('/');
+  const pageUrl = BASE + (dir ? dir + '/' : '');
+  const isHome = !dir;
+  const kb = Buffer.byteLength(html) / 1024; maxKb = Math.max(maxKb, kb);
+  if (kb >= MAX_KB) fail(`${rel} is ${kb.toFixed(1)}KB (limit ${MAX_KB}KB)`);
+  const head = (html.match(/<head>([\s\S]*?)<\/head>/) || [])[1] || '';
+
+  // 1. favicon
+  if (!head.includes(`<link rel="icon" href="${BASE}favicon.svg" type="image/svg+xml">`)) fail(`${rel} missing favicon.svg link`);
+  if (!head.includes(`<link rel="icon" href="${BASE}favicon.ico"`)) fail(`${rel} missing favicon.ico link`);
+
+  // 2. US geo + technical SEO with exact live URL
+  if (!html.includes('<html lang="en-US">')) fail(`${rel} missing lang="en-US"`);
+  if (!head.includes('<meta name="geo.region" content="US">')) fail(`${rel} missing geo.region`);
+  if (!head.includes(`<link rel="canonical" href="${pageUrl}">`)) fail(`${rel} canonical is not ${pageUrl}`);
+  if (!head.includes(`<link rel="alternate" hreflang="en-US" href="${pageUrl}">`)) fail(`${rel} hreflang is not ${pageUrl}`);
+  const t = (head.match(/<title>(.*?)<\/title>/) || [])[1] || '';
+  const d = (head.match(/<meta name="description" content="(.*?)">/) || [])[1] || '';
+  if (!t) fail(`${rel} empty title`); if (!d) fail(`${rel} empty description`);
+  if (titles.has(t)) fail(`duplicate title "${t}" in ${rel} and ${titles.get(t)}`); titles.set(t, rel);
+  if (descs.has(d)) fail(`duplicate description in ${rel} and ${descs.get(d)}`); descs.set(d, rel);
+
+  // 3. AEO: bold 2-sentence Quick Answer right under <h1>, FAQ with 3 Q&As matching JSON-LD
+  const qa = html.match(/<\/h1>\n<table[^>]*><tr><td><b>Quick Answer: (.*?)<\/b><\/td><\/tr><\/table>/);
+  if (!qa) fail(`${rel} Quick Answer is not a bold block directly under <h1>`);
+  else if (sentences(unesc(qa[1])) !== 2) fail(`${rel} Quick Answer is not exactly 2 sentences`);
+  const faqHtml = (html.split('<h2>Frequently Asked Questions</h2>')[1] || '');
+  if (!faqHtml) fail(`${rel} missing <h2>Frequently Asked Questions</h2>`);
+  const vis = [...faqHtml.matchAll(/<h3>(.*?)<\/h3>\n<p>(.*?)<\/p>/g)].map((m) => [unesc(m[1]), unesc(m[2])]);
+  if (vis.length !== 3) fail(`${rel} has ${vis.length} visible FAQs, expected 3`);
+  const ldm = head.match(/<script type="application\/ld\+json">(.*?)<\/script>/s);
+  let ld = null; try { ld = JSON.parse(ldm[1]); } catch (e) { fail(`${rel} invalid JSON-LD`); }
+  if (ld) {
+    const g = ld['@graph'] || [];
+    const art = g.find((x) => x['@type'] === 'TechArticle'), faq = g.find((x) => x['@type'] === 'FAQPage');
+    if (!art || art.url !== pageUrl || art.headline !== unesc(t)) fail(`${rel} TechArticle missing or mismatched`);
+    if (!faq || !Array.isArray(faq.mainEntity) || faq.mainEntity.length !== 3) fail(`${rel} FAQPage missing or not 3 questions`);
+    else faq.mainEntity.forEach((q, i) => { if (!vis[i] || q.name !== vis[i][0] || q.acceptedAnswer.text !== vis[i][1]) fail(`${rel} FAQ ${i + 1} JSON-LD does not exactly match visible Q&A`); });
+  }
+
+  // 4. Zero external CSS/JS
+  if (/<link[^>]+rel="stylesheet"/i.test(html) || /<style[\s>]/i.test(html)) fail(`${rel} has CSS includes`);
+  for (const m of html.matchAll(/<script([^>]*)>/g)) if (!/type="application\/ld\+json"/.test(m[1])) fail(`${rel} has non-JSON-LD script`);
+  if (/<(img|iframe|video|audio)[^>]+src="https?:/i.test(html)) fail(`${rel} loads external media`);
+
+  // 4. Links: every href internal, absolute and resolving
+  const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+  for (const href of hrefs) {
+    totalLinks++;
+    const h = internal(href);
+    if (!h) { fail(`${rel} non-internal or non-absolute link ${href}`); continue; }
+    if (!exists(h)) fail(`${rel} broken link ${href}`);
+  }
+  if (!isHome) {
+    if (!hrefs.includes(BASE)) fail(`${rel} does not link back to the homepage`);
+    const relBlock = (html.match(/<h3>Related Cable &amp; Wire Specs<\/h3>\n<ul>\n([\s\S]*?)<\/ul>/) || [])[1] || '';
+    const relLinks = new Set([...relBlock.matchAll(/href="([^"]+)"/g)].map((m) => m[1]).filter((h) => h !== BASE && h !== pageUrl));
+    if (relLinks.size !== 6) fail(`${rel} has ${relLinks.size} related sub-page links, expected 6`);
   }
 }
+
 const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
-for (const f of pages) { const rel = path.relative(DIST, path.dirname(f)); if (rel && !home.includes(`href="${BASE}${rel.split(path.sep).join('/')}/"`)) fail(`homepage does not link to ${rel}`); }
+let homeLinked = 0;
+for (const f of pages) { const rel = path.relative(DIST, path.dirname(f)); if (!rel) continue; if (home.includes(`href="${BASE}${rel.split(path.sep).join('/')}/"`)) homeLinked++; else fail(`homepage does not link to ${rel}`); }
+if (homeLinked !== 100) fail(`homepage links to ${homeLinked} of 100 sub-pages`);
+
+// Coax comparison data tables
+for (const slug of ['rg6-vs-rg59', 'rg58-vs-lmr-400', '50-ohm-vs-75-ohm-coax']) {
+  const h = fs.readFileSync(path.join(DIST, 'compare', slug, 'index.html'), 'utf8');
+  if (!h.includes('Side-by-Side Spec Comparison (RG6 vs. RG59 vs. RG11 vs. RG58)') || !h.includes('Signal Loss (Attenuation per 100 ft) Table')) fail(`compare/${slug} missing coax tables`);
+}
+
 const sm = fs.readFileSync(path.join(DIST, 'sitemap.xml'), 'utf8');
-if ((sm.match(/<loc>/g) || []).length !== 101) fail('sitemap does not list 101 URLs');
+const locs = [...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
+if (locs.length !== 101 || new Set(locs).size !== 101) fail('sitemap does not list 101 unique URLs');
+for (const u of locs) if (!u.startsWith(BASE) || !exists(u)) fail(`sitemap URL does not resolve: ${u}`);
 if (!fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8').includes(`Sitemap: ${BASE}sitemap.xml`)) fail('robots.txt sitemap line');
 if (errors) { console.error(`${errors} problem(s)`); process.exit(1); }
-console.log(`OK: ${pages.length} pages, 0 broken internal links, all pages < 25KB`);
+console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS`);

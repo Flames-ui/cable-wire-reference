@@ -1,0 +1,17 @@
+{
+  "spec_head": ["Spec", "RG6", "RG59", "RG11", "RG58"],
+  "spec": [
+    ["Center Conductor Gauge", "18 AWG", "20 AWG", "14 AWG", "20 AWG"],
+    ["Impedance", "75 Ohms", "75 Ohms", "75 Ohms", "50 Ohms (same as LMR-400)"],
+    ["Frequency Range", "Above 50 MHz", "Below 50 MHz", "Above 50 MHz (long runs to 1 GHz+)", "50 Ohm RF systems; keep runs short above 400 MHz"],
+    ["Best Use Cases", "Broadband Internet, Cable/Satellite TV", "Short-run Analog CCTV &amp; Composite Video", "Long outdoor/buried runs", "RF/Wi-Fi antennas &amp; Two-Way Radio"]
+  ],
+  "loss_head": ["Frequency", "RG6", "RG59", "RG11", "RG58"],
+  "loss": [
+    ["50 MHz", "-1.7 dB", "-2.4 dB", "-1.0 dB", "-4.1 dB"],
+    ["100 MHz", "-2.3 dB", "-3.4 dB", "-1.5 dB", "-4.8 dB"],
+    ["400 MHz", "-4.8 dB", "-7.0 dB", "-3.5 dB", "-11.8 dB"],
+    ["900 MHz", "-8.0 dB", "-11.0 dB", "-5.2 dB", "Not rated"]
+  ],
+  "loss_note": "Typical attenuation per 100 ft (30.5 m); lower is better. RG11 and RG58 values follow the Davis RF published attenuation chart, which does not list RG58 at 900 MHz. Loss varies by manufacturer, dielectric and shield, so confirm the exact part's spec sheet."
+}
