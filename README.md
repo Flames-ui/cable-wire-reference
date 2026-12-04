@@ -2,7 +2,7 @@
 
 A blazing-fast, zero-design, pure-HTML reference directory: 1 master cheat sheet + 100 programmatic pages covering AWG/mm² wire gauges, connector pinouts, NEC/UL cable codes and "X vs Y" comparisons.
 
-**Live:** https://flames-ui.github.io/cable-wire-reference/
+**Live:** https://wirechartusa.github.io/
 
 - No CSS, no web fonts, no client-side JavaScript (only JSON-LD).
 - Every page: `lang="en-US"`, geo.region US, canonical + hreflang, unique title/description, Quick Answer, 150-word overview, 3 FAQs, TechArticle + FAQPage JSON-LD, 6 related links, 3 ad slots.
