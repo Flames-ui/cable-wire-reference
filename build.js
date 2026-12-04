@@ -259,8 +259,10 @@ var els=[].slice.call(document.querySelectorAll('[data-ad]'));
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);load(x.target);}});},{rootMargin:'300px 0px'});els.forEach(function(el){io.observe(el);});}else{els.forEach(load);}})();
 </script>`;
 const YEAR = BUILD_DATE.slice(0, 4);
+const FEED = [];
 function page({ p, c, pageUrl, body, isHome }) {
   const title = `${c.title} | ${SITE}`;
+  FEED.push({ title: c.title, description: c.description, url: pageUrl, category: p.category || p.type || (isHome ? 'Home' : '') });
   return `<!DOCTYPE html>
 <html lang="en-US">
 <head>
@@ -284,6 +286,7 @@ function page({ p, c, pageUrl, body, isHome }) {
 <meta property="og:image:alt" content="${SITE} logo: free US wiring reference charts">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="${BASE}og-image.png">
+<link rel="alternate" type="application/rss+xml" title="${esc(SITE)} RSS" href="${BASE}feed.xml">
 <link rel="canonical" href="${pageUrl}">
 <link rel="alternate" hreflang="en-US" href="${pageUrl}">
 <script type="application/ld+json">${jsonld(p, { ...c, title }, pageUrl, isHome)}</script>
@@ -368,7 +371,19 @@ write('index.html', home());
 for (const p of all) write(p.path + 'index.html', subpage(p));
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
   [BASE, ...all.map(url)].map((u) => `<url><loc>${u}</loc><lastmod>${BUILD_DATE}</lastmod></url>`).join('\n') + '\n</urlset>\n');
-write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
+// RSS 2.0 feed of every page (Google accepts RSS 2.0 as a sitemap; WebSub hub for instant pings)
+const PUB = new Date().toUTCString();
+const xesc = (t) => esc(String(t || '').replace(/&(amp|lt|gt|quot|#39|nbsp|Omega|micro|deg|times|plusmn|ndash|mdash);/g, (m, e) => ({ amp: '&', lt: '<', gt: '>', quot: '"', '#39': "'", nbsp: ' ', Omega: 'Ω', micro: 'µ', deg: '°', times: '×', plusmn: '±', ndash: '–', mdash: '—' })[e]));
+const home0 = FEED.find((f) => f.url === BASE);
+write('feed.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n<channel>\n` +
+  `<title>${xesc(SITE)}</title>\n<link>${BASE}</link>\n<description>${xesc(home0 ? home0.description : SITE)}</description>\n<language>en-us</language>\n` +
+  `<lastBuildDate>${PUB}</lastBuildDate>\n<pubDate>${PUB}</pubDate>\n<ttl>1440</ttl>\n` +
+  `<atom:link href="${BASE}feed.xml" rel="self" type="application/rss+xml"/>\n<atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>\n` +
+  `<image><url>${BASE}apple-touch-icon.png</url><title>${xesc(SITE)}</title><link>${BASE}</link></image>\n` +
+  FEED.map((f) => `<item><title>${xesc(f.title)}</title><link>${f.url}</link><guid isPermaLink="true">${f.url}</guid>` +
+    (f.category ? `<category>${xesc(f.category)}</category>` : '') + `<description>${xesc(f.description)}</description><pubDate>${PUB}</pubDate></item>`).join('\n') +
+  `\n</channel>\n</rss>\n`);
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\nSitemap: ${BASE}feed.xml\n`);
 write('.nojekyll', '');
 for (const f of fs.readdirSync(path.join(__dirname, 'static'))) fs.copyFileSync(path.join(__dirname, 'static', f), path.join(DIST, f));
 console.log(`Built ${all.length + 1} pages for ${BASE} on ${BUILD_DATE}`);

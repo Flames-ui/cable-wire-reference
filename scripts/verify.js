@@ -127,5 +127,9 @@ const locs = [...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 if (locs.length !== 101 || new Set(locs).size !== 101) fail('sitemap does not list 101 unique URLs');
 for (const u of locs) if (!u.startsWith(BASE) || !exists(u)) fail(`sitemap URL does not resolve: ${u}`);
 if (!fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8').includes(`Sitemap: ${BASE}sitemap.xml`)) fail('robots.txt sitemap line');
+const rss = fs.readFileSync(path.join(DIST, 'feed.xml'), 'utf8');
+const rlinks = [...rss.matchAll(/<item><title>[^<]*<\/title><link>([^<]+)<\/link>/g)].map((m) => m[1]);
+if (rlinks.length !== 101 || new Set(rlinks).size !== 101) fail('feed.xml does not list 101 unique items');
+for (const u of rlinks) if (!locs.includes(u)) fail(`feed item not in sitemap: ${u}`);
 if (errors) { console.error(`${errors} problem(s)`); process.exit(1); }
 console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS (ads lazy-loaded near viewport) | bookmark/share + #ad-top/#ad-mid/#ad-bottom on all | wire logo + og:image on all | brand ${SITE} | subscribe form ${SUB ? 'ON' : 'OFF (no endpoint yet)'}`);
