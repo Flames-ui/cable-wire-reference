@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Pre-deploy audit of dist/: page count, favicon, US geo + technical SEO, AEO blocks,
-// JSON-LD, internal linking (home <-> 100 sub-pages, 6 related), size and zero external CSS/JS outside ad slots.
+// JSON-LD, internal linking (home <-> 100 sub-pages, 6 related), size and zero external CSS/JS (ads lazy-loaded near viewport).
 'use strict';
 const fs = require('fs'), path = require('path');
 let BASE = process.env.BASE_URL || 'https://flames-ui.github.io/cable-wire-reference/';
@@ -83,8 +83,9 @@ for (const f of pages) {
   if (html.indexOf('Bookmark Reference') > html.indexOf('<h1>')) fail(`${rel} utility bar is not above the content`);
   const pos = (k) => html.indexOf(k);
   for (const id of ['ad-top', 'ad-mid', 'ad-bottom']) if (html.split(`id="${id}"`).length !== 2) fail(`${rel} must have exactly one #${id}`);
-  if (!html.includes('<div align="center" id="ad-top" style="min-height:100px; margin:10px 0;">\n<!-- AD_CODE_START -->') || !html.includes('<div id="container-65f235406828826e1dde5d5ff74b450c"></div>')) fail(`${rel} #ad-top is not the native banner slot`);
-  if (!/id="ad-mid"[^>]*>\n<!-- AD_CODE_START -->\n<script>\n  atOptions[\s\S]*?bicea\.org\/22\/317badf1f9fdc80321195acefcf10a9c/.test(html)) fail(`${rel} #ad-mid is missing the 300x250 banner`);
+  if (!html.includes('<div align="center" id="ad-top" data-ad="native"')) fail(`${rel} #ad-top is not the native banner slot`);
+  if (!html.includes('id="ad-mid" data-ad="banner"') || !html.includes('id="ad-bottom" data-ad="banner"')) fail(`${rel} #ad-mid/#ad-bottom are not 300x250 banner slots`);
+  if (!html.includes("N='65f235406828826e1dde5d5ff74b450c'") || !html.includes("K='317badf1f9fdc80321195acefcf10a9c'") || !html.includes('IntersectionObserver')) fail(`${rel} lazy ad loader missing`);
   if (!(pos('Quick Answer:') < pos('id="ad-top"') && pos('id="ad-top"') < pos('<h2>Overview</h2>') && pos('<h2>Overview</h2>') < pos('id="ad-mid"') && pos('id="ad-mid"') < pos('<h2>Frequently Asked Questions</h2>') && pos('<h2>Frequently Asked Questions</h2>') < pos('id="ad-bottom"') && pos('id="ad-bottom"') < pos('<hr>\n<p><small>&copy;'))) fail(`${rel} ad slots are out of order`);
   if (!isHome && pos('id="ad-bottom"') > pos('Related Cable &amp; Wire Specs')) fail(`${rel} #ad-bottom is not above Related links`);
   if (SUB) { if (!html.includes('id="subscribe-form"') || !html.includes(SUB) || pos('id="subscribe-box"') < pos('id="ad-bottom"')) fail(`${rel} subscribe form missing or misplaced`); }
@@ -127,4 +128,4 @@ if (locs.length !== 101 || new Set(locs).size !== 101) fail('sitemap does not li
 for (const u of locs) if (!u.startsWith(BASE) || !exists(u)) fail(`sitemap URL does not resolve: ${u}`);
 if (!fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8').includes(`Sitemap: ${BASE}sitemap.xml`)) fail('robots.txt sitemap line');
 if (errors) { console.error(`${errors} problem(s)`); process.exit(1); }
-console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS outside ad slots | bookmark/share + #ad-top/#ad-mid/#ad-bottom on all | wire logo + og:image on all | brand ${SITE} | subscribe form ${SUB ? 'ON' : 'OFF (no endpoint yet)'}`);
+console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS (ads lazy-loaded near viewport) | bookmark/share + #ad-top/#ad-mid/#ad-bottom on all | wire logo + og:image on all | brand ${SITE} | subscribe form ${SUB ? 'ON' : 'OFF (no endpoint yet)'}`);
