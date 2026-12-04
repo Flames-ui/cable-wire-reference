@@ -67,7 +67,27 @@
      "a": "The metal conductor diameter of 4/0 AWG wire is 0.46 inches (11.684 mm). The actual outer diameter of the overall cable will be larger depending on the thickness of the insulation jacket."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "4/0-4/0-4/0-2/0 AL SER",
+    "Aluminum SER",
+    "200A dwelling service or main feeder (NEC 310.12)",
+    "200A"
+   ],
+   [
+    "4/0 Cu THHN/THWN-2",
+    "Copper in conduit",
+    "230A feeder at 75C; large commercial feeders",
+    "225A"
+   ],
+   [
+    "4/0 welding / battery cable",
+    "Fine-strand copper",
+    "Off-grid solar inverter battery leads, 3,000-4,000W inverters",
+    "Fuse/class T"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -137,7 +157,27 @@
      "a": "The physical diameter of a solid 3/0 AWG conductor is 0.4096 inches, which is equivalent to 10.405 millimeters. Note that stranded versions of this cable will have a slightly larger outer diameter to accommodate the spaces between individual copper strands."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "3/0 Cu THWN-2",
+    "Copper in conduit",
+    "225A dwelling service (NEC 310.12)",
+    "225A"
+   ],
+   [
+    "3/0 AL SER / XHHW-2",
+    "Aluminum",
+    "175A dwelling service or feeder (NEC 310.12)",
+    "175A"
+   ],
+   [
+    "3/0 battery cable",
+    "Fine-strand copper",
+    "Inverter and battery bank interconnects",
+    "Fuse"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -207,7 +247,27 @@
      "a": "For standard installations utilizing equipment with 75C terminations, 2/0 AWG copper wire requires a 175-amp breaker. If the terminations are rated for only 60C, you must restrict the circuit breaker size to 125 amps."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "2/0 Cu THWN-2",
+    "Copper in conduit",
+    "200A dwelling service (NEC 310.12)",
+    "200A"
+   ],
+   [
+    "2/0-2/0-2/0-1 AL SER",
+    "Aluminum SER",
+    "150A service or subpanel feeder (NEC 310.12)",
+    "150A"
+   ],
+   [
+    "2/0 welding cable",
+    "Fine-strand copper",
+    "Welding leads, solar battery cables",
+    "-"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -277,7 +337,27 @@
      "a": "For standard residential building applications, you must use a 150-amp breaker when using 1/0 AWG copper wire with 75 degrees Celsius terminations. If the terminations or equipment lugs are rated for only 60 degrees Celsius, you are limited to a 125-amp breaker."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "1/0 Cu THWN-2",
+    "Copper in conduit",
+    "175A dwelling service (NEC 310.12); 150A feeder at 75C",
+    "150A"
+   ],
+   [
+    "1/0-1/0-1/0-2 AL SER",
+    "Aluminum SER",
+    "125A dwelling service (NEC 310.12); 100-125A subpanel",
+    "125A"
+   ],
+   [
+    "1/0 battery cable",
+    "Fine-strand copper",
+    "RV and off-grid battery banks, 2,000W inverters",
+    "Fuse"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -347,7 +427,21 @@
      "a": "The bare conductor diameter of 1 AWG wire is exactly 0.2893 inches (7.348 mm). The overall diameter will be larger depending on the thickness of the specific insulation jacket used."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "1 AWG Cu THWN-2",
+    "Copper in conduit",
+    "150A dwelling service (NEC 310.12); 130A feeder at 75C",
+    "125A"
+   ],
+   [
+    "1-1-1-3 AL SER",
+    "Aluminum SER",
+    "100A to 110A service or subpanel feeder",
+    "100A"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -417,7 +511,27 @@
      "a": "The bare conductor diameter of 2 AWG wire is 0.2576 inches (6.544 mm). The total outer diameter will be slightly larger depending on the thickness of the insulation jacket used."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "2 AWG Cu THWN-2",
+    "Copper in conduit",
+    "125A dwelling service (NEC 310.12); 115A at 75C",
+    "110A"
+   ],
+   [
+    "2-2-2-4 AL SER",
+    "Aluminum SER",
+    "100A dwelling service (NEC 310.12); 90A subpanel feeder",
+    "90-100A"
+   ],
+   [
+    "2/3 NM-B Cu",
+    "Copper NM-B",
+    "95A at 60C: 90A subpanel, large heat strips",
+    "90A"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -487,7 +601,21 @@
      "a": "A 3 AWG wire has an overall conductor diameter of 0.2294 inches (5.827 mm). This size corresponds to a cross-sectional area of 52635 circular mils (26.67 square millimeters)."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "3 AWG Cu THWN-2",
+    "Copper in conduit",
+    "100A subpanel or detached garage feeder (100A at 75C)",
+    "100A"
+   ],
+   [
+    "3 AWG AL XHHW-2",
+    "Aluminum",
+    "75A feeder at 75C",
+    "70A"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -557,7 +685,27 @@
      "a": "The actual conductor diameter of 4 AWG wire is 0.2043 inches (5.189 mm). This physical size corresponds to a cross sectional area of 21.151 square millimeters or 41741 circular mils."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "4 AWG Cu THWN-2",
+    "Copper in conduit",
+    "100A dwelling service (NEC 310.12); 80A circuit for 64A EV charger",
+    "80A"
+   ],
+   [
+    "4/3 NM-B Cu",
+    "Copper NM-B",
+    "70A at 60C: 60-70A subpanel, electric furnace",
+    "70A"
+   ],
+   [
+    "4 AWG AL",
+    "Aluminum",
+    "65A at 75C; 60A subpanel feeder",
+    "60A"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -627,7 +775,33 @@
      "a": "You will typically use a 50-amp breaker for 60-degree Celsius rated terminations or a 60-amp breaker for 75-degree Celsius rated terminations. This allows you to safely supply high-draw appliances like electric ranges or a 48-amp EV charger."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "6/2 with ground NM-B",
+    "Copper NM-B",
+    "Hot tub/spa, 50A welder, large A/C condenser",
+    "50A"
+   ],
+   [
+    "6/3 with ground NM-B",
+    "Copper NM-B",
+    "50A range, NEMA 14-50 EV or RV outlet, 50A subpanel",
+    "50A"
+   ],
+   [
+    "6 AWG Cu THWN-2",
+    "Copper in conduit",
+    "60A circuit for 48A EV charger, 60A subpanel (65A at 75C)",
+    "60A"
+   ],
+   [
+    "6 AWG PV wire",
+    "Copper PV/USE-2",
+    "Solar inverter output and combiner home runs",
+    "Per NEC 690"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -697,7 +871,33 @@
      "a": "Yes, you can use 8 AWG copper wire for a 50 amp circuit provided that the terminations on both the breaker and the appliance are rated for 75 degrees Celsius. If either termination is only rated for 60 degrees Celsius, you must limit the circuit to 40 amps or step up to a larger 6 AWG wire."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "8/2 with ground NM-B",
+    "Copper NM-B",
+    "Heat pump or A/C condenser to 40A, 32A EV charger",
+    "40A"
+   ],
+   [
+    "8/3 with ground NM-B",
+    "Copper NM-B",
+    "Electric range or cooktop to 40A, double wall oven, 40A subpanel",
+    "40A"
+   ],
+   [
+    "8 AWG Cu THWN-2",
+    "Copper in conduit",
+    "50A circuit at 75C (EV, welder, condenser)",
+    "50A"
+   ],
+   [
+    "8 AWG bare Cu",
+    "Grounding electrode",
+    "Minimum GEC to ground rods (NEC 250.66)",
+    "-"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -767,7 +967,33 @@
      "a": "A 10 AWG wire circuit is designed to power dedicated 30-amp appliances. Typical applications include electric clothes dryers, 30-amp RV TT-30 receptacles, electric water heaters, and smaller central air conditioning units."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "10/2 with ground NM-B",
+    "Copper NM-B",
+    "Electric water heater, window/room A/C units up to 30A, 240V baseboard heat",
+    "30A"
+   ],
+   [
+    "10/3 with ground NM-B",
+    "Copper NM-B",
+    "30A electric dryer (NEMA 14-30), single wall oven, cooktop to 30A",
+    "30A"
+   ],
+   [
+    "10 AWG PV wire / USE-2",
+    "Copper",
+    "Residential solar PV module strings and string home runs",
+    "Per NEC 690"
+   ],
+   [
+    "10/2 UF-B",
+    "Copper UF-B",
+    "30A RV pedestal (TT-30), outdoor 240V well pump",
+    "30A"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -837,7 +1063,33 @@
      "a": "Yes, 12 AWG wire is the standard size used for 20-amp branch circuits. It is commonly used for kitchen, bathroom, laundry, and garage receptacle outlets."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "12/2 with ground NM-B",
+    "Copper NM-B",
+    "Kitchen countertop, bathroom, laundry and garage receptacles; dishwasher, disposal, microwave",
+    "20A"
+   ],
+   [
+    "12/3 with ground NM-B",
+    "Copper NM-B",
+    "Kitchen multiwire branch circuit, 20A 3-way runs, 240V baseboard heaters to 3,840W",
+    "20A"
+   ],
+   [
+    "12/2 UF-B",
+    "Copper UF-B",
+    "Outdoor receptacles, post lights, shed circuits",
+    "20A"
+   ],
+   [
+    "12 AWG PV wire",
+    "Copper",
+    "Solar PV module jumpers and short string runs",
+    "Per NEC 690"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -907,7 +1159,27 @@
      "a": "While the NEC limits it to a 15-amp breaker for standard branch circuits, its raw ampacity varies by temperature rating. It is rated for 15 amps at 60 degrees Celsius, 20 amps at 75 degrees Celsius, and 25 amps at 90 degrees Celsius."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "14/2 with ground NM-B",
+    "Copper NM-B",
+    "General lighting and bedroom/living room receptacles, bath fans",
+    "15A"
+   ],
+   [
+    "14/3 with ground NM-B",
+    "Copper NM-B",
+    "3-way switches, fan/light separate switching, smoke alarm interconnect",
+    "15A"
+   ],
+   [
+    "14 AWG THHN",
+    "Copper in conduit",
+    "15A lighting circuits in EMT; control wiring",
+    "15A"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -977,7 +1249,27 @@
      "a": "Common applications for 16 AWG wire include low-voltage landscape lighting, lamp cords, speaker wire, and automotive accessory circuits. It is also widely used for consumer extension cords rated for up to 13 amps."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "16/3 SJOOW / SJTW",
+    "Flexible cord",
+    "Extension cords up to 13A, tools, outdoor cords",
+    "13A cord"
+   ],
+   [
+    "16/2 low-voltage",
+    "Landscape cable",
+    "12V landscape lighting runs up to ~100 ft",
+    "Transformer"
+   ],
+   [
+    "16 AWG speaker wire",
+    "Zip cord",
+    "Home theater speakers, runs to ~50 ft",
+    "-"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -1047,7 +1339,33 @@
      "a": "The nominal diameter of a solid 18 AWG wire is 0.0403 inches, which is equivalent to 1.024 mm. In cross-sectional area, it measures 1,624 circular mils or 0.823 square mm."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "18/2 SPT-1 / SPT-2",
+    "Lamp cord",
+    "Table and floor lamps, small appliances",
+    "10A cord"
+   ],
+   [
+    "18/5 or 18/8 thermostat",
+    "Solid copper",
+    "24V HVAC thermostat wiring (R, C, W, Y, G)",
+    "Class 2"
+   ],
+   [
+    "18/2 or 18/4 FPLR",
+    "Fire alarm / security",
+    "Smoke detectors, security panels, doorbells",
+    "Class 2/3"
+   ],
+   [
+    "18/3 SVT",
+    "Appliance cord",
+    "Fans, small appliances, computer cords",
+    "10A cord"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -1109,7 +1427,27 @@
      "a": "Common applications for 20 AWG wire include automotive signal wiring, low-voltage alarm and security cables, thermostat wiring, and hook-up wire for electronics. It is also widely used for powering low-wattage LED strip light leads."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "20/2 bell wire",
+    "Solid copper",
+    "Doorbells and chimes (16-24V transformer)",
+    "Class 2"
+   ],
+   [
+    "20 AWG UL 1007 hook-up",
+    "Stranded copper",
+    "Electronics, Arduino/Raspberry Pi projects, LED wiring",
+    "-"
+   ],
+   [
+    "20 AWG automotive",
+    "GPT/TXL",
+    "Sensor and signal circuits, low-current accessories",
+    "Fuse"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -1171,7 +1509,27 @@
      "a": "There is no standard National Electrical Code circuit breaker size for 22 AWG wire because it is not recognized as a building-wire size. Instead, it must be protected by a Class 2 power-limited source or fused directly to the specific connected device."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "22/4 alarm cable",
+    "Stranded copper",
+    "Security keypads and sensors, access control",
+    "Class 2"
+   ],
+   [
+    "22 AWG solid hook-up",
+    "Solid copper",
+    "Breadboard jumpers, prototyping, panel wiring",
+    "-"
+   ],
+   [
+    "22/2 shielded",
+    "Instrument cable",
+    "Thermostats, sensors, low-voltage controls",
+    "Class 2"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -1233,7 +1591,27 @@
      "a": "No, 24 AWG is not an approved National Electrical Code building-wire size for branch circuits. It must be connected to a Class 2 power-limited source or fused directly to the specific low-current device to ensure safety."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "24 AWG 4-pair Cat5e/Cat6",
+    "UTP solid",
+    "Ethernet horizontal runs to 100 m (328 ft), PoE",
+    "Class 2 PoE"
+   ],
+   [
+    "24/4 station wire",
+    "Telephone",
+    "Landline phone jacks (RJ11/RJ14)",
+    "-"
+   ],
+   [
+    "24 AWG hook-up",
+    "UL 1061/1007",
+    "Low-current signals, ribbon and harness wiring",
+    "-"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -1295,7 +1673,27 @@
      "a": "You cannot use a standard building breaker for 26 AWG wire because it is not an NEC-recognized size for branch circuit wiring. Instead, you must protect the circuit by fusing it directly to the connected device or powering it via a Class 2 power-limited source."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "26 AWG Cat6 patch",
+    "Stranded UTP",
+    "Slim patch cords in racks and patch panels",
+    "PoE limited"
+   ],
+   [
+    "26 AWG telephone",
+    "Station wire",
+    "Phone cords and line cords",
+    "-"
+   ],
+   [
+    "26 AWG signal wire",
+    "Hook-up",
+    "USB data pairs, small sensors",
+    "-"
+   ]
+  ]
  },
  {
   "type": "awg",
@@ -1357,7 +1755,27 @@
      "a": "No, 28 AWG is not a standard National Electrical Code building-wire size and cannot be protected by a standard residential breaker. For safe operation, you must fuse it directly to the specific electronic device or power it using a Class 2 power-limited source."
     }
    ]
-  }
+  },
+  "configs": [
+   [
+    "28 AWG slim patch",
+    "Stranded UTP",
+    "Ultra-thin Cat6 patch cords (short lengths per TIA-568.2-D)",
+    "PoE limited"
+   ],
+   [
+    "28 AWG ribbon cable",
+    "IDC ribbon",
+    "0.05 in pitch ribbon for PC and electronics",
+    "-"
+   ],
+   [
+    "28 AWG USB data",
+    "Shielded pair",
+    "USB D+/D- data pairs",
+    "-"
+   ]
+  ]
  },
  {
   "type": "metric",

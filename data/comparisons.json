@@ -62,8 +62,8 @@
      "a": "The construction is the same, but THWN-2 adds a 90°C wet rating. Most products are dual-rated THHN/THWN-2."
     },
     {
-     "q": "Do THHN and THWN-2 have the same ampacity?",
-     "a": "Yes. Both use the same NEC Table 310.16 columns, typically limited to 75°C by terminations."
+     "q": "Can THWN-2 use the 90C ampacity column?",
+     "a": "THWN-2 lets you start derating and ambient temperature calculations from the 90C column in NEC 310.16, even in wet conduit. Final circuit ampacity is still limited to 75C unless breaker lugs and equipment terminations are also rated 90C."
     }
    ]
   }

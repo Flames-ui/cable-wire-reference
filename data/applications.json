@@ -1,0 +1,65 @@
+{
+ "note": "NM-B indoor dry, UF-B wet/burial; copper, 60C ampacity (NEC 334.80, 340.80). /2 = 2 wires + ground, /3 = 3 wires + ground.",
+ "rows": [
+  {
+   "cable": "14/2 with ground",
+   "awg": "14",
+   "breaker": "15A",
+   "uses": "Lighting, bedroom and living room outlets, bath fans"
+  },
+  {
+   "cable": "14/3 with ground",
+   "awg": "14",
+   "breaker": "15A",
+   "uses": "3-way switches, fan/light, smoke alarm interconnect"
+  },
+  {
+   "cable": "12/2 with ground",
+   "awg": "12",
+   "breaker": "20A",
+   "uses": "Kitchen, bath, laundry, garage outlets; dishwasher, microwave"
+  },
+  {
+   "cable": "12/3 with ground",
+   "awg": "12",
+   "breaker": "20A",
+   "uses": "Kitchen MWBC, 20A 3-way, 240V baseboard heat"
+  },
+  {
+   "cable": "10/2 with ground",
+   "awg": "10",
+   "breaker": "30A",
+   "uses": "Water heater, room A/C to 30A, baseboard heat, RV TT-30"
+  },
+  {
+   "cable": "10/3 with ground",
+   "awg": "10",
+   "breaker": "30A",
+   "uses": "30A dryer (14-30), wall oven, cooktop"
+  },
+  {
+   "cable": "8/2 with ground",
+   "awg": "8",
+   "breaker": "40A",
+   "uses": "A/C or heat pump to 40A, 32A EV charger"
+  },
+  {
+   "cable": "8/3 with ground",
+   "awg": "8",
+   "breaker": "40A",
+   "uses": "40A range or cooktop, double oven, 40A subpanel"
+  },
+  {
+   "cable": "6/2 with ground",
+   "awg": "6",
+   "breaker": "50A (55A NM-B)",
+   "uses": "Hot tub, 50A welder, large A/C, 40A EV charger"
+  },
+  {
+   "cable": "6/3 with ground",
+   "awg": "6",
+   "breaker": "50A (55A NM-B)",
+   "uses": "50A range, NEMA 14-50 EV/RV outlet, 50A subpanel"
+  }
+ ]
+}

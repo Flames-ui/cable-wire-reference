@@ -12,6 +12,14 @@ A blazing-fast, zero-design, pure-HTML reference directory: 1 master cheat sheet
 
 Homepage and every AWG/metric page combine solid vs stranded dimensions (NEC Ch. 9 Table 8 + calculated 7/19/37-strand), NEC 310.16 copper vs aluminum ampacity (60C NM-B/UF-B, 75C THWN/XHHW/SER, 90C THHN/THWN-2/XHHW-2) and bidirectional AWG/kcmil (MCM) to mm2 conversion up to 1000 kcmil. Every other page links to these tables.
 
+## Extra reference blocks
+
+- RJ45 pages (T568A/B, crossover, Cat5e/6/6a, T568A vs B): inline SVG diagrams, Bell/USOC pair mapping, PoE Mode A/B pins and 802.3af/at/bt wattage, Cisco rollover and T1/E1 (RJ48C) pinouts.
+- USB-C page: inline SVG, symmetrical A1-A12 / B12-B1 table, receptacle vs plug (VCONN), wire colors and CC resistor rules.
+- THHN / THWN-2 / XHHW-2 pages: letter legend, dry/damp/wet temperature table, NEC 310.16 derating vs 75C termination rule.
+- AWG pages: appliance and cable configuration list (e.g. 10/2 vs 10/3). Homepage: Applications by Wire Size (Romex) table.
+- Data: data/applications.json, data/reference-tables.json.
+
 ## Structure
 
 ```

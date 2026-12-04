@@ -23,7 +23,8 @@ const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</
 const url = (p) => BASE + (p.path || '');
 const link = (p, label) => `<a href="${url(p)}">${esc(label || p.name)}</a>`;
 const amp = (v) => (v == null ? 'N/A' : v + 'A');
-const td = (cells, th) => '<tr>' + cells.map((c) => `<${th ? 'th' : 'td'}>${c}</${th ? 'th' : 'td'}>`).join('') + '</tr>';
+// HTML5 optional end tags (</td>, </th>, </tr>) omitted to stay under 25KB
+const td = (cells, th) => '<tr>' + cells.map((c) => `<${th ? 'th' : 'td'}>${c}`).join('');
 const table = (head, rows) => `<table border="1" cellpadding="5" cellspacing="0">\n${td(head, true)}\n${rows.map((r) => td(r)).join('\n')}\n</table>`;
 const kv = (pairs) => table(['Spec', 'Value'], pairs.map(([a, b]) => [esc(a), esc(b)]));
 
@@ -69,7 +70,7 @@ function specs(p) {
       ['Recommended breaker size', esc(p.breaker)],
       ['Common US applications', esc(p.apps)],
     );
-    return `<h2>${esc(p.short)} Wire Specifications</h2>\n${table(['Property', 'Value'], rows)}\n<p><small>Ampacity per NEC Table 310.16 (not more than 3 current-carrying conductors, 30&deg;C/86&deg;F ambient). Diameter and resistance above are for solid annealed copper at 20&deg;C. Final sizing depends on terminations (NEC 110.14(C)), derating, and your local AHJ.</small></p>\n${strandTable(p)}\n${cuAlTable(p)}\n${convTable(p)}`;
+    return `<h2>${esc(p.short)} Wire Specifications</h2>\n${table(['Property', 'Value'], rows)}\n<p><small>Ampacity per NEC Table 310.16 (not more than 3 current-carrying conductors, 30&deg;C/86&deg;F ambient). Diameter and resistance above are for solid annealed copper at 20&deg;C. Final sizing depends on terminations (NEC 110.14(C)), derating, and your local AHJ.</small></p>\n${strandTable(p)}\n${cuAlTable(p)}\n${configBlock(p)}\n${convTable(p)}`;
   }
   if (p.type === 'pinout') {
     let h = `<h2>${esc(p.name.replace(/ Pinout.*$/, ''))} Pinout Table</h2>\n` + table(['Pin', 'Wire Color (US)', 'Signal', 'Voltage / Current', 'Wiring Notes'], p.rows.map((r) => [esc(r.pin), esc(r.color), esc(r.signal), esc(r.volt), esc(r.notes)]));
@@ -119,6 +120,88 @@ function convTable(p) {
   return `<h2 id="conversion">${esc(p.short)} Metric / AWG Conversion</h2>\n` + table(['Conversion', 'Value'], rows) + `\n<p><small>Full bidirectional AWG, kcmil (MCM) and mm&sup2; chart from 28 AWG to 1000 kcmil: <a href="${BASE}#master">Master Wire Table</a>.</small></p>`;
 }
 
+// ---------- extra reference blocks (RJ45, USB-C, THHN, AWG configs) ----------
+const apps = load('applications.json');
+const ref = load('reference-tables.json');
+const tbl = (head, rows) => table(head, rows.map((r) => r.map((c) => c)));
+const WC = { O: '#f60', G: '#090', B: '#06c', N: '#741' };
+const T568 = { A: ['wG', 'G', 'wO', 'B', 'wB', 'O', 'wN', 'N'], B: ['wO', 'O', 'wG', 'B', 'wB', 'G', 'wN', 'N'] };
+function plug(std, x) {
+  let s = `<g transform="translate(${x})"><text x="90" y="12" text-anchor="middle">T568${std}</text><rect x="5" y="18" width="170" height="92" fill="none" stroke="#000"/><rect x="60" y="110" width="60" height="10"/>`;
+  T568[std].forEach((w, i) => {
+    const px = 15 + i * 20, col = WC[w.slice(-1)];
+    s += w[0] === 'w' ? `<rect x="${px}" y="26" width="14" height="70" fill="#fff" stroke="${col}"/><rect x="${px + 5}" y="26" width="4" height="70" fill="${col}"/>` : `<rect x="${px}" y="26" width="14" height="70" fill="${col}"/>`;
+    s += `<text x="${px + 7}" y="106" text-anchor="middle">${i + 1}</text>`;
+  });
+  return s + '</g>';
+}
+function rj45Svg(stds, label) {
+  const w = stds.length * 190;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="140" viewBox="0 0 ${w} 140" role="img" aria-label="${label}" font-family="Arial" font-size="11"><title>${label}</title>${stds.map((s, i) => plug(s, i * 190)).join('')}<text x="${w / 2}" y="135" text-anchor="middle" font-size="9">Contacts up, clip facing down, cable toward you; pin 1 on the left</text></svg>`;
+}
+function usbcSvg() {
+  const top = ref.usbc_sym.map((r) => [r[0], r[1]]), bot = ref.usbc_sym.map((r) => [r[3], r[2]]).reverse().reverse();
+  let s = `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150" role="img" aria-label="USB-C 24-pin receptacle pinout diagram" font-family="Arial" font-size="7" text-anchor="middle"><title>USB-C 24-pin receptacle pinout, A1-A12 top row, B12-B1 bottom row</title><rect x="10" y="30" width="440" height="90" rx="45" fill="none" stroke="#000" stroke-width="2"/><rect x="40" y="68" width="380" height="14" fill="#ccc"/>`;
+  for (let i = 0; i < 12; i++) {
+    const x = 52 + i * 32;
+    s += `<rect x="${x - 6}" y="52" width="12" height="16" fill="#c90"/><text x="${x}" y="48">${top[i][0]}</text><text x="${x}" y="22">${top[i][1]}</text>`;
+    s += `<rect x="${x - 6}" y="82" width="12" height="16" fill="#c90"/><text x="${x}" y="108">${bot[i][0]}</text><text x="${x}" y="134">${bot[i][1]}</text>`;
+  }
+  return s + '<text x="230" y="147" font-size="8">Receptacle face view (looking into the port)</text></svg>';
+}
+const RJ45_SLUGS = ['rj45-t568a', 'rj45-t568b', 'rj45-crossover', 'cat5e', 'cat6', 'cat6a', 't568a-vs-t568b'];
+function rj45Blocks(p) {
+  const svg = p.slug === 'rj45-t568a' ? rj45Svg(['A'], 'RJ45 T568A pinout diagram') : p.slug === 'rj45-crossover' ? rj45Svg(['A', 'B'], 'RJ45 crossover cable diagram, T568A to T568B') : p.slug === 't568a-vs-t568b' ? rj45Svg(['A', 'B'], 'T568A vs T568B pinout diagram') : rj45Svg(['B'], 'RJ45 T568B pinout diagram');
+  return `<h2 id="diagram">${p.slug === 'rj45-crossover' ? 'Crossover' : p.slug.includes('568a') && p.type === 'pinout' ? 'T568A' : p.slug === 't568a-vs-t568b' ? 'T568A vs T568B' : 'T568B'} Pinout Diagram</h2>\n${svg}
+<h2 id="pairs">Pair Number Mapping (Bell / USOC Color Legend)</h2>
+${tbl(['Pair', 'Color', 'Tip / Ring Wires', 'USOC Pins', 'T568B Pins', 'T568A Pins'], ref.rj45_pairs)}
+<p><small>White-striped wire is the tip (+), solid color is the ring (-). Pair 1 (blue) always sits on center pins 4-5.</small></p>
+<h2 id="poe">PoE (Power over Ethernet) Pins &amp; Wattage</h2>
+${tbl(['Mode', 'Positive Pins', 'Negative Pins', 'Notes'], ref.poe_modes)}
+${tbl(['Standard', 'Power at Switch (PSE)', 'Power at Device (PD)', 'Pairs', 'Voltage', 'Typical Devices'], ref.poe_levels)}
+<p><small>Devices must accept either polarity and either mode. Use solid copper 24-23 AWG cable (not CCA) for PoE++, and keep runs within 100 m (328 ft).</small></p>
+<h2 id="rollover">Rolled / Cisco Console (Rollover) Pinout</h2>
+${tbl(['End 1 Pin', 'End 2 Pin', 'Console Signal (End 1)', 'Wire Color End 1 / End 2 (T568B)'], ref.rollover)}
+<p><small>Pins 1-8 are reversed to 8-1. Used with an RJ45-to-DB9 adapter to configure Cisco and other network gear over RS-232.</small></p>
+<h2 id="t1">T1 / E1 (RJ48C) Pinout</h2>
+${tbl(['Pin', 'Signal', 'T568B Color', 'T1 Crossover To'], ref.t1)}
+<p><small>T1/E1 uses only pins 1, 2, 4 and 5. A T1 crossover swaps 1-4 and 2-5.</small></p>`;
+}
+function usbcBlocks() {
+  return `<h2 id="diagram">USB-C 24-Pin Diagram</h2>\n${usbcSvg()}
+<h2 id="symmetric">Symmetrical 24-Pin Receptacle Table (A1-A12 vs B12-B1)</h2>
+${tbl(['Pin A', 'Signal', 'Signal', 'Pin B'], ref.usbc_sym)}
+<p><small>Each A pin sits directly opposite its B partner, so the plug works in either orientation.</small></p>
+<h2 id="plug">Receptacle vs Plug Differences</h2>
+${tbl(['Pin(s)', 'Receptacle', 'Plug / Cable', 'Why It Matters'], ref.usbc_plug)}
+<h2 id="colors">USB-C Wire Color Code</h2>
+${tbl(['Signal', 'Typical Wire Color', 'Function'], ref.usbc_colors)}
+<p><small>Colors for VBUS, GND, D+ and D- follow USB convention; CC and VCONN colors vary by manufacturer. SuperSpeed pairs are usually individually shielded micro-coax.</small></p>
+<h2 id="resistors">CC Pull-Up / Pull-Down Resistor Cheat Sheet</h2>
+${tbl(['Cable / Device', 'Resistor', 'Effect'], ref.usbc_cc)}`;
+}
+function thhnBlocks(p) {
+  let h = `<h2 id="letters">What the Letters Stand For</h2>\n${tbl(['Letter', 'Meaning', 'What It Means on the Wire'], ref.thhn_letters)}`;
+  if (p.slug === 'thhn-vs-thwn-2' || p.slug === 'thhn' || p.slug === 'thwn-2') h += `\n<h2 id="temps">Temperature &amp; Location Comparison</h2>\n${tbl(['Type', 'Dry', 'Damp', 'Wet', 'Notes'], ref.thhn_temps)}`;
+  if (p.slug === 'thhn-vs-thwn-2' || p.slug === 'thwn-2') h += `\n<h2 id="derating">NEC 310.16 Derating &amp; Termination Rule</h2>
+<p>THWN-2 lets electricians start derating and ambient temperature correction from the <b>90&deg;C column</b> of NEC Table 310.16, even inside wet conduit. Final circuit ampacity is still limited to the <b>75&deg;C column</b> (or 60&deg;C for most equipment 100A and below and 14-1 AWG, per NEC 110.14(C)) unless the breaker lugs and equipment terminations are also rated 90&deg;C.</p>
+${tbl(['Example: 4 current-carrying 10 AWG Cu THWN-2 in wet conduit', 'Value'], [['90&deg;C column ampacity', '40A'], ['80% adjustment for 4-6 conductors (310.15(C)(1))', '40A x 0.80 = 32A'], ['75&deg;C termination limit', '35A'], ['Usable ampacity (lower of the two)', '32A'], ['Max breaker (240.4(D))', '30A']])}`;
+  return h;
+}
+function configBlock(p) {
+  if (!p.configs) return '';
+  return `<h2 id="uses">${esc(p.short)} Appliance &amp; Conductor Configurations</h2>\n${tbl(['Configuration', 'Cable Type', 'Typical US Household &amp; Solar Uses', 'Breaker'], p.configs.map((r) => r.map(esc)))}\n<p><small>"/2" = 2 insulated conductors + bare ground; "/3" = 3 insulated conductors + ground (needed for 120/240V loads like dryers and ranges). Confirm with the appliance nameplate and NEC 110.3(B).</small></p>`;
+}
+function extraBlocks(p) {
+  if (RJ45_SLUGS.includes(p.slug)) return rj45Blocks(p);
+  if (p.slug === 'usb-c-24-pin') return usbcBlocks();
+  if (['thhn-vs-thwn-2', 'thhn', 'thwn-2', 'xhhw-2'].includes(p.slug)) return thhnBlocks(p);
+  return '';
+}
+function appsTable() {
+  return `<h2 id="applications">Applications by Wire Size (NM-B / UF-B Romex)</h2>\n${tbl(['Cable', 'Breaker', 'What It Powers'], apps.rows.map((r) => [`<a href="${BASE}awg/${r.awg}-awg-wire-specs/">${r.cable}</a>`, r.breaker, esc(r.uses)]))}\n<p><small>${esc(apps.note)}</small></p>`;
+}
+
 // ---------- page shell ----------
 function jsonld(p, c, pageUrl) {
   return JSON.stringify({
@@ -162,7 +245,7 @@ ${isHome ? '' : `<p><small>Master wire tables: <a href="${BASE}#master">Solid/St
 function subpage(p) {
   const c = p.content;
   if (!c) throw new Error('Missing content for ' + p.path);
-  const body = `<h2>Overview</h2>\n<p>${esc(c.overview)}</p>\n${specs(p)}\n<!-- AD_SLOT_MID --><div id="ad-mid" style="min-height:250px;"></div>`;
+  const body = `<h2>Overview</h2>\n<p>${esc(c.overview)}</p>\n${specs(p)}\n${extraBlocks(p)}\n<!-- AD_SLOT_MID --><div id="ad-mid" style="min-height:250px;"></div>`;
   return page({ p, c, pageUrl: url(p), body });
 }
 
@@ -183,19 +266,21 @@ function home() {
   };
   const sec = (title, type, group) => `<h3>${title}</h3>\n<p>` + all.filter((p) => p.type === type && (!group || p.group === group)).map((p) => link(p, p.short || p.name.replace(/ (Pinout|Wiring Diagram|Cable Pinout & Specs|Coaxial Cable).*$/, ''))).join(' | ') + '</p>';
   const body = `<h2>Overview</h2>
-<p>A text-only, US-focused reference for electricians, installers and DIYers. Every table follows the NEC (NFPA 70), TIA-568 and UL standards used in the United States, with Imperial units first and metric in parentheses. Use the summary tables below for quick lookups, then click any linked page for full specs, FAQs and wiring notes.</p>
+<p>Text-only US reference for electricians and DIYers, per NEC (NFPA 70), TIA-568 and UL. Imperial first, metric in parentheses. Click any link for full specs and FAQs.</p>
 <h2 id="master">Master Wire Table: Solid/Stranded, Cu/Al Ampacity, mm&sup2; (28 AWG to 1000 kcmil)</h2>
 <p><small>Ampacity 60/75/90&deg;C per NEC 310.16 (60&deg;C = NM-B/UF-B, 75&deg;C = THWN/XHHW/SER, 90&deg;C = THHN/THWN-2/XHHW-2). Diameters per NEC Ch. 9 Table 8 (bare). 14/12/10 AWG Cu breakers max 15/20/30A.</small></p>
 ${table(['Size', 'cmil', 'mm&sup2;', 'Solid in', 'Strand n / in', 'Cu A', 'Al A', 'IEC'], conv.master.map((r) => [r.slug ? `<a href="${BASE}awg/${r.slug}/">${r.size}</a>` : r.size + ' kcmil', r.cmil.toLocaleString('en-US'), r.mm2, r.solid_in || '-', `${r.str_n}/${r.str_in}`, r.cu ? r.cu.join('/') : '-', r.al ? r.al.join('/') : '-', r.iec]))}
 <h2 id="metric">Metric mm&sup2; to AWG / kcmil</h2>
 ${table(['mm&sup2;', 'cmil', 'Nearest', 'Next larger'], conv.iec_to_awg.map((r) => { const m = gauges.find((g) => g.type === 'metric' && g.mm2 === r.mm2); return [m ? `<a href="${url(m)}">${r.mm2}</a>` : r.mm2, r.cmil.toLocaleString('en-US'), r.nearest, r.next_larger]; }))}
+${appsTable()}
 <!-- AD_SLOT_MID --><div id="ad-mid" style="min-height:250px;"></div>
 <h2>RJ45 T568A vs T568B</h2>
+<p><small>Pinout diagrams: <a href="${url(bySlug['rj45-t568b'])}#diagram">T568B</a> | <a href="${url(bySlug['rj45-t568a'])}#diagram">T568A</a> | <a href="${url(bySlug['rj45-crossover'])}#diagram">Crossover</a> | <a href="${url(bySlug['usb-c-24-pin'])}#diagram">USB-C</a></small></p>
 ${table(['Pin', 'T568A', 'T568B'], t568a.map((r, i) => [r.pin, r.color, t568b[i].color]))}
 <h2>USB Pinouts</h2>
 ${table(['Pin', 'USB 2.0 Type-A', 'Micro-B'], [['1', 'VBUS +5V (red)', 'VBUS +5V (red)'], ['2', 'D- (white)', 'D- (white)'], ['3', 'D+ (green)', 'D+ (green)'], ['4', 'GND (black)', 'ID (OTG)'], ['5', '-', 'GND (black)']])}
 <h2>Audio / Video Quick Reference</h2>
-${table(['Connector', 'Pin / Color', 'Signal'], [['XLR 3-pin', '1 / 2 / 3', 'Shield / Hot (+) / Cold (-)'], ['TRS 3.5mm', 'Tip / Ring / Sleeve', 'Left / Right / Ground'], ['TRRS CTIA', 'T / R1 / R2 / S', 'L / R / Ground / Mic'], ['RCA composite', 'Yellow / White / Red', 'Video / Left / Right'], ['RCA component', 'Green / Blue / Red', 'Y / Pb / Pr'], ['HDMI pin 18 / 19', '-', '+5V / Hot Plug Detect']])}
+${table(['Connector', 'Pin / Color', 'Signal'], [['XLR 3-pin', '1 / 2 / 3', 'Shield / Hot (+) / Cold (-)'], ['TRS 3.5mm', 'Tip / Ring / Sleeve', 'Left / Right / Ground'], ['TRRS CTIA', 'T / R1 / R2 / S', 'L / R / Ground / Mic'], ['RCA composite', 'Yellow / White / Red', 'Video / Left / Right'], ['RCA component', 'Green / Blue / Red', 'Y / Pb / Pr']])}
 <h2>US AC &amp; DC Wire Color Codes</h2>
 ${table(['System', 'Hot / Positive', 'Neutral / Negative', 'Ground'], [['120/240V AC (NEC 200.6, 250.119)', 'Black, Red (Blue)', 'White or Gray', 'Green or bare'], ['120/208V 3-phase (common practice)', 'Black, Red, Blue', 'White', 'Green'], ['277/480V 3-phase (common practice)', 'Brown, Orange, Yellow', 'Gray', 'Green'], ['DC (automotive / solar)', 'Red (+)', 'Black (-)', 'Green or bare'], ['Trailer 4-pin', 'Brown tail, Yellow L, Green R', 'White ground', '-']])}
 <h2>Coax &amp; Fiber Quick Reference</h2>

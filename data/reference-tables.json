@@ -1,0 +1,67 @@
+{
+ "rj45_pairs": [
+  ["Pair 1", "Blue", "White-Blue (tip) / Blue (ring)", "4, 5", "4, 5", "4, 5"],
+  ["Pair 2", "Orange", "White-Orange (tip) / Orange (ring)", "3, 6", "1, 2", "3, 6"],
+  ["Pair 3", "Green", "White-Green (tip) / Green (ring)", "1, 2", "3, 6", "1, 2"],
+  ["Pair 4", "Brown", "White-Brown (tip) / Brown (ring)", "7, 8", "7, 8", "7, 8"]
+ ],
+ "poe_modes": [
+  ["Mode A (Alternative A, end-span)", "1, 2 (V+)", "3, 6 (V-)", "Shared with data pairs; common in switches"],
+  ["Mode B (Alternative B, mid-span)", "4, 5 (V+)", "7, 8 (V-)", "Spare pairs on 10/100; common in injectors"],
+  ["4-pair (802.3bt)", "1, 2 + 4, 5", "3, 6 + 7, 8", "Both modes at once for 60W to 100W"]
+ ],
+ "poe_levels": [
+  ["IEEE 802.3af (PoE, Type 1)", "15.4W", "12.95W", "2-pair (A or B)", "44-57V", "VoIP phones, basic IP cameras, sensors"],
+  ["IEEE 802.3at (PoE+, Type 2)", "30W", "25.5W", "2-pair (A or B)", "50-57V", "PTZ cameras, Wi-Fi 6 access points"],
+  ["IEEE 802.3bt (PoE++, Type 3)", "60W", "51W", "2 or 4-pair", "50-57V", "Multi-radio APs, video phones, thin clients"],
+  ["IEEE 802.3bt (PoE++, Type 4)", "90W (marketed 100W)", "71.3W", "4-pair", "52-57V", "LED lighting, laptops, digital signage"]
+ ],
+ "rollover": [
+  ["1", "8", "RTS", "White-Orange / Brown"], ["2", "7", "DTR", "Orange / White-Brown"], ["3", "6", "TxD", "White-Green / Green"], ["4", "5", "GND", "Blue / White-Blue"],
+  ["5", "4", "GND", "White-Blue / Blue"], ["6", "3", "RxD", "Green / White-Green"], ["7", "2", "DSR", "White-Brown / Orange"], ["8", "1", "CTS", "Brown / White-Orange"]
+ ],
+ "t1": [
+  ["1", "R1 (Receive Ring)", "White-Orange", "4"], ["2", "T1 (Receive Tip)", "Orange", "5"], ["3", "Not used", "-", "-"],
+  ["4", "R (Transmit Ring)", "Blue", "1"], ["5", "T (Transmit Tip)", "White-Blue", "2"], ["6", "Not used", "-", "-"],
+  ["7", "Shield (optional)", "White-Brown", "-"], ["8", "Shield (optional)", "Brown", "-"]
+ ],
+ "usbc_sym": [
+  ["A1", "GND", "GND", "B12"], ["A2", "TX1+", "RX1+", "B11"], ["A3", "TX1-", "RX1-", "B10"], ["A4", "VBUS", "VBUS", "B9"],
+  ["A5", "CC1", "SBU2", "B8"], ["A6", "D1+", "D2-", "B7"], ["A7", "D1-", "D2+", "B6"], ["A8", "SBU1", "CC2", "B5"],
+  ["A9", "VBUS", "VBUS", "B4"], ["A10", "RX2-", "TX2-", "B3"], ["A11", "RX2+", "TX2+", "B2"], ["A12", "GND", "GND", "B1"]
+ ],
+ "usbc_plug": [
+  ["A6 / A7", "D+ / D-", "D+ / D- (one pair only)", "Receptacle ties A6-B6 and A7-B7 so either orientation works"],
+  ["B6 / B7", "D+ / D-", "Not present", "Plug carries a single USB 2.0 pair"],
+  ["A5", "CC1", "CC", "Single CC wire runs end to end in the cable"],
+  ["B5", "CC2", "VCONN", "5V, up to 1W, powers the e-marker chip in active and 5A cables"]
+ ],
+ "usbc_colors": [
+  ["VBUS", "Red", "Power, 5V default, up to 48V with USB PD EPR"],
+  ["GND", "Black / tin-plated drain", "Return and shield"],
+  ["D+", "Green", "USB 2.0 data"],
+  ["D-", "White", "USB 2.0 data"],
+  ["CC", "Blue", "Configuration channel: orientation, current advertisement, PD"],
+  ["VCONN", "Yellow", "e-marker power (plug pin B5)"]
+ ],
+ "usbc_cc": [
+  ["Legacy USB-A to USB-C cable", "Rp = 56 k&Omega; pull-up to VBUS on CC", "Advertises Default USB power so the phone cannot overdraw a USB-A port"],
+  ["Faulty early cables", "Rp = 10 k&Omega; pull-up", "Wrongly advertises 3A and can overload legacy ports; avoid"],
+  ["USB-C sink (phone, laptop)", "Rd = 5.1 k&Omega; pull-down on each CC", "Required for a USB-C charger to turn on VBUS"],
+  ["USB-C source current ads (to 5V)", "Rp 56k / 22k / 10k (to 5V)", "Default / 1.5A / 3.0A"]
+ ],
+ "thhn_letters": [
+  ["T", "Thermoplastic", "PVC insulation"],
+  ["HH", "High Heat", "90&deg;C (194&deg;F) in dry locations"],
+  ["H", "Heat-resistant", "75&deg;C (167&deg;F)"],
+  ["W", "Wet-rated", "Approved for wet locations, including outdoor and underground conduit"],
+  ["N", "Nylon jacket", "Outer nylon layer reduces pulling friction in conduit; treated as sacrificial during installation, except where oil/gas resistance is required"],
+  ["-2", "90&deg;C wet", "The wet rating rises from 75&deg;C to 90&deg;C"]
+ ],
+ "thhn_temps": [
+  ["THHN", "90&deg;C (194&deg;F)", "90&deg;C (194&deg;F)", "Not permitted (75&deg;C only if also marked THWN)", "Indoor raceways"],
+  ["THWN", "75&deg;C (167&deg;F)", "75&deg;C (167&deg;F)", "75&deg;C (167&deg;F)", "Wet raceways at 75&deg;C"],
+  ["THWN-2", "90&deg;C (194&deg;F)", "90&deg;C (194&deg;F)", "90&deg;C (194&deg;F)", "Outdoor, underground and wet conduit; single-rated THWN-2 can have up to ~10% thicker insulation/OD than standard THHN"],
+  ["THHN/THWN-2 (dual)", "90&deg;C (194&deg;F)", "90&deg;C (194&deg;F)", "90&deg;C (194&deg;F)", "Most wire sold in the US; one spool covers dry and wet"]
+ ]
+}
