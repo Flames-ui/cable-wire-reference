@@ -3,7 +3,7 @@
 // JSON-LD, internal linking (home <-> 100 sub-pages, 6 related), size and zero external CSS/JS (ads lazy-loaded near viewport).
 'use strict';
 const fs = require('fs'), path = require('path');
-let BASE = process.env.BASE_URL || 'https://flames-ui.github.io/cable-wire-reference/';
+let BASE = process.env.BASE_URL || 'https://wirechartusa.web.app/';
 if (!BASE.endsWith('/')) BASE += '/';
 const DIST = path.join(__dirname, '..', 'dist');
 const MAX_KB = 30;

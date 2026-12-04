@@ -27,11 +27,11 @@ jobs:
       - name: Build static HTML
         run: node build.js
         env:
-          BASE_URL: ${{ steps.pages.outputs.base_url }}/
+          BASE_URL: https://wirechartusa.web.app/
       - name: Verify links, size and SEO tags
         run: node scripts/verify.js
         env:
-          BASE_URL: ${{ steps.pages.outputs.base_url }}/
+          BASE_URL: https://wirechartusa.web.app/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

@@ -28,7 +28,7 @@ jobs:
           PROJECT_ID=$(jq -r .project_id "$RUNNER_TEMP/sa.json")
           echo "PROJECT_ID=$PROJECT_ID" >> "$GITHUB_ENV"
           echo "GOOGLE_APPLICATION_CREDENTIALS=$RUNNER_TEMP/sa.json" >> "$GITHUB_ENV"
-          echo "BASE_URL=https://$PROJECT_ID.web.app/" >> "$GITHUB_ENV"
+          echo "BASE_URL=https://wirechartusa.web.app/" >> "$GITHUB_ENV"
       - name: Build static HTML
         run: node build.js
       - name: Verify links, size and SEO tags
