@@ -4,11 +4,12 @@
 const fs = require('fs');
 const path = require('path');
 
-let BASE = process.env.BASE_URL || 'https://flames-ui.github.io/cable-wire-reference/';
+const SITE_CFG = JSON.parse(fs.readFileSync(path.join(__dirname, 'site.config.json'), 'utf8'));
+let BASE = process.env.BASE_URL || SITE_CFG.site_url;
 if (!BASE.endsWith('/')) BASE += '/';
 const BUILD_DATE = new Date().toISOString().slice(0, 10);
 const DIST = path.join(__dirname, 'dist');
-const SITE = 'Cable & Wire Reference';
+const SITE = SITE_CFG.site_name;
 
 const load = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
 const gauges = load('gauges.json');
@@ -213,43 +214,82 @@ function appsTable() {
 }
 
 // ---------- page shell ----------
-function jsonld(p, c, pageUrl) {
+function jsonld(p, c, pageUrl, isHome) {
   return JSON.stringify({
     '@context': 'https://schema.org',
     '@graph': [
       { '@type': 'TechArticle', headline: c.title, description: c.description, url: pageUrl, inLanguage: 'en-US',
         datePublished: BUILD_DATE, dateModified: BUILD_DATE, mainEntityOfPage: pageUrl,
-        author: { '@type': 'Organization', name: SITE }, publisher: { '@type': 'Organization', name: SITE },
+        author: { '@type': 'Organization', name: SITE, url: BASE }, publisher: { '@type': 'Organization', name: SITE, url: BASE },
         about: p.name, audience: { '@type': 'Audience', geographicArea: { '@type': 'Country', name: 'United States' } } },
+      ...(isHome ? [{ '@type': 'WebSite', name: SITE, url: BASE, inLanguage: 'en-US', publisher: { '@type': 'Organization', name: SITE, url: BASE } }] : []),
       { '@type': 'FAQPage', mainEntity: c.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
     ],
   }).replace(/</g, '\\u003c');
 }
+const SUBSCRIBE_URL = process.env.SUBSCRIBE_URL || SITE_CFG.subscribe_endpoint || '';
+const UTIL_BAR = `<p>
+<button type="button" onclick="bookmarkPage()">&#9733; Bookmark Reference</button>
+<button type="button" onclick="sharePage()">&#8599; Share / Copy Link</button>
+<small id="action-status"></small>
+</p>`;
+const AD_TOP = `<!-- AD_SLOT_TOP -->
+<hr>
+<div align="center" id="ad-top" style="min-height:100px; margin:10px 0;">
+<!-- PASTE ADSTERRA NATIVE BANNER CODE HERE -->
+</div>
+<hr>`;
+const AD_MID = `<!-- AD_SLOT_MID -->
+<div align="center" id="ad-mid" style="min-height:250px; margin:16px 0;">
+<!-- PASTE ADSTERRA 300x250 DISPLAY BANNER CODE HERE -->
+</div>`;
+const AD_BOTTOM = `<!-- AD_SLOT_BOTTOM -->
+<div align="center" id="ad-bottom" style="min-height:90px; margin:16px 0;">
+<!-- PASTE ADSTERRA 728x90 / 320x50 DISPLAY BANNER CODE HERE -->
+</div>`;
+const SUBSCRIBE_BOX = `<hr>
+<div align="center" id="subscribe-box">
+<p><b>Get New NEC Ampacity &amp; Pinout Updates:</b> Enter your email to receive alerts when we add new wiring tables and offline reference sheets.</p>
+<form id="subscribe-form" onsubmit="submitEmail(event)">
+<input type="email" id="sub-email" name="email" placeholder="you@example.com" required>
+<button type="submit">Subscribe</button>
+</form>
+<p><small id="sub-status"></small></p>
+</div>`;
+const SCRIPT = `<script>
+function bookmarkPage(){var m=navigator.platform.toUpperCase().indexOf('MAC')>=0;document.getElementById('action-status').textContent=' Press '+(m?'Cmd+D':'Ctrl+D')+' (or tap browser menu -> Add Bookmark) to save.';}
+function sharePage(){var s=document.getElementById('action-status');if(navigator.share){navigator.share({title:document.title,url:location.href}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){s.textContent=' Link copied to clipboard!';});}else{s.textContent=' Copy this link: '+location.href;}}
+${SUBSCRIBE_URL ? `function submitEmail(e){e.preventDefault();var i=document.getElementById('sub-email'),s=document.getElementById('sub-status');s.textContent=' Saving...';fetch('${SUBSCRIBE_URL}',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({email:i.value,source:location.href})}).then(function(){s.textContent=' Subscribed! Thanks for joining.';i.value='';}).catch(function(){s.textContent=' Error saving email. Please try again.';});}\n` : ''}</script>`;
+const YEAR = BUILD_DATE.slice(0, 4);
 function page({ p, c, pageUrl, body, isHome }) {
+  const title = `${c.title} | ${SITE}`;
   return `<!DOCTYPE html>
 <html lang="en-US">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(c.title)}</title>
+<title>${esc(title)}</title>
 <meta name="description" content="${esc(c.description)}">
 <meta name="geo.region" content="US">
 <link rel="icon" href="${BASE}favicon.svg" type="image/svg+xml">
 <link rel="icon" href="${BASE}favicon.ico" sizes="48x48">
 <link rel="canonical" href="${pageUrl}">
 <link rel="alternate" hreflang="en-US" href="${pageUrl}">
-<script type="application/ld+json">${jsonld(p, c, pageUrl)}</script>
+<script type="application/ld+json">${jsonld(p, { ...c, title }, pageUrl, isHome)}</script>
 </head>
 <body>
-${isHome ? '' : `<p><a href="${BASE}">[&larr; Back to Master Cable Cheat Sheet]</a></p>\n`}<h1>${esc(isHome ? 'Master Cable & Wire Cheat Sheet (US / NEC)' : p.name)}</h1>
+${isHome ? '' : `<p><a href="${BASE}">[&larr; Back to ${SITE} Master Cable Cheat Sheet]</a></p>\n`}${UTIL_BAR}
+<h1>${esc(isHome ? SITE + ': Master Cable & Wire Cheat Sheet (US / NEC)' : p.name)}</h1>
 <table border="1" cellpadding="8" cellspacing="0"><tr><td><b>Quick Answer: ${esc(c.quick_answer)}</b></td></tr></table>
-<!-- AD_SLOT_TOP --><div id="ad-top" style="min-height:90px;"></div>
+${AD_TOP}
 ${body}
+${AD_MID}
 <h2>Frequently Asked Questions</h2>
 ${c.faqs.map((f) => `<h3>${esc(f.q)}</h3>\n<p>${esc(f.a)}</p>`).join('\n')}
-${isHome ? '' : `<p><small>Master wire tables: <a href="${BASE}#master">Solid/Stranded + Cu/Al Ampacity</a> | <a href="${BASE}#metric">Metric &harr; AWG/MCM</a></small></p>\n<h3>Related Cable &amp; Wire Specs</h3>\n<ul>\n${related(p).map((q) => `<li>${link(q)}</li>`).join('\n')}\n</ul>\n`}<!-- AD_SLOT_BOTTOM --><div id="ad-bottom" style="min-height:90px;"></div>
-<hr>
-<p><small>${SITE} &middot; US reference based on NEC (NFPA 70), TIA/EIA and UL standards. For information only; verify with the current code adopted by your local AHJ and a licensed electrician. Updated ${BUILD_DATE}. <a href="${BASE}">Home</a></small></p>
+${AD_BOTTOM}
+${isHome ? '' : `<p><small>Master wire tables: <a href="${BASE}#master">Solid/Stranded + Cu/Al Ampacity</a> | <a href="${BASE}#metric">Metric &harr; AWG/MCM</a></small></p>\n<h3>Related Cable &amp; Wire Specs</h3>\n<ul>\n${related(p).map((q) => `<li>${link(q)}</li>`).join('\n')}\n</ul>\n`}${SUBSCRIBE_URL ? SUBSCRIBE_BOX + '\n' : ''}<hr>
+<p><small>&copy; ${YEAR} ${SITE} &middot; US reference based on NEC (NFPA 70), TIA/EIA and UL standards. For information only; verify with the current code adopted by your local AHJ and a licensed electrician. Updated ${BUILD_DATE}. <a href="${BASE}">Home</a></small></p>
+${SCRIPT}
 </body>
 </html>
 `;
@@ -257,7 +297,7 @@ ${isHome ? '' : `<p><small>Master wire tables: <a href="${BASE}#master">Solid/St
 function subpage(p) {
   const c = p.content;
   if (!c) throw new Error('Missing content for ' + p.path);
-  const body = `<h2>Overview</h2>\n<p>${esc(c.overview)}</p>\n${specs(p)}\n${extraBlocks(p)}\n<!-- AD_SLOT_MID --><div id="ad-mid" style="min-height:250px;"></div>`;
+  const body = `<h2>Overview</h2>\n<p>${esc(c.overview)}</p>\n${specs(p)}\n${extraBlocks(p)}`;
   return page({ p, c, pageUrl: url(p), body });
 }
 
@@ -285,7 +325,6 @@ ${table(['Size', 'cmil', 'mm&sup2;', 'Solid in', 'Strand n / in', 'Cu A', 'Al A'
 <h2 id="metric">Metric mm&sup2; to AWG / kcmil</h2>
 ${table(['mm&sup2;', 'cmil', 'Nearest', 'Next larger'], conv.iec_to_awg.map((r) => { const m = gauges.find((g) => g.type === 'metric' && g.mm2 === r.mm2); return [m ? `<a href="${url(m)}">${r.mm2}</a>` : r.mm2, r.cmil.toLocaleString('en-US'), r.nearest, r.next_larger]; }))}
 ${appsTable()}
-<!-- AD_SLOT_MID --><div id="ad-mid" style="min-height:250px;"></div>
 <h2>RJ45 T568A vs T568B</h2>
 <p><small>Pinout diagrams: <a href="${url(bySlug['rj45-t568b'])}#diagram">T568B</a> | <a href="${url(bySlug['rj45-t568a'])}#diagram">T568A</a> | <a href="${url(bySlug['rj45-crossover'])}#diagram">Crossover</a> | <a href="${url(bySlug['usb-c-24-pin'])}#diagram">USB-C</a></small></p>
 ${table(['Pin', 'T568A', 'T568B'], t568a.map((r, i) => [r.pin, r.color, t568b[i].color]))}

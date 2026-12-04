@@ -7,6 +7,9 @@ let BASE = process.env.BASE_URL || 'https://flames-ui.github.io/cable-wire-refer
 if (!BASE.endsWith('/')) BASE += '/';
 const DIST = path.join(__dirname, '..', 'dist');
 const MAX_KB = 30;
+const CFG = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'site.config.json'), 'utf8'));
+const SITE = CFG.site_name, YEAR = new Date().getUTCFullYear();
+const SUB = process.env.SUBSCRIBE_URL || CFG.subscribe_endpoint || '';
 const pages = [];
 (function walk(d) { for (const f of fs.readdirSync(d)) { const p = path.join(d, f); fs.statSync(p).isDirectory() ? walk(p) : f === 'index.html' && pages.push(p); } })(DIST);
 let errors = 0; const fail = (m) => { errors++; console.error('ERROR: ' + m); };
@@ -59,14 +62,31 @@ for (const f of pages) {
   if (ld) {
     const g = ld['@graph'] || [];
     const art = g.find((x) => x['@type'] === 'TechArticle'), faq = g.find((x) => x['@type'] === 'FAQPage');
-    if (!art || art.url !== pageUrl || art.headline !== unesc(t)) fail(`${rel} TechArticle missing or mismatched`);
+    if (!art || art.url !== pageUrl || art.headline !== unesc(t) || art.publisher.name !== SITE) fail(`${rel} TechArticle missing or mismatched`);
+    if (isHome && !g.find((x) => x['@type'] === 'WebSite' && x.name === SITE && x.url === BASE)) fail('homepage WebSite schema missing');
     if (!faq || !Array.isArray(faq.mainEntity) || faq.mainEntity.length !== 3) fail(`${rel} FAQPage missing or not 3 questions`);
     else faq.mainEntity.forEach((q, i) => { if (!vis[i] || q.name !== vis[i][0] || q.acceptedAnswer.text !== vis[i][1]) fail(`${rel} FAQ ${i + 1} JSON-LD does not exactly match visible Q&A`); });
   }
 
   // 4. Zero external CSS/JS
   if (/<link[^>]+rel="stylesheet"/i.test(html) || /<style[\s>]/i.test(html)) fail(`${rel} has CSS includes`);
-  for (const m of html.matchAll(/<script([^>]*)>/g)) if (!/type="application\/ld\+json"/.test(m[1])) fail(`${rel} has non-JSON-LD script`);
+  const scripts = [...html.matchAll(/<script([^>]*)>/g)].map((m) => m[1]);
+  if (scripts.some((a) => /src=/.test(a))) fail(`${rel} loads an external script`);
+  if (scripts.filter((a) => !/ld\+json/.test(a)).length !== 1 || !/<script>\n[\s\S]*<\/script>\n<\/body>/.test(html)) fail(`${rel} must have exactly one inline script at the end of <body>`);
+
+  // 5. Bookmark/Share bar, ad slots in order, subscribe box, brand
+  for (const need of ['onclick="bookmarkPage()">&#9733; Bookmark Reference</button>', 'onclick="sharePage()">&#8599; Share / Copy Link</button>', '<small id="action-status"></small>', 'function bookmarkPage()', 'function sharePage()'])
+    if (!html.includes(need)) fail(`${rel} missing bookmark/share piece: ${need}`);
+  if (html.indexOf('Bookmark Reference') > html.indexOf('<h1>')) fail(`${rel} utility bar is not above the content`);
+  const pos = (k) => html.indexOf(k);
+  for (const id of ['ad-top', 'ad-mid', 'ad-bottom']) if (html.split(`id="${id}"`).length !== 2) fail(`${rel} must have exactly one #${id}`);
+  if (!html.includes('<div align="center" id="ad-top" style="min-height:100px; margin:10px 0;">\n<!-- PASTE ADSTERRA NATIVE BANNER CODE HERE -->')) fail(`${rel} #ad-top is not the native banner slot`);
+  if (!(pos('Quick Answer:') < pos('id="ad-top"') && pos('id="ad-top"') < pos('<h2>Overview</h2>') && pos('<h2>Overview</h2>') < pos('id="ad-mid"') && pos('id="ad-mid"') < pos('<h2>Frequently Asked Questions</h2>') && pos('<h2>Frequently Asked Questions</h2>') < pos('id="ad-bottom"') && pos('id="ad-bottom"') < pos('<hr>\n<p><small>&copy;'))) fail(`${rel} ad slots are out of order`);
+  if (!isHome && pos('id="ad-bottom"') > pos('Related Cable &amp; Wire Specs')) fail(`${rel} #ad-bottom is not above Related links`);
+  if (SUB) { if (!html.includes('id="subscribe-form"') || !html.includes(SUB) || pos('id="subscribe-box"') < pos('id="ad-bottom"')) fail(`${rel} subscribe form missing or misplaced`); }
+  else if (html.includes('subscribe-form')) fail(`${rel} has a subscribe form but no endpoint is configured`);
+  if (!unesc(t).endsWith(` | ${SITE}`)) fail(`${rel} title missing "| ${SITE}" suffix`);
+  if (!html.includes(`&copy; ${YEAR} ${SITE}`)) fail(`${rel} footer missing © ${YEAR} ${SITE}`);
   if (/<(img|iframe|video|audio)[^>]+src="https?:/i.test(html)) fail(`${rel} loads external media`);
 
   // 4. Links: every href internal, absolute and resolving
@@ -86,6 +106,7 @@ for (const f of pages) {
 }
 
 const home = fs.readFileSync(path.join(DIST, 'index.html'), 'utf8');
+if (!home.includes(`<h1>${SITE}: `)) fail('homepage <h1> missing brand');
 let homeLinked = 0;
 for (const f of pages) { const rel = path.relative(DIST, path.dirname(f)); if (!rel) continue; if (home.includes(`href="${BASE}${rel.split(path.sep).join('/')}/"`)) homeLinked++; else fail(`homepage does not link to ${rel}`); }
 if (homeLinked !== 100) fail(`homepage links to ${homeLinked} of 100 sub-pages`);
@@ -102,4 +123,4 @@ if (locs.length !== 101 || new Set(locs).size !== 101) fail('sitemap does not li
 for (const u of locs) if (!u.startsWith(BASE) || !exists(u)) fail(`sitemap URL does not resolve: ${u}`);
 if (!fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8').includes(`Sitemap: ${BASE}sitemap.xml`)) fail('robots.txt sitemap line');
 if (errors) { console.error(`${errors} problem(s)`); process.exit(1); }
-console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS`);
+console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS | bookmark/share + #ad-top/#ad-mid/#ad-bottom on all | brand ${SITE} | subscribe form ${SUB ? 'ON' : 'OFF (no endpoint yet)'}`);
