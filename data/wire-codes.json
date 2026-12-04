@@ -1,0 +1,1381 @@
+[
+ {
+  "type": "cable",
+  "slug": "thhn",
+  "path": "cable/thhn/",
+  "name": "THHN Wire",
+  "group": "Building Wire",
+  "volt": "600 V",
+  "temp": "90 C dry; 75 C wet only when dual-rated THWN",
+  "cond": "Copper or aluminum, solid (14-10 AWG) or stranded",
+  "ins": "PVC insulation with nylon jacket",
+  "imp": "N/A (power conductor)",
+  "code": "UL 83; NEC 310.4 & Table 310.16; installed in raceways (EMT, PVC conduit)",
+  "extra": [
+   [
+    "Sizes",
+    "14 AWG to 1,000 kcmil"
+   ],
+   [
+    "Common colors",
+    "Black, red, blue (hot); white (neutral); green (ground)"
+   ],
+   [
+    "Oil/gas resistant",
+    "Yes when marked (MTW/gasoline and oil resistant II)"
+   ]
+  ],
+  "rel": [
+   "thwn-2",
+   "thhn-vs-thwn-2",
+   "xhhw-2",
+   "nm-b-romex",
+   "12-awg-wire-specs",
+   "copper-vs-aluminum-wire"
+  ],
+  "content": {
+   "title": "THHN Wire Specs: Voltage, Temperature Rating & NEC Uses",
+   "description": "THHN wire specs: 600V rating, 90C dry, PVC insulation with nylon jacket, copper or aluminum, UL 83. NEC uses in conduit, colors and dual THWN-2 ratings.",
+   "quick_answer": "THHN is 600 V building wire with PVC insulation and a nylon jacket, rated 90°C in dry locations. It is pulled through conduit and is almost always dual-rated THHN/THWN-2 so it can also be used in wet locations.",
+   "overview": "THHN is the workhorse single-conductor wire in US commercial and residential conduit work. The letters describe its construction: Thermoplastic insulation, High Heat resistance (90°C), and a Nylon outer jacket that slides easily through EMT, PVC and flexible conduit while resisting abrasion. It is listed under UL 83 and rated 600 V. Plain THHN is only rated for dry and damp locations, but nearly every spool sold today carries a second marking, THWN-2, which adds a 90°C wet rating. THHN comes in solid and stranded copper from 14 AWG and in sizes up to 1,000 kcmil, plus aluminum in larger feeder sizes. Because it is a single conductor without an outer jacket, it must be installed in a raceway rather than stapled to framing like NM-B cable. Its 90°C rating is mainly used as the starting point for derating; final ampacity is usually limited by 60°C or 75°C terminations.",
+   "faqs": [
+    {
+     "q": "What does THHN stand for?",
+     "a": "Thermoplastic High Heat-resistant Nylon-coated. It describes PVC insulation rated 90°C with a nylon jacket."
+    },
+    {
+     "q": "Can THHN be used outdoors?",
+     "a": "Only when it is also marked THWN or THWN-2, which most THHN is. Plain THHN is not rated for wet locations."
+    },
+    {
+     "q": "Does THHN wire need to be in conduit?",
+     "a": "Yes. THHN is a single insulated conductor and must be installed in a raceway such as EMT, PVC conduit or cable tray as permitted."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "thwn-2",
+  "path": "cable/thwn-2/",
+  "name": "THWN-2 Wire",
+  "group": "Building Wire",
+  "volt": "600 V",
+  "temp": "90 C dry and 90 C wet",
+  "cond": "Copper or aluminum, stranded",
+  "ins": "PVC insulation with nylon jacket",
+  "imp": "N/A (power conductor)",
+  "code": "UL 83; NEC 310.4; wet locations, underground conduit",
+  "extra": [
+   [
+    "Typical marking",
+    "THHN/THWN-2 dual rated"
+   ],
+   [
+    "Use",
+    "Conduit outdoors, underground raceway, service feeders"
+   ],
+   [
+    "Sunlight resistant",
+    "Black insulation when marked SR"
+   ]
+  ],
+  "rel": [
+   "thhn",
+   "thhn-vs-thwn-2",
+   "xhhw-2",
+   "uf-b-direct-burial",
+   "10-awg-wire-specs",
+   "ser-cable"
+  ],
+  "content": {
+   "title": "THWN-2 Wire Specs: Wet Rating, Voltage & NEC Applications",
+   "description": "THWN-2 wire specs: 600V, 90C wet and dry rating, PVC with nylon jacket, UL 83. Use in outdoor and underground conduit, feeders and service conductors.",
+   "quick_answer": "THWN-2 is 600 V building wire rated 90°C in both wet and dry locations, with PVC insulation and a nylon jacket. It is the standard choice for conductors in outdoor or underground conduit.",
+   "overview": "THWN-2 shares THHN's construction but carries a full 90°C rating in wet locations, which matters because the NEC treats the inside of any outdoor or underground raceway as a wet location. The W stands for water resistance and the -2 suffix means the wet rating matches the 90°C dry rating. The older THWN marking is limited to 75°C wet. In practice nearly every reel of building wire sold in the US is dual-labeled THHN/THWN-2, so electricians use the same spool in a basement EMT run and in buried PVC to a detached garage. THWN-2 is listed under UL 83, available in copper and aluminum and commonly used for service entrance conductors, feeders, pool equipment and HVAC circuits. Black insulation marked sunlight resistant can be exposed outdoors. Remember that even with a 90°C insulation rating, most breakers and lugs are rated 75°C, so size circuits from the 75°C column.",
+   "faqs": [
+    {
+     "q": "What is the difference between THWN and THWN-2?",
+     "a": "THWN is rated 75°C in wet locations, while THWN-2 is rated 90°C in both wet and dry locations."
+    },
+    {
+     "q": "Can THWN-2 be buried directly?",
+     "a": "No. THWN-2 must be in conduit when underground. For direct burial without conduit, use cable like UF-B or USE-2."
+    },
+    {
+     "q": "Is THHN the same as THWN-2?",
+     "a": "They have the same construction, and most wire is dual-rated. THWN-2 adds a 90°C wet location rating that plain THHN lacks."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "nm-b-romex",
+  "path": "cable/nm-b-romex/",
+  "name": "NM-B (Romex) Cable",
+  "group": "Building Wire",
+  "volt": "600 V",
+  "temp": "Conductors rated 90 C; ampacity limited to 60 C column (NEC 334.80); dry locations only",
+  "cond": "Solid/stranded copper (14-2 AWG); aluminum in larger sizes",
+  "ins": "PVC-insulated conductors, paper wrap, PVC outer jacket; bare ground",
+  "imp": "N/A (power conductor)",
+  "code": "UL 719; NEC Article 334; one- and two-family dwellings, interior dry locations",
+  "extra": [
+   [
+    "Jacket color code",
+    "White 14 AWG, yellow 12 AWG, orange 10 AWG, black 8-6 AWG, gray UF"
+   ],
+   [
+    "Not allowed",
+    "Wet locations, direct burial, inside conduit outdoors"
+   ],
+   [
+    "Common sizes",
+    "14/2, 12/2, 12/3, 10/3, 6/3"
+   ]
+  ],
+  "rel": [
+   "uf-b-direct-burial",
+   "nm-b-vs-uf-b",
+   "14-awg-wire-specs",
+   "12-awg-wire-specs",
+   "mc-cable",
+   "thhn"
+  ],
+  "content": {
+   "title": "NM-B Romex Wire Specs: Amps, Jacket Colors & NEC Rules",
+   "description": "NM-B (Romex) cable specs: 600V, 90C conductors limited to 60C ampacity, color-coded jackets by gauge, dry locations only, UL 719 and NEC Article 334.",
+   "quick_answer": "NM-B (often sold as Romex) is 600 V nonmetallic sheathed cable for dry indoor locations, with ampacity limited to the 60°C column under NEC 334.80. The jacket color shows the gauge: white 14 AWG, yellow 12 AWG, orange 10 AWG and black 8 or 6 AWG.",
+   "overview": "NM-B is the cable used for most branch circuit wiring in US single-family homes. Romex is Southwire's brand name, but electricians use it for any NM-B. Each cable bundles insulated hot and neutral conductors with a bare copper ground inside a PVC jacket. The conductors are rated 90°C, but NEC 334.80 limits ampacity to the 60°C column, which is why 14/2 is used on 15 A circuits, 12/2 on 20 A and 10/2 on 30 A. The color-coded jackets introduced in 2001 make the gauge easy to spot from across a room. NM-B is approved only for dry locations, so it cannot be used outdoors, underground, or inside conduit in wet areas, where UF-B or THWN-2 belongs instead. It must be supported within 12 inches of boxes and every 4.5 feet. Some local codes, including Chicago's, restrict NM-B in certain buildings, so check before you plan.",
+   "faqs": [
+    {
+     "q": "What do the colors of Romex mean?",
+     "a": "White jacket is 14 AWG, yellow is 12 AWG, orange is 10 AWG, black is 8 and 6 AWG, and gray is UF-B direct burial cable."
+    },
+    {
+     "q": "Can Romex be used outside?",
+     "a": "No. NM-B is rated only for dry locations; use UF-B or conductors rated THWN-2 in conduit outdoors."
+    },
+    {
+     "q": "How many amps is 12/2 Romex rated for?",
+     "a": "20 A. NM-B uses the 60°C column, and NEC 240.4(D) limits 12 AWG copper to 20 A overcurrent protection."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "xhhw-2",
+  "path": "cable/xhhw-2/",
+  "name": "XHHW-2 Wire",
+  "group": "Building Wire",
+  "volt": "600 V",
+  "temp": "90 C dry and wet",
+  "cond": "Copper or aluminum (AA-8000), stranded",
+  "ins": "Cross-linked polyethylene (XLPE), no jacket",
+  "imp": "N/A (power conductor)",
+  "code": "UL 44; NEC 310.4; feeders and service entrance in raceway",
+  "extra": [
+   [
+    "Advantage",
+    "Tougher, more heat- and moisture-resistant than THWN-2"
+   ],
+   [
+    "Common use",
+    "Aluminum feeders, service conductors, industrial"
+   ],
+   [
+    "Sizes",
+    "14 AWG to 1,000 kcmil"
+   ]
+  ],
+  "rel": [
+   "thwn-2",
+   "thhn",
+   "ser-cable",
+   "copper-vs-aluminum-wire",
+   "2-awg-wire-specs",
+   "0000-awg-wire-specs"
+  ],
+  "content": {
+   "title": "XHHW-2 Wire Specs: XLPE Insulation, Ratings & NEC Uses",
+   "description": "XHHW-2 wire specs: 600V, 90C wet and dry, cross-linked polyethylene (XLPE) insulation, copper or AA-8000 aluminum, UL 44. Feeder and service uses.",
+   "quick_answer": "XHHW-2 is 600 V building wire with cross-linked polyethylene (XLPE) insulation, rated 90°C in wet and dry locations. It is especially common as aluminum feeder and service entrance conductor.",
+   "overview": "XHHW-2 stands for cross-linked (X) High Heat-resistant Water-resistant insulation, with the -2 indicating a 90°C rating in both wet and dry locations. Instead of PVC and nylon, it uses a single layer of XLPE, a thermoset material that will not soften or melt like thermoplastics. That makes it tougher against heat, moisture, chemicals and abrasion and more forgiving in cold-weather pulls. XHHW-2 is listed under UL 44 and is often the insulation inside SER and other multi-conductor cables. In the field, the most common use is aluminum XHHW-2 in AA-8000 series alloy for residential and commercial feeders and services, where it offers big cost savings over copper with similar reliability when terminated correctly. Its slightly thicker insulation means conduit fill is a bit higher than THHN of the same size. As with any 90°C conductor, size the circuit from the 75°C column when terminations are rated 75°C.",
+   "faqs": [
+    {
+     "q": "What is the difference between XHHW-2 and THHN?",
+     "a": "XHHW-2 uses cross-linked polyethylene insulation rated 90°C wet and dry, while THHN uses PVC with a nylon jacket and is rated 90°C dry only unless also marked THWN-2."
+    },
+    {
+     "q": "Can XHHW-2 be used underground?",
+     "a": "Yes, in conduit, since it has a 90°C wet rating. It is not rated for direct burial without a raceway."
+    },
+    {
+     "q": "Is XHHW-2 aluminum wire safe?",
+     "a": "Yes, when it is AA-8000 series alloy and terminated on lugs rated for aluminum with proper torque and anti-oxidant compound where required."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "uf-b-direct-burial",
+  "path": "cable/uf-b-direct-burial/",
+  "name": "UF-B Direct Burial Cable",
+  "group": "Building Wire",
+  "volt": "600 V",
+  "temp": "Conductors 90 C; ampacity at 60 C (NEC 340.80); wet, dry, direct burial",
+  "cond": "Solid copper (14-10 AWG), stranded larger",
+  "ins": "Conductors embedded in solid gray PVC jacket; sunlight resistant when marked",
+  "imp": "N/A (power conductor)",
+  "code": "UL 493; NEC Article 340; burial depth per Table 300.5 (24 in direct burial; 12 in for 120 V 20 A GFCI residential)",
+  "extra": [
+   [
+    "Jacket color",
+    "Gray"
+   ],
+   [
+    "Typical use",
+    "Outbuildings, landscape lights, wells, pumps"
+   ],
+   [
+    "Not allowed",
+    "Service entrance cable, embedded in concrete"
+   ]
+  ],
+  "rel": [
+   "nm-b-romex",
+   "nm-b-vs-uf-b",
+   "thwn-2",
+   "12-awg-wire-specs",
+   "10-awg-wire-specs",
+   "mc-cable"
+  ],
+  "content": {
+   "title": "UF-B Cable Specs: Direct Burial Depth, Amps & NEC Rules",
+   "description": "UF-B direct burial cable specs: 600V, solid gray PVC jacket, wet and sunlight resistant, 60C ampacity, UL 493, NEC Article 340 and Table 300.5 depths.",
+   "quick_answer": "UF-B is 600 V underground feeder cable that can be buried directly without conduit, with conductors molded into a solid gray PVC jacket. NEC Table 300.5 generally requires 24 inches of cover, or 12 inches for 120 V, 20 A or smaller GFCI-protected residential circuits.",
+   "overview": "UF-B is the go-to cable for running power to a detached shed, garage, well pump, landscape lights or a post lamp without digging a conduit trench. Unlike NM-B, its conductors are embedded in a solid, gray thermoplastic jacket that resists moisture, fungus and corrosion, and most versions are sunlight resistant. It is listed under UL 493 and covered by NEC Article 340. Like NM-B, its ampacity is taken from the 60°C column, so 12/2 UF-B is protected at 20 A. Burial depth follows NEC Table 300.5: 24 inches for direct burial in most cases, but only 12 inches for residential branch circuits of 120 V, 20 A or less with GFCI protection. Where the cable rises out of the ground it must be protected by conduit up to 8 feet or to the enclosure. UF-B is harder to strip than NM-B, so many electricians score the jacket carefully or use a dedicated UF stripper.",
+   "faqs": [
+    {
+     "q": "How deep do you bury UF-B cable?",
+     "a": "Generally 24 inches under NEC Table 300.5, or 12 inches for 120 V residential circuits of 20 A or less with GFCI protection."
+    },
+    {
+     "q": "Can UF-B be used indoors?",
+     "a": "Yes. UF-B may be used anywhere NM-B is allowed, as well as in wet and direct burial locations."
+    },
+    {
+     "q": "Does UF-B need to be in conduit?",
+     "a": "Not when buried at the required depth, but it needs conduit or other protection where it emerges from the ground."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "mc-cable",
+  "path": "cable/mc-cable/",
+  "name": "MC Cable (Metal Clad)",
+  "group": "Building Wire",
+  "volt": "600 V",
+  "temp": "90 C conductors (THHN); dry, wet if jacketed/marked",
+  "cond": "Copper (aluminum in some), insulated green ground",
+  "ins": "Interlocked aluminum or steel armor over THHN conductors and Mylar tape",
+  "imp": "N/A (power conductor)",
+  "code": "UL 1569; NEC Article 330; commercial, exposed or concealed runs",
+  "extra": [
+   [
+    "Support",
+    "Every 6 ft and within 12 in of boxes (NEC 330.30)"
+   ],
+   [
+    "Ground path",
+    "MC-AP and HCF types may use armor as ground"
+   ],
+   [
+    "Common sizes",
+    "12/2, 12/3, 10/2"
+   ]
+  ],
+  "rel": [
+   "nm-b-romex",
+   "thhn",
+   "ser-cable",
+   "uf-b-direct-burial",
+   "12-awg-wire-specs",
+   "copper-vs-aluminum-wire"
+  ],
+  "content": {
+   "title": "MC Cable Specs: Metal Clad Armor, Ratings & NEC Article 330",
+   "description": "MC cable specs: 600V, THHN conductors in interlocked aluminum or steel armor, green insulated ground, UL 1569, NEC Article 330 support and grounding rules.",
+   "quick_answer": "MC (metal clad) cable bundles 90°C THHN conductors and an insulated green ground inside interlocked aluminum or steel armor, rated 600 V. It is widely used in US commercial buildings where NM-B is not permitted.",
+   "overview": "MC cable is a factory assembly of insulated conductors wrapped in a flexible, interlocking metal armor, usually aluminum. It gives the physical protection of conduit with the speed of cable, which is why commercial electricians use it for lighting, receptacle and equipment circuits in offices, schools, hospitals and multifamily buildings. It is listed under UL 1569 and governed by NEC Article 330. Standard MC includes a separate insulated green equipment grounding conductor, while variants like MC-AP or HCF MC use a bonding strip so the armor itself qualifies as the ground path. NEC 330.30 requires support every 6 feet and within 12 inches of boxes. MC can be fished through finished walls, bent by hand and cut with a rotary armor cutter, and anti-short bushings protect conductors at cut ends. Jacketed MC is available for wet locations and direct burial when marked. Do not confuse it with AC cable, which has a different grounding method.",
+   "faqs": [
+    {
+     "q": "What is the difference between MC and AC cable?",
+     "a": "MC has a full-size insulated green ground conductor inside the armor. AC (BX) uses the armor plus a thin bonding strip as the ground path."
+    },
+    {
+     "q": "Can MC cable be used in residential?",
+     "a": "Yes. MC is permitted in homes and is often required in multifamily or commercial-style buildings where NM-B is restricted."
+    },
+    {
+     "q": "How often must MC cable be supported?",
+     "a": "Every 6 feet and within 12 inches of every box or fitting, per NEC 330.30."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "ser-cable",
+  "path": "cable/ser-cable/",
+  "name": "SER Cable (Service Entrance)",
+  "group": "Building Wire",
+  "volt": "600 V",
+  "temp": "90 C conductors (XHHW-2); ampacity per NEC 338.10 and 310.12",
+  "cond": "Aluminum AA-8000 (most common) or copper, stranded",
+  "ins": "XHHW-2 conductors, bare neutral/ground, gray PVC sunlight-resistant jacket",
+  "imp": "N/A (power conductor)",
+  "code": "UL 854; NEC Article 338; service entrance and feeders to subpanels",
+  "extra": [
+   [
+    "Construction",
+    "3 insulated + bare ground (4-wire feeder)"
+   ],
+   [
+    "Popular size",
+    "4/0-4/0-4/0-2/0 Al for 200 A residential service (NEC 310.12)"
+   ],
+   [
+    "vs SEU",
+    "SEU has 2 insulated + concentric neutral, for service only"
+   ]
+  ],
+  "rel": [
+   "xhhw-2",
+   "copper-vs-aluminum-wire",
+   "0000-awg-wire-specs",
+   "2-awg-wire-specs",
+   "thwn-2",
+   "mc-cable"
+  ],
+  "content": {
+   "title": "SER Cable Specs: Service Entrance Sizes, Amps & NEC 338",
+   "description": "SER service entrance cable specs: 600V, aluminum or copper XHHW-2 conductors, bare ground, gray PVC jacket, UL 854, NEC 338. 200A and subpanel sizes.",
+   "quick_answer": "SER is 600 V service entrance cable with three insulated XHHW-2 conductors and a bare ground in a sunlight-resistant gray jacket. 4/0-4/0-4/0-2/0 aluminum SER is the common choice for a 200 A residential service under NEC 310.12.",
+   "overview": "SER cable carries power from a utility meter to a main panel and from main panels to subpanels. Its round, gray PVC jacket holds two insulated hot conductors, one insulated neutral and a bare equipment ground, usually aluminum AA-8000 alloy with XHHW-2 insulation, though copper is available. The R in SER means round; SEU, its flat cousin, has only two insulated conductors and a concentric neutral and is used mainly for service entrance runs where no separate ground is needed. SER is listed under UL 854 and covered by NEC Article 338. For dwelling services and main feeders, NEC 310.12 allows a sizing shortcut that lets 4/0 aluminum serve 200 A and 2/0 aluminum serve 150 A. When SER feeds a subpanel inside the house and is installed like NM cable, its ampacity may be limited to the 60°C column, so check the installation method before choosing a size.",
+   "faqs": [
+    {
+     "q": "What size SER cable do I need for 200 amp service?",
+     "a": "4/0-4/0-4/0-2/0 aluminum SER is common for a 200 A residential service, using the NEC 310.12 dwelling sizing rules."
+    },
+    {
+     "q": "What is the difference between SER and SEU cable?",
+     "a": "SER has three insulated conductors plus a bare ground, so it can feed subpanels. SEU has two insulated conductors and a concentric neutral for service entrance use."
+    },
+    {
+     "q": "Can SER cable be used for a subpanel?",
+     "a": "Yes. SER's separate neutral and ground conductors make it suitable as a 4-wire feeder to a subpanel."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "pv-solar-wire",
+  "path": "cable/pv-solar-wire/",
+  "name": "PV Wire (Solar Cable)",
+  "group": "Building Wire",
+  "volt": "600 V, 1,000 V or 2,000 V DC",
+  "temp": "90 C wet and dry (many rated 150 C dry); -40 C cold",
+  "cond": "Tinned or bare copper, stranded",
+  "ins": "Cross-linked polyolefin (XLPO/XLPE), sunlight and UV resistant",
+  "imp": "N/A (power conductor)",
+  "code": "UL 4703; NEC 690.31; exposed PV source and output circuits",
+  "extra": [
+   [
+    "Vs USE-2",
+    "PV wire has thicker insulation, required for ungrounded arrays"
+   ],
+   [
+    "Common sizes",
+    "10 AWG and 12 AWG"
+   ],
+   [
+    "Connector",
+    "Typically terminated with MC4"
+   ]
+  ],
+  "rel": [
+   "mc4-solar",
+   "10-awg-wire-specs",
+   "thwn-2",
+   "6mm2-wire-specs",
+   "xhhw-2",
+   "copper-vs-aluminum-wire"
+  ],
+  "content": {
+   "title": "PV Wire Specs: Solar Cable Voltage, Temp Rating & NEC 690",
+   "description": "PV wire specs for solar installs: 600V to 2000V DC, 90C wet rating, XLPO sunlight-resistant insulation, UL 4703, NEC 690.31. PV wire vs USE-2 compared.",
+   "quick_answer": "PV wire is UL 4703 listed single-conductor solar cable rated 600 V, 1,000 V or 2,000 V DC with sunlight-resistant cross-linked insulation rated 90°C wet. NEC 690.31 allows it for exposed PV source and output circuits, including ungrounded arrays.",
+   "overview": "PV wire is built specifically for the harsh rooftop and ground-mount environment of solar arrays, where cables face years of UV exposure, heat cycling, moisture and abrasion against racking. It uses tinned or bare stranded copper with thick cross-linked polyolefin insulation that stays flexible from -40°C and is rated 90°C wet, with many products also rated 150°C dry. Voltage ratings of 600 V, 1,000 V and 2,000 V cover residential through utility-scale systems. NEC 690.31 recognizes PV wire for exposed source and output circuits, and it is required for ungrounded or transformerless arrays because older USE-2 has thinner insulation and lacks the required listing at higher voltages. Most module leads are 10 or 12 AWG PV wire ending in MC4 connectors. Inside buildings, PV circuits generally transition to THWN-2 in metal raceway. Always support PV wire so it does not rest on roofing or sharp edges, which causes insulation wear and ground faults.",
+   "faqs": [
+    {
+     "q": "What is the difference between PV wire and USE-2?",
+     "a": "PV wire has thicker insulation and a UL 4703 listing up to 2,000 V, and it is required for ungrounded arrays. USE-2 is a 600 V underground service cable sometimes used on older grounded systems."
+    },
+    {
+     "q": "What size PV wire do I need for solar panels?",
+     "a": "Most residential module strings use 10 AWG PV wire, with 12 AWG on smaller or shorter circuits. Size per NEC 690.8 current calculations."
+    },
+    {
+     "q": "Can PV wire be run inside a house?",
+     "a": "Exposed PV wire is generally limited to the array. Inside buildings, PV DC circuits usually run in metal raceway, often transitioning to THWN-2."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "soow",
+  "path": "cable/soow/",
+  "name": "SOOW Cord",
+  "group": "Cords & Hook-Up",
+  "volt": "600 V",
+  "temp": "90 C dry (some 105 C); 60 C wet, water resistant",
+  "cond": "Fine-stranded bare copper",
+  "ins": "Oil-resistant TPE/EPDM insulation, oil-resistant CPE or neoprene jacket",
+  "imp": "N/A (power conductor)",
+  "code": "UL 62; NEC Article 400, Table 400.4 (extra-hard usage); CSA approved",
+  "extra": [
+   [
+    "Letters",
+    "S=service, O=oil-resistant jacket, O=oil-resistant insulation, W=weather"
+   ],
+   [
+    "Use",
+    "Portable tools, stage, construction, industrial machines"
+   ],
+   [
+    "Sizes",
+    "18 AWG to 2 AWG, 2-5 conductors"
+   ]
+  ],
+  "rel": [
+   "sjoow",
+   "soow-vs-sjoow",
+   "seoow",
+   "type-w",
+   "12-awg-wire-specs",
+   "stranded-vs-solid-wire"
+  ],
+  "content": {
+   "title": "SOOW Cord Specs: 600V Rating, Temperature & Letter Meaning",
+   "description": "SOOW portable cord specs: 600V, extra-hard usage, oil-resistant jacket and insulation, weather and water resistant, 90C dry, UL 62 and NEC Table 400.4.",
+   "quick_answer": "SOOW is 600 V extra-hard-usage portable cord with oil-resistant insulation and an oil-resistant, weather-resistant jacket. It is commonly rated 90°C dry and 60°C wet and is used for heavy tools, machinery and temporary power.",
+   "overview": "SOOW is the toughest common flexible cord on US job sites, factories and stages. Each letter means something: S for service (extra-hard usage), the first O for an oil-resistant outer jacket, the second O for oil-resistant conductor insulation, and W for weather and water resistance suitable for outdoor use. Fine-stranded copper conductors keep it flexible, while thick rubber-like CPE or neoprene jackets resist abrasion, crushing and sunlight. It is listed under UL 62, usually CSA certified and recognized as extra-hard usage in NEC Table 400.4. SOOW is rated 600 V, enough for 480 V motors, portable pumps and industrial equipment. Ampacity for flexible cord comes from NEC Table 400.5(A), not 310.16, and is lower than building wire of the same gauge. Remember that portable cord is not a substitute for permanent wiring; NEC 400.12 prohibits running it through walls, ceilings or floors as fixed wiring.",
+   "faqs": [
+    {
+     "q": "What does SOOW stand for?",
+     "a": "S = service (extra-hard usage), O = oil-resistant jacket, O = oil-resistant insulation, W = weather and water resistant."
+    },
+    {
+     "q": "What voltage is SOOW cord rated for?",
+     "a": "600 V, which covers 120, 240, 277 and 480 V equipment."
+    },
+    {
+     "q": "Can SOOW be used as permanent wiring?",
+     "a": "No. NEC 400.12 prohibits flexible cord as a substitute for fixed wiring or run through walls, floors or ceilings."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "sjoow",
+  "path": "cable/sjoow/",
+  "name": "SJOOW Cord",
+  "group": "Cords & Hook-Up",
+  "volt": "300 V",
+  "temp": "90 C dry (some 105 C); 60 C wet",
+  "cond": "Fine-stranded bare copper",
+  "ins": "Oil-resistant insulation and jacket (TPE/CPE)",
+  "imp": "N/A (power conductor)",
+  "code": "UL 62; NEC Table 400.4 (hard usage, junior service)",
+  "extra": [
+   [
+    "J",
+    "Junior service: 300 V, thinner jacket than SOOW"
+   ],
+   [
+    "Use",
+    "Extension cords, light machinery, portable lights"
+   ],
+   [
+    "Sizes",
+    "18-10 AWG"
+   ]
+  ],
+  "rel": [
+   "soow",
+   "soow-vs-sjoow",
+   "seoow",
+   "svt",
+   "16-awg-wire-specs",
+   "iec-c13-c14"
+  ],
+  "content": {
+   "title": "SJOOW Cord Specs: 300V Junior Service Cable Explained",
+   "description": "SJOOW cord specs: 300V junior hard service, oil-resistant insulation and jacket, water and weather resistant, 90C dry, 18-10 AWG. Uses vs SOOW explained.",
+   "quick_answer": "SJOOW is 300 V hard-usage (junior service) portable cord with oil-resistant insulation and jacket that is rated for outdoor and wet use. It is thinner, lighter and more flexible than 600 V SOOW.",
+   "overview": "SJOOW is the go-to cord for heavy-duty extension cords, portable lights, power tools and light machinery running on 120 V or 240 V. The J stands for junior service, which means a 300 V rating and a thinner jacket than full SOOW. The rest of the letters match: oil-resistant jacket, oil-resistant insulation and weather resistance. Because it is lighter and more flexible, SJOOW is easier to coil, store and drag around a job site or workshop, while still resisting oil, coolant, water and sunlight. It is commonly available from 18 to 10 AWG with two to four conductors. NEC Table 400.4 classifies it as hard usage, a step below extra-hard. Ampacity follows NEC Table 400.5(A); for example, 12 AWG three-conductor cord is rated 20 A. If the cord will feed 480 V equipment or suffer constant crushing and dragging, step up to SOOW or SEOOW.",
+   "faqs": [
+    {
+     "q": "What is the difference between SJOOW and SOOW?",
+     "a": "SJOOW is rated 300 V with a thinner jacket (hard usage). SOOW is rated 600 V with a thicker jacket (extra-hard usage)."
+    },
+    {
+     "q": "Is SJOOW good for extension cords?",
+     "a": "Yes. Its flexibility, oil resistance and outdoor rating make it a popular choice for heavy-duty 120 V and 240 V extension cords."
+    },
+    {
+     "q": "How many amps can 12/3 SJOOW handle?",
+     "a": "About 20 A under NEC Table 400.5(A) for a three-conductor cord with two current-carrying conductors."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "seoow",
+  "path": "cable/seoow/",
+  "name": "SEOOW Cord",
+  "group": "Cords & Hook-Up",
+  "volt": "600 V",
+  "temp": "90-105 C dry; 60 C wet",
+  "cond": "Fine-stranded bare copper",
+  "ins": "Thermoplastic elastomer (TPE) jacket, oil-resistant insulation",
+  "imp": "N/A (power conductor)",
+  "code": "UL 62; NEC Table 400.4 (extra-hard usage); MSHA approved",
+  "extra": [
+   [
+    "E",
+    "Elastomer (TPE) jacket: lighter and more flexible than rubber"
+   ],
+   [
+    "Use",
+    "Industrial, marine dockside, entertainment"
+   ],
+   [
+    "Cold flexibility",
+    "Down to -40 C"
+   ]
+  ],
+  "rel": [
+   "soow",
+   "sjoow",
+   "type-w",
+   "soow-vs-sjoow",
+   "svt",
+   "stranded-vs-solid-wire"
+  ],
+  "content": {
+   "title": "SEOOW Cord Specs: TPE Jacket, 600V & Extra-Hard Usage",
+   "description": "SEOOW cord specs: 600V extra-hard usage portable cord with thermoplastic elastomer (TPE) jacket, oil-resistant insulation, 90-105C, MSHA, cold flexible.",
+   "quick_answer": "SEOOW is 600 V extra-hard-usage portable cord with a thermoplastic elastomer (TPE) jacket and oil-resistant insulation. It offers SOOW-level ratings in a lighter, more flexible and cold-resistant package.",
+   "overview": "SEOOW is a modern alternative to rubber-jacketed SOOW. The E stands for elastomer, meaning a thermoplastic elastomer (TPE) jacket instead of thermoset rubber like neoprene or CPE. TPE gives the cord a smooth, lighter and more flexible feel, keeps it pliable down to about -40°C and resists oil, water, ozone and sunlight. Like SOOW, it is rated 600 V and classified as extra-hard usage in NEC Table 400.4, so it works for 480 V motors, portable generators, marine dockside power and entertainment rigging. Many versions carry 90°C or 105°C dry ratings plus MSHA approval for mining. Because thermoplastic jackets can soften under extreme heat, SOOW may still be preferred near hot surfaces or welding spatter. Otherwise SEOOW often costs less and is easier to handle and coil. Ampacity follows NEC Table 400.5(A), and like all flexible cord it is not a replacement for permanent building wiring.",
+   "faqs": [
+    {
+     "q": "What does the E mean in SEOOW?",
+     "a": "E means elastomer, specifically a thermoplastic elastomer (TPE) jacket."
+    },
+    {
+     "q": "Is SEOOW better than SOOW?",
+     "a": "It is lighter, more flexible and stays pliable in cold weather. SOOW's thermoset rubber jacket handles high heat and abrasion slightly better."
+    },
+    {
+     "q": "What voltage is SEOOW rated for?",
+     "a": "600 V, the same as SOOW."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "svt",
+  "path": "cable/svt/",
+  "name": "SVT Cord",
+  "group": "Cords & Hook-Up",
+  "volt": "300 V",
+  "temp": "60, 75, 90 or 105 C (as marked)",
+  "cond": "Stranded copper, 18-17 AWG",
+  "ins": "PVC insulation and thermoplastic jacket",
+  "imp": "N/A (power conductor)",
+  "code": "UL 62; NEC Table 400.4 (not hard usage)",
+  "extra": [
+   [
+    "Letters",
+    "S=service, V=vacuum, T=thermoplastic"
+   ],
+   [
+    "Use",
+    "Lamps, small appliances, computer power cords (IEC C13)"
+   ],
+   [
+    "Ampacity",
+    "18 AWG: 10 A, 17 AWG: 12 A (2-conductor)"
+   ]
+  ],
+  "rel": [
+   "sjoow",
+   "iec-c13-c14",
+   "nema-5-15",
+   "18-awg-wire-specs",
+   "16-awg-wire-specs",
+   "soow"
+  ],
+  "content": {
+   "title": "SVT Cord Specs: 300V Light-Duty Cord, Amps & Common Uses",
+   "description": "SVT cord specs: 300V vacuum cleaner cord, PVC insulation and jacket, 18-17 AWG, 10-12A ratings, 60-105C. Used for lamps, appliances and computer cords.",
+   "quick_answer": "SVT is 300 V light-duty flexible cord with PVC insulation and a thermoplastic jacket, typically 18 or 17 AWG. It is the cord on lamps, small appliances and most computer and monitor power cables.",
+   "overview": "SVT stands for Service Vacuum Thermoplastic. The vacuum part dates back to its original use on vacuum cleaners, and today it describes a thin, light-duty cord class rather than a specific appliance. SVT has a 300 V rating, PVC-insulated stranded copper conductors and a thermoplastic outer jacket. Temperature ratings of 60, 75, 90 or 105°C are printed on the jacket. It is listed under UL 62 and appears in NEC Table 400.4 but is not classified as hard usage, so it should not be used for heavy tools, job site extension cords or locations where it will be stepped on or pinched. The most familiar use is the black IEC C13 cord that powers desktop computers, monitors and printers, usually 18 AWG rated 10 A. Two-conductor 18 AWG SVT is good for about 10 A and 17 AWG for about 12 A. Upgrade to SJT or SJOOW for heavier duty.",
+   "faqs": [
+    {
+     "q": "What does SVT stand for on a cord?",
+     "a": "Service Vacuum Thermoplastic, a light-duty 300 V portable cord class."
+    },
+    {
+     "q": "How many amps can 18 AWG SVT cord carry?",
+     "a": "About 10 A for a two-conductor 18 AWG SVT cord, per NEC Table 400.5(A)."
+    },
+    {
+     "q": "Can SVT be used for extension cords?",
+     "a": "Only for light-duty indoor use. For tools or outdoor work, choose SJT, SJTW or SJOOW."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "type-w",
+  "path": "cable/type-w/",
+  "name": "Type W Portable Power Cable",
+  "group": "Cords & Hook-Up",
+  "volt": "2,000 V",
+  "temp": "90 C dry and wet",
+  "cond": "Flexible stranded copper (8 AWG to 500 kcmil)",
+  "ins": "EPDM insulation, heavy-duty CPE/neoprene jacket",
+  "imp": "N/A (power conductor)",
+  "code": "UL 62; NEC Table 400.4 (extra-hard usage); MSHA",
+  "extra": [
+   [
+    "Use",
+    "Generators, mining, portable substations, temporary power"
+   ],
+   [
+    "Configurations",
+    "Single conductor or multi-conductor round"
+   ],
+   [
+    "Vs welding cable",
+    "Type W is NEC-listed for power distribution; welding cable is not"
+   ]
+  ],
+  "rel": [
+   "soow",
+   "seoow",
+   "0000-awg-wire-specs",
+   "2-awg-wire-specs",
+   "copper-vs-aluminum-wire",
+   "stranded-vs-solid-wire"
+  ],
+  "content": {
+   "title": "Type W Cable Specs: 2000V Portable Power Cable Explained",
+   "description": "Type W portable power cable specs: 2000V rating, 90C wet and dry, EPDM insulation, heavy CPE jacket, 8 AWG-500 kcmil. Generator and temporary power uses.",
+   "quick_answer": "Type W is 2,000 V portable power cable with flexible stranded copper, EPDM insulation and a heavy CPE or neoprene jacket, rated 90°C wet and dry. It is NEC-listed for extra-hard usage like generators, mining and temporary power.",
+   "overview": "Type W is the heavy portable cable used where large amounts of power have to move around, such as feeding temporary panels from generators, powering mining equipment, connecting portable substations or running film and event power distribution. Sizes range from 8 AWG to 500 kcmil, single or multi-conductor, with finely stranded copper for flexibility. The EPDM insulation and thick thermoset jacket resist oil, water, sunlight, ozone and abrasion, and the cable carries a 2,000 V rating and 90°C wet and dry rating. It is listed under UL 62, appears in NEC Table 400.4 as extra-hard usage and often carries MSHA approval. Type W is often compared with welding cable, which looks similar and is cheaper but is only rated for welding secondary circuits, not for NEC power distribution. For temporary power covered by NEC Article 590, use listed Type W or similar portable power cable, never welding cable.",
+   "faqs": [
+    {
+     "q": "What is Type W cable used for?",
+     "a": "Portable power for generators, temporary panels, mining, film and event power distribution and portable substations."
+    },
+    {
+     "q": "Can I use welding cable instead of Type W?",
+     "a": "Not for power distribution. Welding cable is not listed for NEC power circuits, while Type W is listed for extra-hard usage."
+    },
+    {
+     "q": "What voltage is Type W cable rated for?",
+     "a": "2,000 V, with a 90°C temperature rating in wet and dry locations."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "ul-1007",
+  "path": "cable/ul-1007/",
+  "name": "UL 1007 Hook-Up Wire",
+  "group": "Cords & Hook-Up",
+  "volt": "300 V",
+  "temp": "80 C",
+  "cond": "Solid or stranded tinned copper, 32-16 AWG",
+  "ins": "PVC insulation (~0.4 mm wall)",
+  "imp": "N/A (power conductor)",
+  "code": "UL 758 AWM Style 1007; internal wiring of appliances and electronics",
+  "extra": [
+   [
+    "Twin",
+    "UL 1569 is the 105 C equivalent family"
+   ],
+   [
+    "Use",
+    "PCBs, control panels, LED wiring, hobby electronics"
+   ],
+   [
+    "Common sizes",
+    "22, 20, 18 AWG"
+   ]
+  ],
+  "rel": [
+   "ul-1015",
+   "ul-1061",
+   "22-awg-wire-specs",
+   "20-awg-wire-specs",
+   "stranded-vs-solid-wire",
+   "sata-power-data"
+  ],
+  "content": {
+   "title": "UL 1007 Wire Specs: 300V, 80C Hook-Up Wire Explained",
+   "description": "UL 1007 hook-up wire specs: 300V, 80C, PVC insulation, tinned copper solid or stranded, 32-16 AWG. Used for electronics, PCBs, LED and appliance wiring.",
+   "quick_answer": "UL 1007 is 300 V, 80°C hook-up wire with thin PVC insulation over solid or stranded tinned copper. It is the most common wire for internal wiring of electronics, LED projects and control panels.",
+   "overview": "UL 1007 is an Appliance Wiring Material (AWM) style under UL 758, and it is probably the hook-up wire most hobbyists and electronics technicians have on their bench. It uses tinned copper conductors, either solid for breadboards and point-to-point work or stranded for flexibility, with PVC insulation about 0.4 mm thick. That thin wall keeps it small and easy to route inside enclosures. Ratings are 300 V and 80°C, which suits low-voltage DC circuits, LED strips, Arduino and Raspberry Pi projects, internal appliance wiring and control panel signal leads. Common sizes are 22, 20 and 18 AWG in many colors. UL 1007 is often dual-listed with CSA TR-64. It is not building wire, so it cannot be used for premises wiring in walls. For 600 V or hotter environments, step up to UL 1015, and for tight spaces with high cut-through resistance, consider UL 1061.",
+   "faqs": [
+    {
+     "q": "What is UL 1007 wire rated for?",
+     "a": "300 V and 80°C, with PVC insulation over tinned copper."
+    },
+    {
+     "q": "What is the difference between UL 1007 and UL 1015?",
+     "a": "UL 1015 is rated 600 V and 105°C with thicker insulation, while UL 1007 is rated 300 V and 80°C."
+    },
+    {
+     "q": "Can UL 1007 be used for house wiring?",
+     "a": "No. It is appliance wiring material for internal equipment wiring, not building wire for premises circuits."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "ul-1015",
+  "path": "cable/ul-1015/",
+  "name": "UL 1015 Hook-Up Wire",
+  "group": "Cords & Hook-Up",
+  "volt": "600 V",
+  "temp": "105 C",
+  "cond": "Stranded tinned copper, 30-9 AWG",
+  "ins": "PVC insulation (~0.8 mm wall)",
+  "imp": "N/A (power conductor)",
+  "code": "UL 758 AWM Style 1015; CSA TEW; panel and appliance wiring",
+  "extra": [
+   [
+    "Use",
+    "Control panels, motor leads, transformers, automotive"
+   ],
+   [
+    "Vs 1007",
+    "Double the voltage rating and higher temperature"
+   ],
+   [
+    "Also rated",
+    "CSA TEW 105 C 600 V"
+   ]
+  ],
+  "rel": [
+   "ul-1007",
+   "ul-1061",
+   "thhn",
+   "18-awg-wire-specs",
+   "14-awg-wire-specs",
+   "obd2-16-pin"
+  ],
+  "content": {
+   "title": "UL 1015 Wire Specs: 600V, 105C Hook-Up & Panel Wire",
+   "description": "UL 1015 hook-up wire specs: 600V, 105C, PVC insulation, stranded tinned copper 30-9 AWG, CSA TEW rated. Used in control panels, motors and appliances.",
+   "quick_answer": "UL 1015 is 600 V, 105°C hook-up wire with PVC insulation over stranded tinned copper. It is widely used in control panels, motor leads, transformers and appliance wiring.",
+   "overview": "UL 1015 is a step up from UL 1007 for higher voltage and hotter environments. Under UL 758 it is rated 600 V and 105°C, with PVC insulation about 0.8 mm thick over finely stranded tinned copper. Most UL 1015 is also certified as CSA TEW, so the same spool satisfies both US and Canadian equipment requirements. That dual listing and rating make it a favorite for industrial control panels built to UL 508A, motor and transformer leads, HVAC equipment, lighting ballasts and automotive or marine accessory harnesses. It comes in sizes from about 30 AWG to 9 AWG and in a wide range of colors for circuit identification. Even with a 600 V rating, UL 1015 is appliance wiring material, not building wire, so it should not replace THHN or MTW for premises wiring in conduit. For panel wiring that must meet NFPA 79, MTW or dual-rated MTW/UL 1015 products are common.",
+   "faqs": [
+    {
+     "q": "What is UL 1015 wire used for?",
+     "a": "Internal wiring of control panels, motors, transformers, appliances and equipment rated up to 600 V and 105°C."
+    },
+    {
+     "q": "Is UL 1015 the same as THHN?",
+     "a": "No. UL 1015 is appliance wiring material under UL 758, while THHN is building wire under UL 83 for premises wiring."
+    },
+    {
+     "q": "What temperature is UL 1015 rated for?",
+     "a": "105°C."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "ul-1061",
+  "path": "cable/ul-1061/",
+  "name": "UL 1061 Hook-Up Wire",
+  "group": "Cords & Hook-Up",
+  "volt": "300 V",
+  "temp": "80 C",
+  "cond": "Stranded tinned copper, 30-16 AWG",
+  "ins": "Semi-rigid PVC (SR-PVC), thin wall",
+  "imp": "N/A (power conductor)",
+  "code": "UL 758 AWM Style 1061; internal wiring where space is tight",
+  "extra": [
+   [
+    "Advantage",
+    "Very thin, high cut-through resistance"
+   ],
+   [
+    "Use",
+    "Computers, instruments, wire harnesses"
+   ],
+   [
+    "Common sizes",
+    "26-20 AWG"
+   ]
+  ],
+  "rel": [
+   "ul-1007",
+   "ul-1015",
+   "26-awg-wire-specs",
+   "24-awg-wire-specs",
+   "28-awg-wire-specs",
+   "stranded-vs-solid-wire"
+  ],
+  "content": {
+   "title": "UL 1061 Wire Specs: Thin-Wall SR-PVC Hook-Up Wire Guide",
+   "description": "UL 1061 hook-up wire specs: 300V, 80C, semi-rigid PVC (SR-PVC) thin-wall insulation, stranded tinned copper 30-16 AWG. Harness and instrument uses.",
+   "quick_answer": "UL 1061 is 300 V, 80°C hook-up wire with thin semi-rigid PVC (SR-PVC) insulation over stranded tinned copper. Its small diameter and high cut-through resistance make it ideal for tight wire harnesses and electronics.",
+   "overview": "UL 1061 fills the niche where space is tight and wires get pinched. Under UL 758 it is rated 300 V and 80°C, like UL 1007, but its insulation is semi-rigid PVC applied in a thinner wall, often around 0.23 mm. SR-PVC is harder than standard PVC, so although the wall is thinner it holds up well against cut-through from sharp edges, screws and crimp terminals. The result is a smaller overall diameter that lets more conductors fit in a harness, connector backshell or crowded enclosure. Typical uses include computers and peripherals, test instruments, medical devices, appliances and aerospace or automotive harness prototypes. Common sizes run from 26 to 20 AWG. The trade-off is that SR-PVC is stiffer than regular PVC, so it is less flexible in applications that move constantly. For higher voltage or temperature, choose UL 1015 or UL 1569. UL 1061 is never building wire.",
+   "faqs": [
+    {
+     "q": "What is UL 1061 wire?",
+     "a": "A 300 V, 80°C hook-up wire with thin semi-rigid PVC insulation, used where space is limited."
+    },
+    {
+     "q": "What is the difference between UL 1061 and UL 1007?",
+     "a": "Both are 300 V and 80°C, but UL 1061 uses thinner, harder SR-PVC insulation for a smaller diameter and better cut-through resistance."
+    },
+    {
+     "q": "What does SR-PVC mean?",
+     "a": "Semi-rigid polyvinyl chloride, a harder PVC compound that allows thinner insulation walls."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "rg6",
+  "path": "cable/rg6/",
+  "name": "RG6 Coaxial Cable",
+  "group": "Coax & Fiber",
+  "volt": "Signal cable (not for power)",
+  "temp": "Typically 60-80 C (PVC jacket; check marking)",
+  "cond": "18 AWG copper-clad steel (CCS) or solid copper center",
+  "ins": "Foam PE dielectric, dual/tri/quad shield, PVC jacket",
+  "imp": "75 ohm",
+  "code": "NEC Article 820 (CATV), CATV/CATVR/CATVP; UL 1655 listings",
+  "extra": [
+   [
+    "Attenuation",
+    "~6.0 dB/100 ft at 1 GHz (approx.)"
+   ],
+   [
+    "Use",
+    "Cable TV, satellite, OTA antennas, cable internet (DOCSIS)"
+   ],
+   [
+    "Connector",
+    "F-type compression"
+   ]
+  ],
+  "rel": [
+   "rg59",
+   "rg6-vs-rg59",
+   "rg11",
+   "50-ohm-vs-75-ohm-coax",
+   "lmr-400",
+   "rca-av"
+  ],
+  "content": {
+   "title": "RG6 Coax Specs: 75 Ohm Cable TV, Satellite & Internet",
+   "description": "RG6 coaxial cable specs: 75 ohm impedance, 18 AWG center conductor, foam dielectric, dual or quad shield, F connectors, loss per 100 ft, NEC Article 820.",
+   "quick_answer": "RG6 is 75 ohm coaxial cable with an 18 AWG center conductor, foam dielectric and dual or quad shielding. It is the standard cable for cable TV, satellite dishes, antennas and cable internet in US homes.",
+   "overview": "RG6 is the coax you see behind nearly every TV, cable modem and satellite receiver in the US. Its 75 ohm impedance matches video and broadband equipment, and its 18 AWG center conductor and foam polyethylene dielectric keep loss low across the frequencies used by cable TV, DOCSIS internet and satellite, roughly 5 MHz to 3 GHz. Expect about 6 dB of loss per 100 feet at 1 GHz, so long runs may need an amplifier. Satellite and some internet installations need a solid copper center conductor rather than copper-clad steel, because DC power travels on the cable to the dish or amplifier. Quad-shield RG6 adds extra foil and braid layers for better noise rejection in crowded RF environments. Use compression F connectors for reliable, weather-tight connections. Inside buildings, coax is covered by NEC Article 820; choose CATV, CATVR or CATVP ratings to match the space, and bond the cable shield where it enters the building.",
+   "faqs": [
+    {
+     "q": "What is RG6 cable used for?",
+     "a": "Cable TV, satellite TV, over-the-air antennas and cable internet (DOCSIS) connections."
+    },
+    {
+     "q": "Is RG6 better than RG59?",
+     "a": "For TV and internet, yes. RG6 has lower loss at high frequencies and better shielding."
+    },
+    {
+     "q": "What impedance is RG6 coax?",
+     "a": "75 ohms."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "rg59",
+  "path": "cable/rg59/",
+  "name": "RG59 Coaxial Cable",
+  "group": "Coax & Fiber",
+  "volt": "Signal cable (not for power)",
+  "temp": "Typically 60-80 C (PVC jacket)",
+  "cond": "20-23 AWG copper or CCS center",
+  "ins": "Solid or foam PE dielectric, braid shield",
+  "imp": "75 ohm",
+  "code": "NEC Article 820/800; CCTV and video",
+  "extra": [
+   [
+    "Attenuation",
+    "~3.4 dB/100 ft at 100 MHz; poor above 50 MHz runs (approx.)"
+   ],
+   [
+    "Use",
+    "Analog/HD-CVI CCTV, short video runs, baseband video"
+   ],
+   [
+    "Connector",
+    "BNC or F-type"
+   ]
+  ],
+  "rel": [
+   "rg6",
+   "rg6-vs-rg59",
+   "rca-av",
+   "vga-15-pin",
+   "rg58",
+   "50-ohm-vs-75-ohm-coax"
+  ],
+  "content": {
+   "title": "RG59 Coax Specs: 75 Ohm CCTV Cable, Loss & Connectors",
+   "description": "RG59 coaxial cable specs: 75 ohm impedance, 20-23 AWG center conductor, braid shield, BNC or F connectors, loss and best uses for analog CCTV video.",
+   "quick_answer": "RG59 is 75 ohm coaxial cable with a thinner 20 to 23 AWG center conductor and usually a single braid shield. It works well for analog and HD-over-coax CCTV and short baseband video runs, but loses too much signal for modern cable TV and internet.",
+   "overview": "RG59 was the standard coax for early cable TV and is still common in security camera systems. Like RG6 it has 75 ohm impedance, but its smaller center conductor and thinner dielectric mean higher loss as frequency rises. That makes little difference for baseband analog video, which sits below about 10 MHz, or for HD-over-coax formats like HD-TVI, HD-CVI and AHD, which work comfortably over several hundred feet of quality RG59. It is a poor choice for cable TV, satellite and DOCSIS internet, which reach 1 GHz and beyond. Many CCTV installs use Siamese RG59, a coax bonded to an 18/2 power pair, so one pull feeds both video and 12 V or 24 V camera power. Use 95 percent copper braid with a solid copper center for best results and avoid copper-clad steel for long video runs. Terminate with BNC connectors for CCTV or F connectors for TV.",
+   "faqs": [
+    {
+     "q": "What is RG59 cable used for?",
+     "a": "Mostly analog and HD-over-coax CCTV cameras and short baseband video runs."
+    },
+    {
+     "q": "Can I use RG59 for cable internet?",
+     "a": "It is not recommended. RG59 has higher loss at the high frequencies used by cable internet, so RG6 is the correct choice."
+    },
+    {
+     "q": "How far can RG59 run for CCTV?",
+     "a": "Analog and HD-over-coax signals commonly reach 500 to 1,000 feet on quality solid-copper RG59, depending on the format and camera."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "rg58",
+  "path": "cable/rg58/",
+  "name": "RG58 Coaxial Cable",
+  "group": "Coax & Fiber",
+  "volt": "Signal cable (not for power)",
+  "temp": "Typically 80 C",
+  "cond": "20 AWG solid or stranded copper",
+  "ins": "Solid PE dielectric, braid shield, PVC jacket",
+  "imp": "50 ohm",
+  "code": "MIL-C-17 heritage; NEC Article 820/810 for radio",
+  "extra": [
+   [
+    "Attenuation",
+    "~4.9 dB/100 ft at 100 MHz (approx.)"
+   ],
+   [
+    "Use",
+    "Lab test leads, CB/ham jumpers, legacy 10BASE2 Ethernet"
+   ],
+   [
+    "Connector",
+    "BNC, SMA, PL-259 with reducer"
+   ]
+  ],
+  "rel": [
+   "rg58-vs-lmr-400",
+   "lmr-400",
+   "rg8",
+   "rg213",
+   "50-ohm-vs-75-ohm-coax",
+   "rg59"
+  ],
+  "content": {
+   "title": "RG58 Coax Specs: 50 Ohm Cable, Loss, Uses & Connectors",
+   "description": "RG58 coaxial cable specs: 50 ohm impedance, 20 AWG center, solid PE dielectric, 0.195 in OD, loss per 100 ft, BNC and SMA uses for lab and radio jumpers.",
+   "quick_answer": "RG58 is thin, flexible 50 ohm coax with a 20 AWG center conductor and a 0.195 inch outer diameter. It is best for lab test leads, short radio jumpers and legacy 10BASE2 Ethernet, not long antenna feedlines.",
+   "overview": "RG58 is the small, flexible 50 ohm coax found on test benches, oscilloscopes, signal generators and CB or ham radio jumpers. It was also the cable behind thinnet 10BASE2 Ethernet networks in the 1980s and 1990s. Its compact size and flexibility make it easy to route, but the trade-off is loss: roughly 5 dB per 100 feet at 100 MHz and much more at UHF and microwave frequencies. That means a 50-foot run of RG58 to a 900 MHz or 2.4 GHz antenna can throw away most of the transmitter power before it reaches the antenna. RG58 is also limited in power handling compared with RG8, RG213 or LMR-400. It remains ideal for short connections under about 10 to 20 feet. BNC connectors are most common, while SMA, N and PL-259 with a reducer are also used. RG58/U has a solid center, while RG58A/U and C/U use stranded conductors.",
+   "faqs": [
+    {
+     "q": "What is RG58 coax used for?",
+     "a": "Lab test leads, short CB and ham radio jumpers, GPS and Wi-Fi pigtails, and legacy 10BASE2 Ethernet."
+    },
+    {
+     "q": "Is RG58 good for antennas?",
+     "a": "Only for short runs. Its loss is high at VHF, UHF and microwave frequencies, so LMR-400 or RG8 is better for longer feedlines."
+    },
+    {
+     "q": "What is the impedance of RG58?",
+     "a": "50 ohms."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "rg8",
+  "path": "cable/rg8/",
+  "name": "RG8 Coaxial Cable",
+  "group": "Coax & Fiber",
+  "volt": "Signal cable (not for power)",
+  "temp": "Typically 80 C",
+  "cond": "10-13 AWG solid or stranded copper",
+  "ins": "Solid or foam PE dielectric, braid shield",
+  "imp": "50 ohm",
+  "code": "MIL-C-17 heritage; NEC Article 810 (radio stations)",
+  "extra": [
+   [
+    "Attenuation",
+    "~2.0 dB/100 ft at 100 MHz (approx.)"
+   ],
+   [
+    "Use",
+    "Ham radio HF/VHF feedlines, base stations"
+   ],
+   [
+    "Connector",
+    "PL-259 / N-type"
+   ]
+  ],
+  "rel": [
+   "rg213",
+   "lmr-400",
+   "rg58",
+   "rg58-vs-lmr-400",
+   "50-ohm-vs-75-ohm-coax",
+   "rg11"
+  ],
+  "content": {
+   "title": "RG8 Coax Specs: 50 Ohm Ham Radio Feedline & Power Limits",
+   "description": "RG8 coaxial cable specs: 50 ohm impedance, 10-13 AWG center, solid or foam PE dielectric, braid shield, loss per 100 ft and HF/VHF ham radio feedline uses.",
+   "quick_answer": "RG8 is a thick 50 ohm coax with a 10 to 13 AWG center conductor, used mainly as a low-loss feedline for ham and two-way radio. It loses about 2 dB per 100 feet at 100 MHz and handles much more power than RG58.",
+   "overview": "RG8 is a classic large-diameter 50 ohm coax, about 0.405 inches across, that has served as the standard HF and VHF feedline for amateur radio and commercial base stations for decades. The name now covers a family of cables: traditional RG8 uses a solid polyethylene dielectric, while RG8 foam or low-loss versions use foam dielectric for noticeably lower loss at the cost of slightly lower crush strength and power handling. Its large center conductor and thick insulation give it far lower loss than RG58 and high power handling, often more than 1 kW at HF. Typical connectors are PL-259 (UHF) for HF rigs and N-type for VHF and UHF, where N connectors keep the impedance consistent. RG8X, sometimes called mini-8, is a thinner 0.242-inch version that sits between RG58 and RG8. For outdoor runs, choose a UV-resistant, non-contaminating jacket and seal connectors against water.",
+   "faqs": [
+    {
+     "q": "What is RG8 coax used for?",
+     "a": "HF and VHF feedlines for ham radio and commercial two-way radio base stations."
+    },
+    {
+     "q": "What is the difference between RG8 and RG8X?",
+     "a": "RG8 is about 0.405 inch in diameter with lower loss. RG8X is about 0.242 inch, more flexible but with higher loss."
+    },
+    {
+     "q": "How much power can RG8 handle?",
+     "a": "Often more than 1 kW at HF frequencies, decreasing as frequency rises."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "rg11",
+  "path": "cable/rg11/",
+  "name": "RG11 Coaxial Cable",
+  "group": "Coax & Fiber",
+  "volt": "Signal cable (not for power)",
+  "temp": "Typically 60-80 C",
+  "cond": "14 AWG CCS or copper center",
+  "ins": "Foam PE dielectric, dual/quad shield",
+  "imp": "75 ohm",
+  "code": "NEC Article 820 (CATV)",
+  "extra": [
+   [
+    "Attenuation",
+    "~3.9 dB/100 ft at 1 GHz (approx.)"
+   ],
+   [
+    "Use",
+    "Long cable/satellite runs over ~150 ft, drops, trunk"
+   ],
+   [
+    "Connector",
+    "RG11 F-type compression"
+   ]
+  ],
+  "rel": [
+   "rg6",
+   "rg59",
+   "rg6-vs-rg59",
+   "50-ohm-vs-75-ohm-coax",
+   "lmr-400",
+   "rg8"
+  ],
+  "content": {
+   "title": "RG11 Coax Specs: 75 Ohm Low-Loss Cable for Long TV Runs",
+   "description": "RG11 coaxial cable specs: 75 ohm, 14 AWG center conductor, foam dielectric, dual or quad shield, lower loss than RG6 for long cable TV and satellite runs.",
+   "quick_answer": "RG11 is thick 75 ohm coax with a 14 AWG center conductor that loses about a third less signal than RG6. It is used for long cable TV, satellite and antenna runs, typically over 150 feet.",
+   "overview": "RG11 is the big brother of RG6. It keeps the same 75 ohm impedance used by cable TV, satellite and broadband equipment, but its 14 AWG center conductor and larger foam dielectric cut loss to roughly 4 dB per 100 feet at 1 GHz, compared with about 6 dB for RG6. That makes it the right choice for long runs from a pole or pedestal to a house, long drops to detached buildings, rooftop antennas and multi-dwelling distribution trunks. The trade-off is size and stiffness. RG11 is harder to bend around corners, needs larger RG11-specific compression F connectors and tools, and costs more per foot. Many installers use RG11 for the long backbone and switch to RG6 for the final short runs to each outlet. Messenger versions include a steel support wire for aerial spans. As with all coax entering a building, follow NEC Article 820 grounding and bonding rules.",
+   "faqs": [
+    {
+     "q": "When should I use RG11 instead of RG6?",
+     "a": "For long cable TV, satellite or antenna runs, usually longer than about 150 feet, where RG6 loss would weaken the signal."
+    },
+    {
+     "q": "Do RG11 cables need special connectors?",
+     "a": "Yes. RG11 needs larger RG11-specific F connectors and compatible compression tools."
+    },
+    {
+     "q": "What gauge is RG11 center conductor?",
+     "a": "14 AWG, compared with 18 AWG for RG6."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "rg213",
+  "path": "cable/rg213/",
+  "name": "RG213 Coaxial Cable",
+  "group": "Coax & Fiber",
+  "volt": "Signal cable (not for power)",
+  "temp": "Typically 80 C",
+  "cond": "13 AWG stranded bare copper",
+  "ins": "Solid PE dielectric, copper braid, non-contaminating PVC jacket",
+  "imp": "50 ohm",
+  "code": "MIL-C-17/74; NEC Article 810",
+  "extra": [
+   [
+    "Attenuation",
+    "~2.2 dB/100 ft at 100 MHz (approx.)"
+   ],
+   [
+    "Use",
+    "Ham radio, commercial two-way radio, high power HF"
+   ],
+   [
+    "Connector",
+    "PL-259 / N-type"
+   ]
+  ],
+  "rel": [
+   "rg8",
+   "lmr-400",
+   "rg58",
+   "rg58-vs-lmr-400",
+   "50-ohm-vs-75-ohm-coax",
+   "rg11"
+  ],
+  "content": {
+   "title": "RG213 Coax Specs: 50 Ohm MIL-Spec Cable, Loss & Power",
+   "description": "RG213 coaxial cable specs: 50 ohm, 13 AWG stranded copper, solid PE dielectric, non-contaminating jacket, MIL-C-17. Loss, power and ham radio uses.",
+   "quick_answer": "RG213 is 50 ohm military-spec coax with a 13 AWG stranded copper center, solid polyethylene dielectric and a non-contaminating PVC jacket. It loses roughly 2 dB per 100 feet at 100 MHz and handles high power for HF and VHF radio.",
+   "overview": "RG213 is the military-specification version of RG8-size coax, defined under MIL-C-17. It uses a stranded 13 AWG bare copper center conductor, a solid polyethylene dielectric and a single copper braid, all inside a non-contaminating PVC jacket that does not leach plasticizers into the dielectric over time. That construction gives consistent, long-term performance, which is why it is popular for commercial two-way radio, broadcast and serious amateur radio stations. Loss is about 2 dB per 100 feet at 100 MHz, similar to solid-dielectric RG8, and its power handling is high at HF. Compared with foam-dielectric cables such as LMR-400, RG213 has higher loss at UHF and microwave frequencies but is extremely rugged, crush resistant and flexible thanks to its stranded center. It is about 0.405 inches in diameter and typically terminated with PL-259 or N connectors. Use it where durability and power matter more than lowest possible loss.",
+   "faqs": [
+    {
+     "q": "What is the difference between RG213 and RG8?",
+     "a": "RG213 is a MIL-C-17 specified cable with a stranded center and non-contaminating jacket. RG8 is a general name for similar-size 50 ohm cables with varying construction."
+    },
+    {
+     "q": "Is RG213 better than LMR-400?",
+     "a": "RG213 is more rugged and flexible, but LMR-400 has lower loss, especially at UHF and above."
+    },
+    {
+     "q": "What connectors fit RG213?",
+     "a": "PL-259 (UHF) and N-type connectors made for 0.405 inch cable."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "lmr-400",
+  "path": "cable/lmr-400/",
+  "name": "LMR-400 Coaxial Cable",
+  "group": "Coax & Fiber",
+  "volt": "Signal cable (not for power)",
+  "temp": "-40 C to 85 C",
+  "cond": "Copper-clad aluminum solid center (0.108 in)",
+  "ins": "Foam PE dielectric, aluminum tape + braid, PE jacket",
+  "imp": "50 ohm",
+  "code": "NEC Article 810/820; LMR-400-FR/DB variants",
+  "extra": [
+   [
+    "Attenuation",
+    "1.5 dB/100 ft @150 MHz, 2.7 @450 MHz, 3.9 @900 MHz, 6.8 @2.5 GHz"
+   ],
+   [
+    "OD",
+    "0.405 in"
+   ],
+   [
+    "Use",
+    "Cellular boosters, Wi-Fi, LMR radio, GPS, ham VHF/UHF"
+   ]
+  ],
+  "rel": [
+   "rg58-vs-lmr-400",
+   "rg8",
+   "rg213",
+   "rg58",
+   "50-ohm-vs-75-ohm-coax",
+   "rg6"
+  ],
+  "content": {
+   "title": "LMR-400 Coax Specs: Low-Loss 50 Ohm Cable & dB Loss Chart",
+   "description": "LMR-400 coax specs: 50 ohm low-loss cable, 0.405 in OD, foam dielectric, double shield, loss of 1.5 dB at 150 MHz to 6.8 dB per 100 ft at 2.5 GHz.",
+   "quick_answer": "LMR-400 is a 50 ohm low-loss coax, 0.405 inches in diameter, with foam dielectric and a foil plus braid shield. It loses about 3.9 dB per 100 feet at 900 MHz, far less than RG58 or RG8X.",
+   "overview": "LMR-400 from Times Microwave Systems is the go-to low-loss feedline for cellular signal boosters, Wi-Fi point-to-point links, LMR and public safety radio, GPS timing antennas and ham radio at VHF and UHF. Its copper-clad aluminum center conductor, gas-injected foam polyethylene dielectric and bonded aluminum tape plus tinned copper braid shield combine low loss with very good shielding. Published attenuation is about 1.5 dB per 100 feet at 150 MHz, 2.7 dB at 450 MHz, 3.9 dB at 900 MHz and 6.8 dB at 2.5 GHz. Many cables sold as LMR-400 equivalents use generic names such as 400-series low loss, and quality varies. The trade-offs are stiffness and a minimum bend radius of about 1 inch, so use a short, flexible jumper at the radio. Ultraflex and DB (direct burial) versions exist for specific needs. Use N-type connectors for best performance at higher frequencies.",
+   "faqs": [
+    {
+     "q": "How much loss does LMR-400 have?",
+     "a": "About 1.5 dB per 100 ft at 150 MHz, 2.7 dB at 450 MHz, 3.9 dB at 900 MHz and 6.8 dB at 2.5 GHz."
+    },
+    {
+     "q": "Is LMR-400 good for cell boosters?",
+     "a": "Yes. Its low loss at cellular frequencies makes it one of the most common choices for booster antenna runs."
+    },
+    {
+     "q": "What is the impedance of LMR-400?",
+     "a": "50 ohms."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "single-mode-fiber-os2",
+  "path": "cable/single-mode-fiber-os2/",
+  "name": "Single-Mode Fiber (OS2)",
+  "group": "Coax & Fiber",
+  "volt": "N/A (dielectric optical fiber)",
+  "temp": "Typically -40 C to 75 C (outdoor); indoor per jacket",
+  "cond": "Glass, 9/125 um core/cladding",
+  "ins": "Yellow jacket (TIA-598); tight-buffered or loose tube",
+  "imp": "N/A",
+  "code": "TIA-568.3-D, ITU-T G.652.D; NEC Article 770 (OFNR, OFNP, OFN)",
+  "extra": [
+   [
+    "Wavelength",
+    "1310 / 1550 nm"
+   ],
+   [
+    "Attenuation",
+    "<= 0.4 dB/km (OS2 cabled spec)"
+   ],
+   [
+    "Reach",
+    "10 km to 80+ km depending on optics"
+   ]
+  ],
+  "rel": [
+   "multi-mode-fiber-om3-om4",
+   "single-mode-vs-multi-mode-fiber",
+   "cat6a",
+   "lmr-400",
+   "rg6",
+   "cat6-vs-cat6a"
+  ],
+  "content": {
+   "title": "OS2 Single-Mode Fiber Specs: 9/125, Distance & Wavelength",
+   "description": "OS2 single-mode fiber specs: 9/125 micron core, 1310 and 1550 nm, 0.4 dB/km loss, yellow jacket, 10 km+ reach, TIA-568.3 and NEC Article 770 ratings.",
+   "quick_answer": "OS2 single-mode fiber has a 9 micron core and 125 micron cladding and runs at 1310 or 1550 nm with about 0.4 dB of loss per km. It carries 10 Gbps and faster over 10 km or more, and indoor cable is identified by a yellow jacket.",
+   "overview": "Single-mode fiber carries light down a tiny 9 micron core that allows only one propagation path, eliminating the modal dispersion that limits multi-mode fiber. The result is enormous distance and bandwidth: OS2 links routinely run 10 km at 10 Gbps and 100 Gbps, and with the right optics reach 40 to 80 km or more. OS2 replaced the older OS1 designation and is defined by TIA-568.3-D and ITU-T G.652.D, with low water peak glass and cabled attenuation of about 0.4 dB per km at 1310 and 1550 nm. Per TIA-598 color coding, indoor single-mode cable has a yellow jacket. Single-mode optics were once far more expensive than multi-mode, but that gap has narrowed sharply, so many campuses and data centers now install single-mode everywhere for future upgrades. Inside buildings, choose NEC Article 770 ratings such as OFNR for risers and OFNP for plenums. Connectors include LC, SC and MPO, with APC polish for PON and video.",
+   "faqs": [
+    {
+     "q": "How far can single-mode fiber go?",
+     "a": "Typically 10 km at 10 Gbps with standard optics, and 40 to 80 km or more with long-reach optics."
+    },
+    {
+     "q": "What color is single-mode fiber?",
+     "a": "Indoor single-mode cable uses a yellow jacket under TIA-598. Outdoor cable is usually black."
+    },
+    {
+     "q": "What is the difference between OS1 and OS2?",
+     "a": "OS2 uses low water peak fiber with lower attenuation, about 0.4 dB/km, and is intended for longer and outdoor runs. OS1 is an older, tight-buffered indoor specification."
+    }
+   ]
+  }
+ },
+ {
+  "type": "cable",
+  "slug": "multi-mode-fiber-om3-om4",
+  "path": "cable/multi-mode-fiber-om3-om4/",
+  "name": "Multi-Mode Fiber (OM3 / OM4)",
+  "group": "Coax & Fiber",
+  "volt": "N/A (dielectric optical fiber)",
+  "temp": "Typically 0 C to 70 C indoor (per jacket)",
+  "cond": "Glass, 50/125 um core/cladding, laser-optimized",
+  "ins": "Aqua jacket (OM3/OM4); OM4 sometimes violet",
+  "imp": "N/A",
+  "code": "TIA-568.3-D, ISO/IEC 11801 OM3/OM4; NEC Article 770",
+  "extra": [
+   [
+    "Wavelength",
+    "850 nm (VCSEL)"
+   ],
+   [
+    "10GBASE-SR reach",
+    "OM3 300 m / OM4 400 m"
+   ],
+   [
+    "Modal bandwidth",
+    "OM3 2,000 / OM4 4,700 MHz-km (EMB at 850 nm)"
+   ],
+   [
+    "Attenuation",
+    "<= 3.0 dB/km at 850 nm (cabled 3.5)"
+   ]
+  ],
+  "rel": [
+   "single-mode-fiber-os2",
+   "single-mode-vs-multi-mode-fiber",
+   "cat6a",
+   "cat6-vs-cat6a",
+   "cat6",
+   "rg6"
+  ],
+  "content": {
+   "title": "OM3 vs OM4 Multimode Fiber Specs: 50/125, Distance & Color",
+   "description": "OM3 and OM4 multimode fiber specs: 50/125 micron, 850 nm, aqua or violet jacket, 10G to 300 m and 400 m, modal bandwidth and NEC 770 cable ratings.",
+   "quick_answer": "OM3 and OM4 are laser-optimized 50/125 micron multimode fibers that run at 850 nm. OM3 supports 10 Gbps to 300 m and OM4 to 400 m, and both typically use an aqua jacket, with OM4 sometimes violet.",
+   "overview": "OM3 and OM4 are the standard multimode fibers in US data centers, enterprise backbones and in-building links. Both use a 50 micron core with 125 micron cladding, designed for low-cost 850 nm VCSEL lasers. The difference is effective modal bandwidth: OM3 is rated 2,000 MHz-km and OM4 4,700 MHz-km, which lets OM4 carry the same signal farther. For 10GBASE-SR, OM3 reaches 300 m and OM4 400 m; at 40G and 100G with parallel optics, reach drops to about 100 m and 150 m. Under TIA-598 both commonly use aqua jackets, and many manufacturers color OM4 violet, sometimes called Erika violet, to tell them apart. OM3 and OM4 can be mated with each other, but not with older 62.5 micron OM1 without significant loss. Connectors are usually LC duplex or MPO for parallel optics. Choose OFNR or OFNP NEC Article 770 ratings to match the installation space.",
+   "faqs": [
+    {
+     "q": "What is the difference between OM3 and OM4?",
+     "a": "OM4 has higher modal bandwidth (4,700 vs 2,000 MHz-km), giving longer reach: 400 m vs 300 m at 10 Gbps."
+    },
+    {
+     "q": "What color is OM4 fiber?",
+     "a": "Aqua is standard for OM3 and OM4, but many OM4 cables use a violet jacket to distinguish them."
+    },
+    {
+     "q": "Can I connect OM3 to OM4?",
+     "a": "Yes, both are 50 micron fiber and can be mated, though the link performs to the lower OM3 specification."
+    }
+   ]
+  }
+ }
+]

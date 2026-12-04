@@ -1,0 +1,225 @@
+#!/usr/bin/env node
+// Zero-dependency static generator: data/*.json -> dist/*.html, sitemap.xml, robots.txt
+'use strict';
+const fs = require('fs');
+const path = require('path');
+
+let BASE = process.env.BASE_URL || 'https://flames-ui.github.io/cable-wire-reference/';
+if (!BASE.endsWith('/')) BASE += '/';
+const BUILD_DATE = new Date().toISOString().slice(0, 10);
+const DIST = path.join(__dirname, 'dist');
+const SITE = 'Cable & Wire Reference';
+
+const load = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, 'data', f), 'utf8'));
+const gauges = load('gauges.json');
+const pinouts = load('pinouts.json');
+const codes = load('wire-codes.json');
+const comps = load('comparisons.json');
+const conv = load('conversions.json');
+const all = [...gauges, ...pinouts, ...codes, ...comps];
+const bySlug = Object.fromEntries(all.map((p) => [p.slug, p]));
+
+const esc = (s) => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const url = (p) => BASE + (p.path || '');
+const link = (p, label) => `<a href="${url(p)}">${esc(label || p.name)}</a>`;
+const amp = (v) => (v == null ? 'N/A' : v + 'A');
+const td = (cells, th) => '<tr>' + cells.map((c) => `<${th ? 'th' : 'td'}>${c}</${th ? 'th' : 'td'}>`).join('') + '</tr>';
+const table = (head, rows) => `<table border="1" cellpadding="5" cellspacing="0">\n${td(head, true)}\n${rows.map((r) => td(r)).join('\n')}\n</table>`;
+const kv = (pairs) => table(['Spec', 'Value'], pairs.map(([a, b]) => [esc(a), esc(b)]));
+
+// ---------- related pages (always 6) ----------
+const GAUGE_XLINKS = {
+  awg: ['nm-b-romex', 'thhn', 'copper-vs-aluminum-wire', 'stranded-vs-solid-wire'],
+  metric: ['copper-vs-aluminum-wire', 'pv-solar-wire', 'thhn', 'stranded-vs-solid-wire'],
+};
+function related(p) {
+  const out = [];
+  const push = (s) => { const q = typeof s === 'string' ? bySlug[s] : s; if (q && q.slug !== p.slug && !out.includes(q)) out.push(q); };
+  (p.rel || []).forEach(push);
+  if (p.type === 'awg' || p.type === 'metric') {
+    const list = gauges.filter((g) => g.type === p.type);
+    const i = list.indexOf(p);
+    [list[i - 1], list[i + 1]].forEach((q) => q && push(q));
+    if (p.type === 'metric') push(gauges.find((g) => g.alias === p.near_awg));
+    if (p.type === 'awg' && p.mm2 > 1) push(gauges.filter((g) => g.type === 'metric').sort((a, b) => Math.abs(a.mm2 - p.mm2) - Math.abs(b.mm2 - p.mm2))[0]);
+    const small = p.type === 'awg' && ['20', '22', '24', '26', '28'].includes(p.alias);
+    const cord = p.type === 'awg' && ['16', '18'].includes(p.alias);
+    (small ? ['ul-1007', 'ul-1061', 'cat5e', 'stranded-vs-solid-wire'] : p.a75 >= 85 ? ['ser-cable', 'xhhw-2', 'copper-vs-aluminum-wire', 'thwn-2'] : cord ? ['svt', 'sjoow', 'iec-c13-c14', 'trailer-4-pin'] : GAUGE_XLINKS[p.type]).forEach(push);
+  }
+  const same = all.filter((q) => q.type === p.type && (!p.group || q.group === p.group));
+  same.forEach(push);
+  all.filter((q) => q.type === p.type).forEach(push);
+  return out.slice(0, 6);
+}
+
+// ---------- spec section per type ----------
+function specs(p) {
+  if (p.type === 'awg' || p.type === 'metric') {
+    const rows = [
+      ['Diameter (solid)', `${p.d_in} in (${p.d_mm} mm)`],
+      ['Cross-sectional area', `${p.mm2} mm&sup2; / ${p.cmil.toLocaleString('en-US')} circular mils`],
+      ['Resistance (copper, 20&deg;C / 68&deg;F)', `${p.r_kft} &Omega; per 1,000 ft / ${p.r_km} &Omega; per km`],
+    ];
+    if (p.type === 'metric') rows.push(['Nearest US size (not larger)', `${p.near_awg} AWG`], ['IEC 60364-5-52 typical rating (PVC, conduit in wall)', `${p.iec_amps} A`]);
+    const lbl = p.type === 'metric' ? ` (as ${p.near_awg} AWG)` : '';
+    rows.push(
+      ['NEC ampacity @ 60&deg;C (140&deg;F)' + lbl, amp(p.a60)],
+      ['NEC ampacity @ 75&deg;C (167&deg;F)' + lbl, amp(p.a75)],
+      ['NEC ampacity @ 90&deg;C (194&deg;F)' + lbl, amp(p.a90)],
+      ['Recommended breaker size', esc(p.breaker)],
+      ['Common US applications', esc(p.apps)],
+    );
+    return `<h2>${esc(p.short)} Wire Specifications</h2>\n${table(['Property', 'Value'], rows)}\n<p><small>Ampacity per NEC Table 310.16 (not more than 3 current-carrying conductors, 30&deg;C/86&deg;F ambient). Diameter and resistance above are for solid annealed copper at 20&deg;C. Final sizing depends on terminations (NEC 110.14(C)), derating, and your local AHJ.</small></p>\n${strandTable(p)}\n${cuAlTable(p)}\n${convTable(p)}`;
+  }
+  if (p.type === 'pinout') {
+    let h = `<h2>${esc(p.name.replace(/ Pinout.*$/, ''))} Pinout Table</h2>\n` + table(['Pin', 'Wire Color (US)', 'Signal', 'Voltage / Current', 'Wiring Notes'], p.rows.map((r) => [esc(r.pin), esc(r.color), esc(r.signal), esc(r.volt), esc(r.notes)]));
+    if (p.note) h += `\n<p><small>${esc(p.note)}</small></p>`;
+    if (p.specs.length) h += `\n<h2>Key Specs</h2>\n` + kv(p.specs);
+    return h;
+  }
+  if (p.type === 'cable') {
+    return `<h2>${esc(p.name)} Specifications</h2>\n` + kv([
+      ['Voltage rating', p.volt], ['Max temperature (dry / wet)', p.temp], ['Conductor material', p.cond],
+      ['Insulation / jacket', p.ins], ['Impedance', p.imp], ['NEC / UL code & applications', p.code], ...p.extra]);
+  }
+  if (p.type === 'compare') {
+    return `<h2>${esc(p.x)} vs ${esc(p.y)}: Side-by-Side</h2>\n` + table(['Attribute', esc(p.x), esc(p.y)], p.rows.map((r) => [`<b>${esc(r.attr)}</b>`, esc(r.x), esc(r.y)])) + `\n<p><b>Bottom line:</b> ${esc(p.verdict)}</p>`;
+  }
+}
+
+
+// ---------- master-table sections for gauge pages ----------
+const f3 = (v) => (v == null ? '-' : v);
+function strandTable(p) {
+  const t = p.nec_t8, rows = [];
+  const lab = p.short;
+  if (p.type === 'awg') {
+    rows.push(['Solid', '1', `${t && t.solid_dia ? t.solid_dia : p.d_in} in (${((t && t.solid_dia ? t.solid_dia : p.d_in) * 25.4).toFixed(2)} mm)`, (t ? t.cmil : p.cmil).toLocaleString('en-US'), t && t.cu_solid ? t.cu_solid : '-', t && t.solid_dia ? 'NEC Ch. 9 Table 8' : 'Calculated (ASTM B258)']);
+    if (t) rows.push([`Stranded (Class B)`, `${t.str_n}`, `${t.str_dia} in (${(t.str_dia * 25.4).toFixed(2)} mm)`, t.cmil.toLocaleString('en-US'), t.cu_str, 'NEC Ch. 9 Table 8']);
+  } else {
+    rows.push(['Solid (Class 1)', '1', `${p.d_in} in (${p.d_mm} mm)`, p.cmil.toLocaleString('en-US'), '-', 'Calculated']);
+  }
+  for (const c of p.constructions) rows.push([`${c.n}-strand concentric`, `${c.n} x ${c.strand_in} in (~${c.strand_awg} AWG)`, `${c.od_in} in (${c.od_mm} mm)`, p.cmil.toLocaleString('en-US'), '-', p.type === 'metric' ? `Calculated; IEC 60228 Class 2 min. ${p.iec_class2_strands} strands` : 'Calculated, uncompressed']);
+  return `<h2 id="solid-stranded">${esc(lab)} Solid vs Stranded Dimensions</h2>\n` + table(['Construction', 'Strands', 'Overall Diameter', 'Area (cmil)', 'Cu DC &Omega;/1,000 ft @75&deg;C', 'Source'], rows) +
+    `\n<p><small>Stranded wire has the same copper area (circular mils) and the same NEC ampacity as solid, but a larger overall diameter. Calculated rows use concentric lay geometry; compressed and compact strand is smaller. Check the manufacturer spec sheet for insulated OD.</small></p>`;
+}
+function cuAlTable(p) {
+  const lbl = p.type === 'metric' ? ` (as ${p.near_awg} AWG)` : '';
+  const r = (c, a) => [amp(c), a == null ? 'N/A' : a + 'A'];
+  return `<h2 id="ampacity">${esc(p.short)} Copper vs Aluminum Ampacity${lbl}</h2>\n` + table(['NEC 310.16 Column / Cable Types', 'Copper', 'Aluminum'], [
+    ['60&deg;C: NM-B (Romex), UF-B', ...r(p.a60, p.al60)],
+    ['75&deg;C: THWN, XHHW, USE, SE/SER; most breaker terminals', ...r(p.a75, p.al75)],
+    ['90&deg;C: THHN, THWN-2, XHHW-2 (derating base)', ...r(p.a90, p.al90)],
+  ]) + `\n<p><small>NM-B and UF-B ampacity is limited to the 60&deg;C column (NEC 334.80, 340.80) even though conductors are 90&deg;C rated. Aluminum is not listed below 12 AWG. Overcurrent protection for 14, 12 and 10 AWG copper is capped at 15A, 20A and 30A (NEC 240.4(D)).</small></p>`;
+}
+function convTable(p) {
+  let rows;
+  if (p.type === 'awg') rows = [['AWG', p.alias], ['Circular mils', p.cmil.toLocaleString('en-US')], ['Exact metric area', p.mm2 + ' mm&sup2;'], ['Nearest IEC size below', p.iec_below ? p.iec_below + ' mm&sup2;' : 'Smaller than 0.5 mm&sup2;'], ['Nearest IEC size above', p.iec_above ? p.iec_above + ' mm&sup2;' : '-']];
+  else { const i = conv.iec_to_awg.find((x) => x.mm2 === p.mm2); rows = [['Metric size', p.mm2 + ' mm&sup2;'], ['Circular mils', p.cmil.toLocaleString('en-US')], ['Nearest AWG', i.nearest], ['Next larger AWG/kcmil', i.next_larger], ['Not-larger AWG (used for NEC ampacity above)', p.near_awg + ' AWG']]; }
+  return `<h2 id="conversion">${esc(p.short)} Metric / AWG Conversion</h2>\n` + table(['Conversion', 'Value'], rows) + `\n<p><small>Full bidirectional AWG, kcmil (MCM) and mm&sup2; chart from 28 AWG to 1000 kcmil: <a href="${BASE}#master">Master Wire Table</a>.</small></p>`;
+}
+
+// ---------- page shell ----------
+function jsonld(p, c, pageUrl) {
+  return JSON.stringify({
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'TechArticle', headline: c.title, description: c.description, url: pageUrl, inLanguage: 'en-US',
+        datePublished: BUILD_DATE, dateModified: BUILD_DATE, mainEntityOfPage: pageUrl,
+        author: { '@type': 'Organization', name: SITE }, publisher: { '@type': 'Organization', name: SITE },
+        about: p.name, audience: { '@type': 'Audience', geographicArea: { '@type': 'Country', name: 'United States' } } },
+      { '@type': 'FAQPage', mainEntity: c.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+    ],
+  }).replace(/</g, '\\u003c');
+}
+function page({ p, c, pageUrl, body, isHome }) {
+  return `<!DOCTYPE html>
+<html lang="en-US">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>${esc(c.title)}</title>
+<meta name="description" content="${esc(c.description)}">
+<meta name="geo.region" content="US">
+<link rel="canonical" href="${pageUrl}">
+<link rel="alternate" hreflang="en-US" href="${pageUrl}">
+<script type="application/ld+json">${jsonld(p, c, pageUrl)}</script>
+</head>
+<body>
+${isHome ? '' : `<p><a href="${BASE}">[&larr; Back to Master Cable Cheat Sheet]</a></p>\n`}<h1>${esc(isHome ? 'Master Cable & Wire Cheat Sheet (US / NEC)' : p.name)}</h1>
+<table border="1" cellpadding="8" cellspacing="0"><tr><td><b>Quick Answer: ${esc(c.quick_answer)}</b></td></tr></table>
+<!-- AD_SLOT_TOP --><div id="ad-top" style="min-height:90px;"></div>
+${body}
+<h2>Frequently Asked Questions</h2>
+${c.faqs.map((f) => `<h3>${esc(f.q)}</h3>\n<p>${esc(f.a)}</p>`).join('\n')}
+${isHome ? '' : `<p><small>Master wire tables: <a href="${BASE}#master">Solid/Stranded + Cu/Al Ampacity</a> | <a href="${BASE}#metric">Metric &harr; AWG/MCM</a></small></p>\n<h3>Related Cable &amp; Wire Specs</h3>\n<ul>\n${related(p).map((q) => `<li>${link(q)}</li>`).join('\n')}\n</ul>\n`}<!-- AD_SLOT_BOTTOM --><div id="ad-bottom" style="min-height:90px;"></div>
+<hr>
+<p><small>${SITE} &middot; US reference based on NEC (NFPA 70), TIA/EIA and UL standards. For information only; verify with the current code adopted by your local AHJ and a licensed electrician. Updated ${BUILD_DATE}. <a href="${BASE}">Home</a></small></p>
+</body>
+</html>
+`;
+}
+function subpage(p) {
+  const c = p.content;
+  if (!c) throw new Error('Missing content for ' + p.path);
+  const body = `<h2>Overview</h2>\n<p>${esc(c.overview)}</p>\n${specs(p)}\n<!-- AD_SLOT_MID --><div id="ad-mid" style="min-height:250px;"></div>`;
+  return page({ p, c, pageUrl: url(p), body });
+}
+
+// ---------- homepage ----------
+function home() {
+  const awg = gauges.filter((g) => g.type === 'awg');
+  const met = gauges.filter((g) => g.type === 'metric');
+  const t568b = bySlug['rj45-t568b'].rows, t568a = bySlug['rj45-t568a'].rows;
+  const c = {
+    title: 'Cable & Wire Cheat Sheet: AWG Chart, Pinouts & Color Codes',
+    description: 'Free US cable and wire cheat sheet: AWG to mm2 chart, NEC ampacity, RJ45 T568A/B, USB, HDMI and audio pinouts, AC/DC color codes, coax and fiber specs.',
+    quick_answer: 'For US copper building wire, 14 AWG is protected at 15A, 12 AWG at 20A and 10 AWG at 30A under NEC 240.4(D). This one-page cheat sheet links to 100 detailed wire gauge, pinout, cable code and comparison references.',
+    faqs: [
+      { q: 'What size wire do I need for a 20 amp circuit?', a: 'Use 12 AWG copper for a 20A branch circuit. NEC 240.4(D) limits 12 AWG copper to a 20A overcurrent device, and 14 AWG is limited to 15A.' },
+      { q: 'What is the difference between T568A and T568B?', a: 'Only the orange and green pairs swap positions (pins 1-2 and 3-6). Performance is identical; use the same standard on both ends of a straight-through cable.' },
+      { q: 'What are the standard US electrical wire colors?', a: 'For 120/240V: black and red are hot, white or gray is neutral, and green or bare copper is ground. For 277/480V, brown, orange and yellow hots with gray neutral are common practice.' },
+    ],
+  };
+  const sec = (title, type, group) => `<h3>${title}</h3>\n<p>` + all.filter((p) => p.type === type && (!group || p.group === group)).map((p) => link(p, p.short || p.name.replace(/ (Pinout|Wiring Diagram|Cable Pinout & Specs|Coaxial Cable).*$/, ''))).join(' | ') + '</p>';
+  const body = `<h2>Overview</h2>
+<p>A text-only, US-focused reference for electricians, installers and DIYers. Every table follows the NEC (NFPA 70), TIA-568 and UL standards used in the United States, with Imperial units first and metric in parentheses. Use the summary tables below for quick lookups, then click any linked page for full specs, FAQs and wiring notes.</p>
+<h2 id="master">Master Wire Table: Solid/Stranded, Cu/Al Ampacity, mm&sup2; (28 AWG to 1000 kcmil)</h2>
+<p><small>Ampacity 60/75/90&deg;C per NEC 310.16 (60&deg;C = NM-B/UF-B, 75&deg;C = THWN/XHHW/SER, 90&deg;C = THHN/THWN-2/XHHW-2). Diameters per NEC Ch. 9 Table 8 (bare). 14/12/10 AWG Cu breakers max 15/20/30A.</small></p>
+${table(['Size', 'cmil', 'mm&sup2;', 'Solid in', 'Strand n / in', 'Cu A', 'Al A', 'IEC'], conv.master.map((r) => [r.slug ? `<a href="${BASE}awg/${r.slug}/">${r.size}</a>` : r.size + ' kcmil', r.cmil.toLocaleString('en-US'), r.mm2, r.solid_in || '-', `${r.str_n}/${r.str_in}`, r.cu ? r.cu.join('/') : '-', r.al ? r.al.join('/') : '-', r.iec]))}
+<h2 id="metric">Metric mm&sup2; to AWG / kcmil</h2>
+${table(['mm&sup2;', 'cmil', 'Nearest', 'Next larger'], conv.iec_to_awg.map((r) => { const m = gauges.find((g) => g.type === 'metric' && g.mm2 === r.mm2); return [m ? `<a href="${url(m)}">${r.mm2}</a>` : r.mm2, r.cmil.toLocaleString('en-US'), r.nearest, r.next_larger]; }))}
+<!-- AD_SLOT_MID --><div id="ad-mid" style="min-height:250px;"></div>
+<h2>RJ45 T568A vs T568B</h2>
+${table(['Pin', 'T568A', 'T568B'], t568a.map((r, i) => [r.pin, r.color, t568b[i].color]))}
+<h2>USB Pinouts</h2>
+${table(['Pin', 'USB 2.0 Type-A', 'Micro-B'], [['1', 'VBUS +5V (red)', 'VBUS +5V (red)'], ['2', 'D- (white)', 'D- (white)'], ['3', 'D+ (green)', 'D+ (green)'], ['4', 'GND (black)', 'ID (OTG)'], ['5', '-', 'GND (black)']])}
+<h2>Audio / Video Quick Reference</h2>
+${table(['Connector', 'Pin / Color', 'Signal'], [['XLR 3-pin', '1 / 2 / 3', 'Shield / Hot (+) / Cold (-)'], ['TRS 3.5mm', 'Tip / Ring / Sleeve', 'Left / Right / Ground'], ['TRRS CTIA', 'T / R1 / R2 / S', 'L / R / Ground / Mic'], ['RCA composite', 'Yellow / White / Red', 'Video / Left / Right'], ['RCA component', 'Green / Blue / Red', 'Y / Pb / Pr'], ['HDMI pin 18 / 19', '-', '+5V / Hot Plug Detect']])}
+<h2>US AC &amp; DC Wire Color Codes</h2>
+${table(['System', 'Hot / Positive', 'Neutral / Negative', 'Ground'], [['120/240V AC (NEC 200.6, 250.119)', 'Black, Red (Blue)', 'White or Gray', 'Green or bare'], ['120/208V 3-phase (common practice)', 'Black, Red, Blue', 'White', 'Green'], ['277/480V 3-phase (common practice)', 'Brown, Orange, Yellow', 'Gray', 'Green'], ['DC (automotive / solar)', 'Red (+)', 'Black (-)', 'Green or bare'], ['Trailer 4-pin', 'Brown tail, Yellow L, Green R', 'White ground', '-']])}
+<h2>Coax &amp; Fiber Quick Reference</h2>
+${table(['Cable', 'Impedance / Core', 'Typical Use'], [['RG6', '75 &Omega;', 'Cable TV, satellite, internet'], ['RG59', '75 &Omega;', 'Analog CCTV'], ['RG58', '50 &Omega;', 'Lab, CB jumpers'], ['LMR-400', '50 &Omega;', 'Antenna feedlines'], ['OS2 fiber', '9/125 &micro;m, yellow', 'Long-haul, campus'], ['OM3/OM4 fiber', '50/125 &micro;m, aqua', 'Data center, 10G to 300-400 m']].map((r) => r.map((x) => x)))}
+<h2>All 100 Cable &amp; Wire Reference Pages</h2>
+<p><small>All 20 AWG and 10 metric wire pages are linked from the Master Wire Table and Metric table above.</small></p>
+${sec('Networking Pinouts', 'pinout', 'Networking')}
+${sec('USB &amp; Data Pinouts', 'pinout', 'USB & Data')}
+${sec('Audio &amp; Video Pinouts', 'pinout', 'Audio & Video')}
+${sec('Auto &amp; Power Pinouts', 'pinout', 'Auto & Power')}
+${sec('Building Wire', 'cable', 'Building Wire')}
+${sec('Cords &amp; Hook-Up Wire', 'cable', 'Cords & Hook-Up')}
+${sec('Coax &amp; Fiber', 'cable', 'Coax & Fiber')}
+${sec('Cable Comparisons', 'compare')}`;
+  return page({ p: { name: 'Cable and wire reference', path: '' }, c, pageUrl: BASE, body, isHome: true });
+}
+
+// ---------- write ----------
+fs.rmSync(DIST, { recursive: true, force: true });
+const write = (rel, s) => { const f = path.join(DIST, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, s); };
+write('index.html', home());
+for (const p of all) write(p.path + 'index.html', subpage(p));
+write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  [BASE, ...all.map(url)].map((u) => `<url><loc>${u}</loc><lastmod>${BUILD_DATE}</lastmod></url>`).join('\n') + '\n</urlset>\n');
+write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
+write('.nojekyll', '');
+console.log(`Built ${all.length + 1} pages for ${BASE} on ${BUILD_DATE}`);

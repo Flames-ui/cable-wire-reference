@@ -1,0 +1,1037 @@
+[
+ {
+  "type": "compare",
+  "slug": "thhn-vs-thwn-2",
+  "path": "compare/thhn-vs-thwn-2/",
+  "name": "THHN vs THWN-2",
+  "x": "THHN",
+  "y": "THWN-2",
+  "rows": [
+   {
+    "attr": "Dry rating",
+    "x": "90 C",
+    "y": "90 C"
+   },
+   {
+    "attr": "Wet rating",
+    "x": "Not rated (75 C if dual THWN)",
+    "y": "90 C"
+   },
+   {
+    "attr": "Insulation",
+    "x": "PVC + nylon",
+    "y": "PVC + nylon"
+   },
+   {
+    "attr": "Standard",
+    "x": "UL 83",
+    "y": "UL 83"
+   },
+   {
+    "attr": "Typical use",
+    "x": "Indoor conduit",
+    "y": "Outdoor/underground conduit"
+   },
+   {
+    "attr": "Price",
+    "x": "Same (usually dual-rated)",
+    "y": "Same"
+   }
+  ],
+  "verdict": "Most wire on US shelves is dual-rated THHN/THWN-2, so one spool covers both dry and wet raceways at the 90 C rating.",
+  "rel": [
+   "thhn",
+   "thwn-2",
+   "xhhw-2",
+   "nm-b-vs-uf-b",
+   "12-awg-wire-specs",
+   "copper-vs-aluminum-wire"
+  ],
+  "content": {
+   "title": "THHN vs THWN-2: Differences, Wet Ratings & When to Use",
+   "description": "THHN vs THWN-2 compared: same PVC and nylon construction and 600V rating, but THWN-2 adds a 90C wet rating for outdoor and underground conduit use.",
+   "quick_answer": "THHN and THWN-2 share the same PVC and nylon construction and 600 V rating, but THWN-2 is rated 90°C in wet locations while plain THHN is rated for dry and damp locations only. Most wire sold today is dual-rated THHN/THWN-2, so one spool covers both.",
+   "overview": "The THHN versus THWN-2 question comes up constantly because the two names often appear on the same wire. Both are UL 83 single conductors with thermoplastic PVC insulation and a nylon jacket, rated 600 V and 90°C in dry locations. The difference is moisture. THWN-2 has passed additional water resistance testing and carries a 90°C rating in wet locations, which under the NEC include the inside of any underground or outdoor conduit. Plain THHN cannot legally go there. In practice, nearly all building wire on US shelves is printed THHN/THWN-2, so electricians rarely choose between them. What matters is reading the print on the insulation before pulling wire into a wet raceway, especially with imported or older stock that may only say THHN or THWN. Ampacity and conduit fill are the same for both, and both are usually limited by 75°C terminations at breakers and lugs.",
+   "faqs": [
+    {
+     "q": "Can THHN be used in wet locations?",
+     "a": "Only if it is also marked THWN or THWN-2. Plain THHN is not rated for wet locations such as outdoor or underground conduit."
+    },
+    {
+     "q": "Is THWN-2 the same as THHN?",
+     "a": "The construction is the same, but THWN-2 adds a 90°C wet rating. Most products are dual-rated THHN/THWN-2."
+    },
+    {
+     "q": "Do THHN and THWN-2 have the same ampacity?",
+     "a": "Yes. Both use the same NEC Table 310.16 columns, typically limited to 75°C by terminations."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "nm-b-vs-uf-b",
+  "path": "compare/nm-b-vs-uf-b/",
+  "name": "NM-B vs UF-B",
+  "x": "NM-B",
+  "y": "UF-B",
+  "rows": [
+   {
+    "attr": "Locations",
+    "x": "Dry interior only",
+    "y": "Wet, dry, direct burial"
+   },
+   {
+    "attr": "Jacket",
+    "x": "PVC over paper-wrapped conductors",
+    "y": "Solid PVC molded around conductors"
+   },
+   {
+    "attr": "Jacket color",
+    "x": "White/yellow/orange/black by size",
+    "y": "Gray"
+   },
+   {
+    "attr": "NEC article",
+    "x": "334",
+    "y": "340"
+   },
+   {
+    "attr": "Ampacity basis",
+    "x": "60 C column",
+    "y": "60 C column"
+   },
+   {
+    "attr": "Stripping",
+    "x": "Easy",
+    "y": "Harder (solid jacket)"
+   },
+   {
+    "attr": "Cost",
+    "x": "Lower",
+    "y": "Higher"
+   }
+  ],
+  "verdict": "Use NM-B inside walls and ceilings; use UF-B anywhere moisture, burial or outdoor exposure is involved.",
+  "rel": [
+   "nm-b-romex",
+   "uf-b-direct-burial",
+   "thwn-2",
+   "mc-cable",
+   "12-awg-wire-specs",
+   "14-awg-wire-specs"
+  ],
+  "content": {
+   "title": "NM-B vs UF-B: Romex vs Direct Burial Cable Compared",
+   "description": "NM-B vs UF-B compared: indoor dry-only Romex vs gray direct burial cable. Jackets, wet ratings, NEC Articles 334 and 340, ampacity, cost and best uses.",
+   "quick_answer": "NM-B (Romex) is for dry indoor locations only, while UF-B is rated for wet locations and direct burial with a solid gray jacket. Both use the 60°C ampacity column, so a 12/2 cable of either type is protected at 20 A.",
+   "overview": "NM-B and UF-B look like close cousins, and they share much: 600 V ratings, 90°C conductors limited to 60°C ampacity, a bare ground and the same common gauges. The difference is where they can go. NM-B has individually insulated conductors wrapped in paper and a loose PVC jacket, which is quick to strip but absorbs moisture, so NEC Article 334 limits it to dry locations inside walls, floors and ceilings. UF-B molds its conductors into a solid gray thermoplastic jacket that resists water, fungus and corrosion, letting NEC Article 340 approve it for wet locations, outdoor runs and direct burial at the depths in Table 300.5. UF-B can also be used indoors anywhere NM-B is allowed, but it costs more and is harder to strip and bend. Most electricians use NM-B for interior circuits and switch to UF-B only for buried feeds, outdoor outlets and damp crawl spaces.",
+   "faqs": [
+    {
+     "q": "Can I use NM-B underground?",
+     "a": "No. NM-B is limited to dry locations. Use UF-B for direct burial or THWN-2 conductors in conduit."
+    },
+    {
+     "q": "Can UF-B be used inside a house?",
+     "a": "Yes. UF-B is permitted anywhere NM-B is permitted, plus wet and direct burial locations."
+    },
+    {
+     "q": "Is UF-B more expensive than NM-B?",
+     "a": "Yes, UF-B typically costs more per foot and takes more effort to strip and install."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "soow-vs-sjoow",
+  "path": "compare/soow-vs-sjoow/",
+  "name": "SOOW vs SJOOW",
+  "x": "SOOW",
+  "y": "SJOOW",
+  "rows": [
+   {
+    "attr": "Voltage",
+    "x": "600 V",
+    "y": "300 V"
+   },
+   {
+    "attr": "Service class",
+    "x": "Extra-hard usage",
+    "y": "Hard usage (junior)"
+   },
+   {
+    "attr": "Jacket thickness",
+    "x": "Thicker",
+    "y": "Thinner"
+   },
+   {
+    "attr": "Flexibility",
+    "x": "Stiffer",
+    "y": "More flexible, lighter"
+   },
+   {
+    "attr": "Oil/water resistant",
+    "x": "Yes",
+    "y": "Yes"
+   },
+   {
+    "attr": "Typical use",
+    "x": "Industrial, construction, motors",
+    "y": "Extension cords, light tools"
+   }
+  ],
+  "verdict": "Pick SOOW for 480 V equipment or abusive job sites; SJOOW is plenty for 120/240 V extension cords and lighter tools.",
+  "rel": [
+   "soow",
+   "sjoow",
+   "seoow",
+   "type-w",
+   "svt",
+   "stranded-vs-solid-wire"
+  ],
+  "content": {
+   "title": "SOOW vs SJOOW: 600V vs 300V Portable Cord Differences",
+   "description": "SOOW vs SJOOW compared: 600V extra-hard usage vs 300V junior hard service cord, jacket thickness, flexibility, weight and the right cord for each job.",
+   "quick_answer": "SOOW is rated 600 V for extra-hard usage with a thicker jacket, while SJOOW is rated 300 V for hard usage with a thinner, lighter jacket. Both are oil-resistant inside and out and rated for outdoor wet use.",
+   "overview": "SOOW and SJOOW differ by a single letter, J for junior service, but it changes what each cord is for. SOOW carries a 600 V rating and the extra-hard usage classification in NEC Table 400.4, with a heavy jacket that survives being dragged across concrete, run over and exposed to oil and weather on construction sites and in factories. SJOOW has a 300 V rating and a thinner jacket, making it lighter and easier to coil and handle, but it is classified only as hard usage. Both have oil-resistant insulation and jackets and are suitable for wet and outdoor locations. For 480 V motors, three-phase equipment and harsh industrial use, SOOW is the right pick. For 120 V and 240 V tools, extension cords, portable lighting and lighter machinery, SJOOW saves cost and weight. Ampacity comes from NEC Table 400.5(A) and is identical for the same gauge and conductor count.",
+   "faqs": [
+    {
+     "q": "What does the J mean in SJOOW?",
+     "a": "J stands for junior service, meaning a 300 V rating and a thinner jacket than standard service cord."
+    },
+    {
+     "q": "Can I use SJOOW on 480V equipment?",
+     "a": "No. SJOOW is rated 300 V, so 480 V equipment requires a 600 V cord such as SOOW or SEOOW."
+    },
+    {
+     "q": "Do SOOW and SJOOW have the same ampacity?",
+     "a": "Yes, for the same gauge and number of conductors, per NEC Table 400.5(A)."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "copper-vs-aluminum-wire",
+  "path": "compare/copper-vs-aluminum-wire/",
+  "name": "Copper vs Aluminum",
+  "x": "Copper",
+  "y": "Aluminum",
+  "rows": [
+   {
+    "attr": "Conductivity",
+    "x": "100% IACS",
+    "y": "~61% IACS"
+   },
+   {
+    "attr": "Size for same amps",
+    "x": "Smaller",
+    "y": "About 2 AWG sizes larger"
+   },
+   {
+    "attr": "Weight",
+    "x": "~3.3x heavier per ampacity",
+    "y": "Lighter"
+   },
+   {
+    "attr": "Cost",
+    "x": "Higher",
+    "y": "Lower, especially in feeders"
+   },
+   {
+    "attr": "Terminations",
+    "x": "Any listed lug",
+    "y": "Must be AL-rated (CO/ALR or AL/CU), anti-oxidant"
+   },
+   {
+    "attr": "Typical residential use",
+    "x": "Branch circuits",
+    "y": "Service entrance and feeders (AA-8000 alloy)"
+   }
+  ],
+  "verdict": "Copper wins for branch circuits; modern AA-8000 aluminum is a code-compliant, cheaper choice for large feeders and services when terminated correctly.",
+  "rel": [
+   "ser-cable",
+   "xhhw-2",
+   "0000-awg-wire-specs",
+   "2-awg-wire-specs",
+   "thhn",
+   "stranded-vs-solid-wire"
+  ],
+  "content": {
+   "title": "Copper vs Aluminum Wire: Ampacity, Cost & Sizing Compared",
+   "description": "Copper vs aluminum wire compared: conductivity, NEC ampacity, upsizing rules, cost, weight, AA-8000 alloy and termination requirements for US installs.",
+   "quick_answer": "Copper conducts about 60 percent better than aluminum, so aluminum must usually be upsized about two AWG sizes to carry the same current. Modern AA-8000 aluminum is code-compliant and much cheaper for large feeders and services when terminated on AL-rated lugs.",
+   "overview": "Copper is the default for US branch circuits, but aluminum dominates large feeders and utility services because of cost and weight. Aluminum has roughly 61 percent of copper's conductivity, so NEC Table 310.16 assigns it lower ampacity: for example, 2 AWG aluminum is rated 90 A at 75°C compared with 115 A for copper. Aluminum's reputation suffers from the 1960s and 1970s, when small-gauge branch wiring made from older alloys caused loose, overheating connections. Today's AA-8000 series alloys, required for building wire since the early 1980s, resist creep and are proven safe when installed on lugs rated AL/CU, torqued to specification and treated with anti-oxidant where the manufacturer calls for it. The savings are substantial on 100 A and larger feeders, where 4/0 aluminum SER commonly serves 200 A homes under NEC 310.12. For 15 A and 20 A circuits, copper remains the norm because devices and terminals for aluminum are limited.",
+   "faqs": [
+    {
+     "q": "Is aluminum wire safe?",
+     "a": "Modern AA-8000 aluminum building wire is safe when terminated on AL-rated lugs with correct torque. Problems mostly came from older small-gauge branch wiring."
+    },
+    {
+     "q": "What size aluminum wire equals copper?",
+     "a": "Aluminum is typically about two AWG sizes larger for the same ampacity, such as 2 AWG aluminum versus 4 AWG copper."
+    },
+    {
+     "q": "Why is aluminum used for service entrance wire?",
+     "a": "It is much cheaper and lighter than copper in large sizes, and NEC 310.12 allows 4/0 aluminum for 200 A dwelling services."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "cat5e-vs-cat6",
+  "path": "compare/cat5e-vs-cat6/",
+  "name": "Cat5e vs Cat6",
+  "x": "Cat5e",
+  "y": "Cat6",
+  "rows": [
+   {
+    "attr": "Bandwidth",
+    "x": "100 MHz",
+    "y": "250 MHz"
+   },
+   {
+    "attr": "1 Gbps distance",
+    "x": "100 m",
+    "y": "100 m"
+   },
+   {
+    "attr": "10 Gbps distance",
+    "x": "Not specified",
+    "y": "37-55 m"
+   },
+   {
+    "attr": "Crosstalk",
+    "x": "Higher",
+    "y": "Lower (spline, tighter twist)"
+   },
+   {
+    "attr": "Conductor",
+    "x": "24 AWG typical",
+    "y": "23 AWG typical"
+   },
+   {
+    "attr": "Cost",
+    "x": "Lower",
+    "y": "~20-50% higher"
+   }
+  ],
+  "verdict": "Cat5e still handles gigabit to 100 m; choose Cat6 for new runs where short 10 Gbps links or extra headroom matter.",
+  "rel": [
+   "cat5e",
+   "cat6",
+   "cat6-vs-cat6a",
+   "rj45-t568b",
+   "t568a-vs-t568b",
+   "cat6a"
+  ],
+  "content": {
+   "title": "Cat5e vs Cat6: Speed, Bandwidth, Distance & Cost Compared",
+   "description": "Cat5e vs Cat6 compared: 100 MHz vs 250 MHz, 1 Gbps vs 10 Gbps to 55 m, crosstalk, gauge, cost and which Ethernet cable to choose for homes and offices.",
+   "quick_answer": "Cat5e is rated for 100 MHz and gigabit Ethernet to 100 m, while Cat6 is rated for 250 MHz and adds 10 Gbps support up to about 55 m. Both use the same RJ45 connectors and T568A or T568B wiring.",
+   "overview": "For most homes and small offices, the honest answer is that both Cat5e and Cat6 will deliver gigabit internet and gigabit networking over a full 100 meter run. The difference shows up at higher speeds and in noisy environments. Cat6 more than doubles the rated bandwidth to 250 MHz, uses tighter twists and often a plastic spline to separate the pairs, and usually has slightly heavier 23 AWG conductors. Those improvements reduce crosstalk and let Cat6 carry 10GBASE-T over roughly 37 to 55 meters, while Cat5e is not rated for 10 Gbps at all, though it usually handles 2.5 Gbps. Cat6 costs a bit more, is stiffer and needs Cat6-rated jacks to pass certification. If you are pulling new cable through walls, the extra headroom of Cat6 is usually worth it. For patch cords and simple gigabit runs, Cat5e remains perfectly adequate.",
+   "faqs": [
+    {
+     "q": "Is Cat6 faster than Cat5e?",
+     "a": "For gigabit, they perform the same. Cat6 supports 10 Gbps over shorter runs of up to about 55 m, while Cat5e is rated for 1 Gbps."
+    },
+    {
+     "q": "Can I use Cat6 cable with Cat5e jacks?",
+     "a": "Yes, they are compatible, but the link will only be certified to Cat5e performance."
+    },
+    {
+     "q": "Should I install Cat5e or Cat6 in a new house?",
+     "a": "Cat6 is the better choice for new in-wall runs because the cost difference is small and it supports faster speeds."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "cat6-vs-cat6a",
+  "path": "compare/cat6-vs-cat6a/",
+  "name": "Cat6 vs Cat6a",
+  "x": "Cat6",
+  "y": "Cat6a",
+  "rows": [
+   {
+    "attr": "Bandwidth",
+    "x": "250 MHz",
+    "y": "500 MHz"
+   },
+   {
+    "attr": "10 Gbps distance",
+    "x": "37-55 m",
+    "y": "100 m"
+   },
+   {
+    "attr": "Alien crosstalk",
+    "x": "Not specified",
+    "y": "Specified/controlled"
+   },
+   {
+    "attr": "Outer diameter",
+    "x": "~0.24 in",
+    "y": "~0.29-0.35 in"
+   },
+   {
+    "attr": "PoE++ (90 W) heat",
+    "x": "OK",
+    "y": "Better (larger conductors)"
+   },
+   {
+    "attr": "Cost",
+    "x": "Lower",
+    "y": "Higher, harder to pull"
+   }
+  ],
+  "verdict": "Choose Cat6a when you need guaranteed 10GBASE-T to 100 m or high-power PoE bundles; Cat6 is fine for gigabit and short 10G runs.",
+  "rel": [
+   "cat6",
+   "cat6a",
+   "cat5e-vs-cat6",
+   "single-mode-vs-multi-mode-fiber",
+   "rj45-t568b",
+   "cat5e"
+  ],
+  "content": {
+   "title": "Cat6 vs Cat6a: 10Gbps Distance, Size, PoE & Cost Compared",
+   "description": "Cat6 vs Cat6a compared: 250 MHz vs 500 MHz, 10 Gbps at 55 m vs 100 m, alien crosstalk, cable diameter, PoE++ heat and which one you should install.",
+   "quick_answer": "Cat6a doubles Cat6 bandwidth to 500 MHz and supports 10 Gbps over the full 100 m, compared with about 37 to 55 m for Cat6. It is thicker, stiffer and costs more, but handles high-power PoE bundles better.",
+   "overview": "Cat6 and Cat6a both use the same RJ45 connectors and color codes, and both easily handle gigabit Ethernet. The choice comes down to whether you need guaranteed 10 Gbps at full length and how much power you will push over the cable. Cat6a is specified to 500 MHz and controls alien crosstalk between neighboring cables, so 10GBASE-T works across the full 100 meter channel. Cat6 is rated to 250 MHz and supports 10 Gbps only on shorter runs. Cat6a's extra insulation and separation make it noticeably larger, often 0.29 to 0.35 inches in diameter, which reduces how many cables fit in conduit, trays and patch panels and increases bend radius. Its larger conductors also run cooler in big bundles carrying 60 to 90 W PoE++, a growing concern for Wi-Fi 6E and Wi-Fi 7 access points. For new commercial wireless drops and backbones, Cat6a is the safer long-term choice.",
+   "faqs": [
+    {
+     "q": "Do I need Cat6a for 10 Gigabit?",
+     "a": "For runs longer than about 55 m, yes. Cat6 can handle 10 Gbps only on shorter runs."
+    },
+    {
+     "q": "Is Cat6a backward compatible with Cat6?",
+     "a": "Yes. Cat6a uses the same RJ45 connectors and works with Cat6 and Cat5e equipment."
+    },
+    {
+     "q": "Why is Cat6a so thick?",
+     "a": "Extra insulation, pair separation or shielding is needed to control alien crosstalk at 500 MHz."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "t568a-vs-t568b",
+  "path": "compare/t568a-vs-t568b/",
+  "name": "T568A vs T568B",
+  "x": "T568A",
+  "y": "T568B",
+  "rows": [
+   {
+    "attr": "Pin 1-2 pair",
+    "x": "White/Green, Green",
+    "y": "White/Orange, Orange"
+   },
+   {
+    "attr": "Pin 3-6 pair",
+    "x": "White/Orange, Orange",
+    "y": "White/Green, Green"
+   },
+   {
+    "attr": "Pins 4-5, 7-8",
+    "x": "Blue, Brown (same)",
+    "y": "Blue, Brown (same)"
+   },
+   {
+    "attr": "Performance",
+    "x": "Identical",
+    "y": "Identical"
+   },
+   {
+    "attr": "Common in",
+    "x": "US government, residential specs",
+    "y": "US commercial installs"
+   },
+   {
+    "attr": "Mixing ends",
+    "x": "Makes a crossover cable",
+    "y": "Makes a crossover cable"
+   }
+  ],
+  "verdict": "Electrically identical; pick one and use it on both ends of every cable in the building. T568B is the more common US commercial default.",
+  "rel": [
+   "rj45-t568a",
+   "rj45-t568b",
+   "rj45-crossover",
+   "cat5e",
+   "cat6",
+   "cat5e-vs-cat6"
+  ],
+  "content": {
+   "title": "T568A vs T568B: Wiring Differences & Which One to Use",
+   "description": "T568A vs T568B compared: only the orange and green pairs swap on pins 1-2 and 3-6. Performance, US government and commercial use, and mixing standards.",
+   "quick_answer": "T568A and T568B differ only in swapping the orange and green pairs on pins 1-2 and 3-6. They perform identically, so pick one standard and use it on both ends of every cable.",
+   "overview": "T568A and T568B are the two wiring patterns defined by ANSI/TIA-568 for RJ45 jacks and plugs, and they cause more confusion than they deserve. In T568A, the green pair lands on pins 1 and 2 and the orange pair is split across pins 3 and 6. In T568B those two pairs trade places. The blue and brown pairs stay on pins 4-5 and 7-8 in both. Since each pair is still twisted and the signals still travel on matched pairs, speed, distance and PoE performance are identical. The standard prefers T568A, and US government and many residential specs require it, while T568B became the common default in US commercial installations and pre-made patch cords. The only real mistake is mixing them, because a cable with A on one end and B on the other is a crossover. Check existing jacks in a building and match them for every new termination.",
+   "faqs": [
+    {
+     "q": "Is T568A or T568B faster?",
+     "a": "Neither. They are electrically identical and support the same speeds and distances."
+    },
+    {
+     "q": "Which is more common, T568A or T568B?",
+     "a": "T568B is more common in US commercial installs and patch cords, while T568A is required for US government work and many homes."
+    },
+    {
+     "q": "Can I mix T568A and T568B in a network?",
+     "a": "Individual cables must use the same standard on both ends. Different cables in a network can technically differ, but staying consistent avoids confusion."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "single-mode-vs-multi-mode-fiber",
+  "path": "compare/single-mode-vs-multi-mode-fiber/",
+  "name": "Single-Mode (OS2) vs Multi-Mode (OM3/OM4)",
+  "x": "Single-Mode (OS2)",
+  "y": "Multi-Mode (OM3/OM4)",
+  "rows": [
+   {
+    "attr": "Core",
+    "x": "9 um",
+    "y": "50 um"
+   },
+   {
+    "attr": "Wavelength",
+    "x": "1310/1550 nm",
+    "y": "850 nm"
+   },
+   {
+    "attr": "Distance at 10G",
+    "x": "10 km+",
+    "y": "300-400 m"
+   },
+   {
+    "attr": "Jacket color",
+    "x": "Yellow",
+    "y": "Aqua (OM4 sometimes violet)"
+   },
+   {
+    "attr": "Optics cost",
+    "x": "Higher (historically)",
+    "y": "Lower"
+   },
+   {
+    "attr": "Best for",
+    "x": "Campus, long-haul, ISP",
+    "y": "Data center, in-building"
+   }
+  ],
+  "verdict": "Multi-mode is cheaper for runs under ~400 m inside buildings; single-mode is the future-proof choice for anything longer or campus-wide.",
+  "rel": [
+   "single-mode-fiber-os2",
+   "multi-mode-fiber-om3-om4",
+   "cat6a",
+   "cat6-vs-cat6a",
+   "lmr-400",
+   "rg6"
+  ],
+  "content": {
+   "title": "Single-Mode vs Multimode Fiber: Distance, Cost & Color Guide",
+   "description": "Single-mode vs multimode fiber compared: 9 vs 50 micron core, 1310/1550 vs 850 nm, 10 km vs 400 m reach, yellow vs aqua jackets, optics cost and best uses.",
+   "quick_answer": "Single-mode fiber has a 9 micron core and carries signals 10 km or more, while OM3/OM4 multimode has a 50 micron core and reaches 300 to 400 m at 10 Gbps. Single-mode cable is usually yellow and multimode is aqua.",
+   "overview": "Choosing between single-mode and multimode fiber starts with distance. Single-mode fiber's tiny 9 micron core allows only one light path, so signals travel tens of kilometers with little distortion, making it the standard for ISPs, campus backbones, FTTH and links between buildings. Multimode fiber's larger 50 micron core accepts light from inexpensive 850 nm VCSEL lasers but spreads the signal across many paths, limiting 10 Gbps links to about 300 m on OM3 and 400 m on OM4, and less at 40G and 100G. For years, multimode optics cost far less, which made it the default inside data centers and buildings. That price gap has narrowed sharply, and single-mode optics now cost little more for many speeds. The cables themselves cost about the same. Many designers now install single-mode for anything new to avoid future re-cabling, keeping multimode for short data center links and existing plants.",
+   "faqs": [
+    {
+     "q": "Which is better, single-mode or multimode fiber?",
+     "a": "Single-mode is better for long distances and future upgrades. Multimode can be cheaper for short runs under about 400 m with existing optics."
+    },
+    {
+     "q": "Can you connect single-mode to multimode fiber?",
+     "a": "Not directly. Mixing them causes severe loss; you need a media converter or mode-conditioning patch cord in specific cases."
+    },
+    {
+     "q": "What color is multimode fiber?",
+     "a": "OM3 and OM4 are typically aqua, OM4 is sometimes violet, and older OM1 and OM2 are orange."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "rg6-vs-rg59",
+  "path": "compare/rg6-vs-rg59/",
+  "name": "RG6 vs RG59",
+  "x": "RG6",
+  "y": "RG59",
+  "rows": [
+   {
+    "attr": "Impedance",
+    "x": "75 ohm",
+    "y": "75 ohm"
+   },
+   {
+    "attr": "Center conductor",
+    "x": "18 AWG",
+    "y": "20-23 AWG"
+   },
+   {
+    "attr": "Loss at 1 GHz",
+    "x": "~6 dB/100 ft",
+    "y": "~10+ dB/100 ft (approx.)"
+   },
+   {
+    "attr": "Shielding",
+    "x": "Foil + braid (dual/quad)",
+    "y": "Usually braid only"
+   },
+   {
+    "attr": "Best for",
+    "x": "Cable TV, satellite, internet",
+    "y": "Analog CCTV, short baseband video"
+   },
+   {
+    "attr": "Connector",
+    "x": "F-type",
+    "y": "BNC or F-type"
+   }
+  ],
+  "verdict": "Use RG6 for anything above ~50 MHz (TV, satellite, cable modems); RG59 is only for short analog video and older CCTV runs.",
+  "rel": [
+   "rg6",
+   "rg59",
+   "rg11",
+   "50-ohm-vs-75-ohm-coax",
+   "rca-av",
+   "rg58"
+  ],
+  "content": {
+   "title": "RG6 vs RG59: Coax Differences for TV, Internet & CCTV",
+   "description": "RG6 vs RG59 compared: both 75 ohm, but RG6 has an 18 AWG center, better shielding and lower loss for TV and internet, while RG59 suits analog CCTV.",
+   "quick_answer": "RG6 and RG59 are both 75 ohm coax, but RG6 has a thicker 18 AWG center conductor, better shielding and much lower loss at high frequencies. Use RG6 for cable TV, satellite and internet, and RG59 only for analog CCTV and short video runs.",
+   "overview": "RG6 and RG59 look similar and use the same F or BNC connectors, but they are built for different jobs. RG59's thinner center conductor and dielectric were fine for early cable TV systems with few channels, and they still work well for baseband analog and HD-over-coax security cameras, which use low frequencies. Modern cable TV, satellite and DOCSIS internet push signals to 1 GHz and beyond, where RG59 loses roughly twice as much signal per foot as RG6. RG6 adds a larger 18 AWG conductor, foam dielectric and usually foil plus braid shielding, which rejects interference from Wi-Fi, LTE and other RF sources. Internet providers generally require RG6 for modem connections. If you are replacing old cable in a house, swapping RG59 for RG6 can fix pixelation and intermittent internet issues. For security cameras, RG59 Siamese cable remains popular because it bundles power and video in one pull.",
+   "faqs": [
+    {
+     "q": "Can I use RG59 for cable internet?",
+     "a": "It may work over short distances, but RG6 is strongly recommended and often required by providers because of lower loss."
+    },
+    {
+     "q": "Can I use RG6 for CCTV cameras?",
+     "a": "Yes. RG6 works well for CCTV, especially on long runs, though it is thicker and stiffer than RG59."
+    },
+    {
+     "q": "How can I tell RG6 from RG59?",
+     "a": "Check the jacket print. RG6 is also slightly thicker, with a visibly larger center conductor."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "rg58-vs-lmr-400",
+  "path": "compare/rg58-vs-lmr-400/",
+  "name": "RG58 vs LMR-400",
+  "x": "RG58",
+  "y": "LMR-400",
+  "rows": [
+   {
+    "attr": "Impedance",
+    "x": "50 ohm",
+    "y": "50 ohm"
+   },
+   {
+    "attr": "Outer diameter",
+    "x": "0.195 in",
+    "y": "0.405 in"
+   },
+   {
+    "attr": "Loss at 900 MHz",
+    "x": "~16 dB/100 ft (approx.)",
+    "y": "3.9 dB/100 ft"
+   },
+   {
+    "attr": "Flexibility",
+    "x": "Very flexible",
+    "y": "Stiffer"
+   },
+   {
+    "attr": "Power handling",
+    "x": "Low",
+    "y": "High"
+   },
+   {
+    "attr": "Best for",
+    "x": "Short jumpers, lab use",
+    "y": "Antenna feedlines over ~20 ft"
+   }
+  ],
+  "verdict": "RG58 loses most of the signal on long UHF/cellular runs; use LMR-400 for antenna feedlines and keep RG58 for short jumpers.",
+  "rel": [
+   "rg58",
+   "lmr-400",
+   "rg8",
+   "rg213",
+   "50-ohm-vs-75-ohm-coax",
+   "rg6"
+  ],
+  "content": {
+   "title": "RG58 vs LMR-400: Coax Loss, Size & Antenna Feedline Choice",
+   "description": "RG58 vs LMR-400 compared: both 50 ohm, but LMR-400 loses about 3.9 dB per 100 ft at 900 MHz vs roughly 16 dB for RG58. Size, flexibility and uses.",
+   "quick_answer": "RG58 and LMR-400 are both 50 ohm coax, but LMR-400 has roughly a quarter of RG58's loss at 900 MHz. Use LMR-400 for antenna feedlines longer than about 20 feet and keep RG58 for short, flexible jumpers.",
+   "overview": "This comparison matters most for anyone installing a cell signal booster, Wi-Fi bridge, GMRS or ham radio antenna. RG58 is thin, about 0.195 inches, and very flexible, which makes it handy for short patch cables and test leads. Its small conductor and solid dielectric, though, lose signal quickly as frequency rises, roughly 16 dB per 100 feet at 900 MHz by typical published figures. LMR-400 is about twice the diameter, at 0.405 inches, with a foam dielectric and foil plus braid shield, and loses only 3.9 dB per 100 feet at 900 MHz. Since every 3 dB of loss halves your power, a 50-foot RG58 run can waste most of a booster's gain, while LMR-400 keeps most of it. LMR-400 is stiffer, needs larger connectors and costs more per foot. A common approach is LMR-400 for the long run with a short flexible jumper at each end.",
+   "faqs": [
+    {
+     "q": "Is LMR-400 better than RG58?",
+     "a": "For antenna feedlines, yes. LMR-400 has much lower loss, especially at UHF and cellular frequencies, though RG58 is more flexible."
+    },
+    {
+     "q": "How long can RG58 be for an antenna?",
+     "a": "Keep it short, ideally under about 10 to 20 feet at VHF and UHF, to avoid excessive signal loss."
+    },
+    {
+     "q": "Do RG58 and LMR-400 use the same connectors?",
+     "a": "No. LMR-400 needs larger connectors made for 0.405 inch cable, while RG58 uses smaller connectors."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "50-ohm-vs-75-ohm-coax",
+  "path": "compare/50-ohm-vs-75-ohm-coax/",
+  "name": "50 Ohm Coax vs 75 Ohm Coax",
+  "x": "50 Ohm Coax",
+  "y": "75 Ohm Coax",
+  "rows": [
+   {
+    "attr": "Optimized for",
+    "x": "Power handling + low loss balance",
+    "y": "Lowest loss, video"
+   },
+   {
+    "attr": "Examples",
+    "x": "RG58, RG8, RG213, LMR-400",
+    "y": "RG6, RG59, RG11"
+   },
+   {
+    "attr": "Typical use",
+    "x": "Radio, Wi-Fi, cellular, test gear",
+    "y": "TV, satellite, CCTV, SDI video"
+   },
+   {
+    "attr": "Connectors",
+    "x": "BNC, N, SMA, PL-259",
+    "y": "F-type, 75 ohm BNC"
+   },
+   {
+    "attr": "Mismatch effect",
+    "x": "Reflections, higher SWR",
+    "y": "Reflections, ghosting"
+   }
+  ],
+  "verdict": "Match the cable to the equipment: transmitters and antennas expect 50 ohm, TV/video gear expects 75 ohm; mismatches cause reflections and loss.",
+  "rel": [
+   "rg6",
+   "rg58",
+   "lmr-400",
+   "rg59",
+   "rg6-vs-rg59",
+   "rg58-vs-lmr-400"
+  ],
+  "content": {
+   "title": "50 Ohm vs 75 Ohm Coax: Differences, Uses & Mismatch Effects",
+   "description": "50 ohm vs 75 ohm coax compared: why radio and Wi-Fi use 50 ohm and TV and video use 75 ohm, example cables, connectors and what an impedance mismatch does.",
+   "quick_answer": "50 ohm coax is the standard for radio transmitters, antennas, Wi-Fi, cellular and test equipment, while 75 ohm coax is the standard for TV, satellite, CCTV and video. Mixing them causes reflections and signal loss, so match the cable to the equipment.",
+   "overview": "Coax impedance is set by the ratio of the center conductor diameter to the shield diameter and the dielectric material, not by cable length. Early engineers found that about 77 ohms gives the lowest loss in air-dielectric cable, while about 30 ohms gives maximum power handling. 50 ohms became the compromise for radio and RF work, balancing low loss with power handling, which is why transmitters, antennas, two-way radios, Wi-Fi, cellular boosters and lab instruments all use it. 75 ohms sits close to the lowest-loss point and became the standard for receive-only systems like cable TV, satellite, antennas, CCTV and professional SDI video. Connecting a 50 ohm device with 75 ohm cable, or the reverse, causes part of the signal to reflect, raising SWR on transmitters or creating ghosting and dropouts on video. Connectors also differ: F-type is always 75 ohm, while N, SMA and BNC come in both versions.",
+   "faqs": [
+    {
+     "q": "Why is coax 50 ohm or 75 ohm?",
+     "a": "50 ohm balances power handling and low loss for transmitting, while 75 ohm gives near-minimum loss for receiving and video signals."
+    },
+    {
+     "q": "Can I use 75 ohm cable for a radio antenna?",
+     "a": "It is not recommended. The mismatch raises SWR and loses power, so use 50 ohm cable such as RG8 or LMR-400."
+    },
+    {
+     "q": "Is RG6 50 or 75 ohm?",
+     "a": "RG6 is 75 ohm, as are RG59 and RG11. RG58, RG8, RG213 and LMR-400 are 50 ohm."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "hdmi-2-0-vs-hdmi-2-1",
+  "path": "compare/hdmi-2-0-vs-hdmi-2-1/",
+  "name": "HDMI 2.0 vs HDMI 2.1",
+  "x": "HDMI 2.0",
+  "y": "HDMI 2.1",
+  "rows": [
+   {
+    "attr": "Max bandwidth",
+    "x": "18 Gbps (TMDS)",
+    "y": "48 Gbps (FRL)"
+   },
+   {
+    "attr": "Max resolution/refresh",
+    "x": "4K60",
+    "y": "4K120, 8K60, 10K"
+   },
+   {
+    "attr": "VRR / ALLM",
+    "x": "No",
+    "y": "Yes"
+   },
+   {
+    "attr": "eARC",
+    "x": "No (ARC only)",
+    "y": "Yes"
+   },
+   {
+    "attr": "Cable certification",
+    "x": "Premium High Speed",
+    "y": "Ultra High Speed"
+   },
+   {
+    "attr": "Connector",
+    "x": "Type A (same)",
+    "y": "Type A (same)"
+   }
+  ],
+  "verdict": "HDMI 2.1 matters for 4K120 gaming and eARC soundbars; for 4K60 streaming, HDMI 2.0 and a Premium High Speed cable are enough.",
+  "rel": [
+   "hdmi-type-a",
+   "displayport-1-4-vs-hdmi-2-1",
+   "displayport",
+   "usb-c-24-pin",
+   "vga-15-pin",
+   "rca-av"
+  ],
+  "content": {
+   "title": "HDMI 2.0 vs 2.1: Bandwidth, 4K120, eARC & Cables Compared",
+   "description": "HDMI 2.0 vs HDMI 2.1 compared: 18 vs 48 Gbps, 4K60 vs 4K120 and 8K60, VRR, ALLM, eARC, and which certified cable you need for each HDMI version.",
+   "quick_answer": "HDMI 2.1 raises bandwidth from 18 Gbps to 48 Gbps, enabling 4K at 120 Hz, 8K at 60 Hz, VRR and eARC. HDMI 2.0 handles 4K at 60 Hz, which is enough for most streaming and Blu-ray.",
+   "overview": "HDMI 2.0 and HDMI 2.1 use the same Type A connector, which makes it hard to tell them apart by looking. The difference is inside. HDMI 2.0 tops out at 18 Gbps using TMDS signaling, enough for 4K at 60 Hz with HDR. HDMI 2.1 moves to Fixed Rate Link signaling with four data lanes and up to 48 Gbps, unlocking 4K at 120 Hz and 144 Hz, 8K at 60 Hz and 10K with compression. It also adds gaming features like Variable Refresh Rate, Auto Low Latency Mode and Quick Frame Transport, plus eARC for lossless Dolby Atmos to soundbars and receivers. To get full HDMI 2.1 bandwidth you need an Ultra High Speed HDMI cable with the certification label; Premium High Speed cables are rated only for 18 Gbps. HDMI 2.1 matters most for PS5, Xbox Series X and modern PC graphics cards. Streaming devices and cable boxes rarely need it.",
+   "faqs": [
+    {
+     "q": "Do I need HDMI 2.1 for 4K?",
+     "a": "Not for 4K at 60 Hz, which HDMI 2.0 supports. HDMI 2.1 is needed for 4K at 120 Hz and above, or 8K."
+    },
+    {
+     "q": "Can I use an HDMI 2.0 cable on an HDMI 2.1 port?",
+     "a": "Yes, but bandwidth will be limited. For full 48 Gbps, use an Ultra High Speed certified HDMI cable."
+    },
+    {
+     "q": "Does eARC require HDMI 2.1?",
+     "a": "eARC is part of the HDMI 2.1 specification, though some HDMI 2.0 devices added it through updates."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "displayport-1-4-vs-hdmi-2-1",
+  "path": "compare/displayport-1-4-vs-hdmi-2-1/",
+  "name": "DisplayPort 1.4 vs HDMI 2.1",
+  "x": "DisplayPort 1.4",
+  "y": "HDMI 2.1",
+  "rows": [
+   {
+    "attr": "Max bandwidth",
+    "x": "32.4 Gbps (25.92 usable)",
+    "y": "48 Gbps (~42 usable)"
+   },
+   {
+    "attr": "4K 144 Hz",
+    "x": "Yes (DSC for 10-bit)",
+    "y": "Yes"
+   },
+   {
+    "attr": "8K 60 Hz",
+    "x": "With DSC",
+    "y": "Yes (DSC for HDR)"
+   },
+   {
+    "attr": "Latching connector",
+    "x": "Yes",
+    "y": "No"
+   },
+   {
+    "attr": "Daisy chain (MST)",
+    "x": "Yes",
+    "y": "No"
+   },
+   {
+    "attr": "Common on",
+    "x": "PC monitors, GPUs",
+    "y": "TVs, consoles, GPUs"
+   }
+  ],
+  "verdict": "For PC monitors DisplayPort 1.4 is the usual pick; HDMI 2.1 is required for consoles and TVs and has more raw bandwidth.",
+  "rel": [
+   "displayport",
+   "hdmi-type-a",
+   "hdmi-2-0-vs-hdmi-2-1",
+   "usb-c-24-pin",
+   "vga-15-pin",
+   "usb-3-9-pin"
+  ],
+  "content": {
+   "title": "DisplayPort 1.4 vs HDMI 2.1: Gaming, Bandwidth & Monitors",
+   "description": "DisplayPort 1.4 vs HDMI 2.1 compared: 32.4 vs 48 Gbps, 4K144, 8K, DSC, latching connectors, daisy chaining, and which to use for PCs, TVs and consoles.",
+   "quick_answer": "HDMI 2.1 offers more raw bandwidth at 48 Gbps compared with DisplayPort 1.4's 32.4 Gbps, but both can drive 4K at 144 Hz with Display Stream Compression. Use DisplayPort for PC monitors and daisy chaining, and HDMI 2.1 for TVs and game consoles.",
+   "overview": "DisplayPort 1.4 and HDMI 2.1 often sit side by side on graphics cards and gaming monitors, and the right choice depends on the display. HDMI 2.1 has more bandwidth, 48 Gbps raw versus DisplayPort 1.4's 32.4 Gbps, so it can carry 4K at 120 Hz with full 10-bit color without compression. DisplayPort 1.4 reaches 4K at 144 Hz and even 8K at 60 Hz using Display Stream Compression, which is visually lossless for most users. DisplayPort has practical PC advantages: a latching connector, Multi-Stream Transport for daisy-chaining monitors, and broad support for adaptive sync such as G-Sync and FreeSync. HDMI 2.1 is the only option on most TVs and on PS5 and Xbox Series X consoles, and it adds eARC for audio. Newer DisplayPort 2.1 surpasses both with up to 80 Gbps, but for most current setups, cable quality and device support matter more than raw numbers.",
+   "faqs": [
+    {
+     "q": "Is DisplayPort better than HDMI for gaming?",
+     "a": "For PC monitors, DisplayPort is usually preferred for its adaptive sync support and latching connector. For TVs and consoles, HDMI 2.1 is the choice."
+    },
+    {
+     "q": "Can DisplayPort 1.4 do 4K 144Hz?",
+     "a": "Yes, with Display Stream Compression, or with reduced chroma or 8-bit color without it."
+    },
+    {
+     "q": "Which has more bandwidth, DP 1.4 or HDMI 2.1?",
+     "a": "HDMI 2.1 has more: 48 Gbps raw versus 32.4 Gbps for DisplayPort 1.4."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "xlr-vs-trs",
+  "path": "compare/xlr-vs-trs/",
+  "name": "XLR vs TRS (1/4 in)",
+  "x": "XLR",
+  "y": "TRS (1/4 in)",
+  "rows": [
+   {
+    "attr": "Balanced",
+    "x": "Yes",
+    "y": "Yes (when wired balanced)"
+   },
+   {
+    "attr": "Locking",
+    "x": "Yes",
+    "y": "No"
+   },
+   {
+    "attr": "Typical level",
+    "x": "Mic and line",
+    "y": "Line and instruments/headphones"
+   },
+   {
+    "attr": "Phantom power",
+    "x": "Yes (48 V)",
+    "y": "Not standard"
+   },
+   {
+    "attr": "Pin assignment",
+    "x": "1 ground, 2 hot, 3 cold",
+    "y": "Sleeve ground, Tip hot, Ring cold"
+   },
+   {
+    "attr": "Durability",
+    "x": "Rugged, stage use",
+    "y": "Compact, studio patching"
+   }
+  ],
+  "verdict": "Use XLR for microphones and long stage runs; balanced TRS is great for studio monitors and patch bays. Both reject noise equally when wired balanced.",
+  "rel": [
+   "xlr-3-pin",
+   "trs-3-5mm",
+   "trrs-ctia-vs-omtp",
+   "dmx-5-pin",
+   "rca-av",
+   "rs485"
+  ],
+  "content": {
+   "title": "XLR vs TRS: Balanced Audio Cable Differences Explained",
+   "description": "XLR vs TRS balanced audio cables compared: pin assignments, locking connectors, phantom power, signal levels, durability and when to use each.",
+   "quick_answer": "XLR and balanced TRS both carry balanced audio with equal noise rejection, but XLR locks in place and supports 48 V phantom power for microphones. TRS is more compact and common on studio monitors, patch bays and line-level gear.",
+   "overview": "XLR and quarter-inch TRS cables can carry the same balanced signal, so the electrical noise rejection is essentially identical when both are wired correctly. On XLR, pin 2 is hot, pin 3 is cold and pin 1 is the shield. On balanced TRS, tip is hot, ring is cold and the sleeve is the shield. The differences are practical. XLR connectors latch so they cannot pull out during a performance, they are rugged enough for stage use and they are the standard for microphones because they carry 48 V phantom power for condenser mics. TRS connectors are smaller and fit densely packed patch bays, audio interfaces and studio monitors. Be careful, though: the same TRS jack is also used for unbalanced stereo headphones and insert sends, so not every TRS cable or jack is balanced. XLR-to-TRS cables are common for connecting interfaces to powered speakers. For long cable runs and live sound, XLR is the safer choice.",
+   "faqs": [
+    {
+     "q": "Is XLR better than TRS?",
+     "a": "Not electrically when both are balanced. XLR is better for microphones and stage use because it locks and carries phantom power."
+    },
+    {
+     "q": "Can I use a TRS to XLR cable for studio monitors?",
+     "a": "Yes. A balanced TRS-to-XLR cable is a standard way to connect audio interfaces to powered studio monitors."
+    },
+    {
+     "q": "Does TRS carry phantom power?",
+     "a": "It is not standard. Phantom power is designed for XLR microphone inputs, though some combo jacks share circuitry."
+    }
+   ]
+  }
+ },
+ {
+  "type": "compare",
+  "slug": "stranded-vs-solid-wire",
+  "path": "compare/stranded-vs-solid-wire/",
+  "name": "Stranded Wire vs Solid Wire",
+  "x": "Stranded Wire",
+  "y": "Solid Wire",
+  "rows": [
+   {
+    "attr": "Flexibility",
+    "x": "High",
+    "y": "Low"
+   },
+   {
+    "attr": "Vibration resistance",
+    "x": "High",
+    "y": "Can fatigue and break"
+   },
+   {
+    "attr": "Same-gauge ampacity",
+    "x": "Same per NEC",
+    "y": "Same per NEC"
+   },
+   {
+    "attr": "Termination",
+    "x": "Needs ferrules or rated screw terminals",
+    "y": "Ideal for push-in and screw terminals"
+   },
+   {
+    "attr": "Required",
+    "x": "Conductors 8 AWG+ in raceway (NEC 310.3(C))",
+    "y": "Common for 14-10 AWG branch circuits"
+   },
+   {
+    "attr": "Cost",
+    "x": "Slightly higher",
+    "y": "Lower"
+   }
+  ],
+  "verdict": "Use solid for in-wall 14-10 AWG circuits and stranded for anything that moves, vibrates, or is 8 AWG and larger in conduit.",
+  "rel": [
+   "thhn",
+   "copper-vs-aluminum-wire",
+   "nm-b-romex",
+   "soow",
+   "ul-1007",
+   "12-awg-wire-specs"
+  ],
+  "content": {
+   "title": "Stranded vs Solid Wire: Flexibility, Ampacity & Code Rules",
+   "description": "Stranded vs solid wire compared: flexibility, vibration resistance, same NEC ampacity, terminations, NEC 310.3(C) rule for 8 AWG and larger, and cost.",
+   "quick_answer": "Solid and stranded copper of the same AWG have the same NEC ampacity, but stranded wire is more flexible and vibration resistant while solid is easier to terminate and cheaper. NEC 310.3(C) requires stranded conductors for 8 AWG and larger in raceways.",
+   "overview": "Solid and stranded wire carry the same current because ampacity depends on the total copper area, which is the same for a given AWG size. The real differences are mechanical. Solid wire is a single conductor, so it holds its shape, pushes neatly into receptacle and switch screw terminals and costs less. That is why 14, 12 and 10 AWG branch circuits in homes are usually solid NM-B. Stranded wire bundles many fine strands, so it bends easily, pulls through long or crowded conduit with less effort and resists fatigue from vibration and movement, which makes it essential for cords, vehicles, machinery and panel wiring. NEC 310.3(C) requires conductors 8 AWG and larger in raceways to be stranded. Stranded wire is slightly larger in overall diameter and needs careful termination: use devices rated for stranded wire or ferrules, and avoid tinning ends under screw terminals, which can loosen over time.",
+   "faqs": [
+    {
+     "q": "Is stranded or solid wire better for house wiring?",
+     "a": "Solid is common for 14 to 10 AWG branch circuits because it is cheaper and easy to terminate. Stranded is required for 8 AWG and larger in conduit."
+    },
+    {
+     "q": "Do solid and stranded wire have the same ampacity?",
+     "a": "Yes. The NEC assigns the same ampacity to solid and stranded copper of the same size."
+    },
+    {
+     "q": "Can I use stranded wire on outlets?",
+     "a": "Yes, if the device terminals are rated for stranded wire. Wrap clockwise under screws or use back-wire clamp terminals."
+    }
+   ]
+  }
+ }
+]

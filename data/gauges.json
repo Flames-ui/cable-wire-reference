@@ -1,0 +1,1892 @@
+[
+ {
+  "type": "awg",
+  "slug": "0000-awg-wire-specs",
+  "path": "awg/0000-awg-wire-specs/",
+  "name": "4/0 (0000) AWG",
+  "short": "4/0 AWG",
+  "awg": "0000",
+  "alias": "4/0",
+  "d_in": 0.46,
+  "d_mm": 11.684,
+  "mm2": 107.219,
+  "cmil": 211600,
+  "r_kft": 0.049,
+  "r_km": 0.161,
+  "a60": 195,
+  "a75": 230,
+  "a90": 260,
+  "breaker": "225A (75C terminations) / 175A (60C terminations)",
+  "apps": "Residential 200A service entrance (aluminum 4/0 is common for 200A services under NEC 310.12), large feeders, welding leads, battery banks.",
+  "al60": 150,
+  "al75": 180,
+  "al90": 205,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 19,
+   "str_dia": 0.528,
+   "cmil": 211600,
+   "cu_solid": null,
+   "cu_str": 0.0608,
+   "al": 0.1
+  },
+  "constructions": [
+   {
+    "n": 19,
+    "strand_in": 0.1055,
+    "strand_awg": "10",
+    "od_in": 0.528,
+    "od_mm": 13.4
+   },
+   {
+    "n": 37,
+    "strand_in": 0.0756,
+    "strand_awg": "13",
+    "od_in": 0.529,
+    "od_mm": 13.45
+   }
+  ],
+  "iec_below": 95,
+  "iec_above": 120,
+  "content": {
+   "title": "4/0 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Learn 4/0 AWG wire specs including 0.46 inch diameter, copper ampacity up to 260A, resistance, and standard breaker sizes for US residential services.",
+   "quick_answer": "Copper 4/0 AWG wire has a conductor diameter of 0.46 inches (11.684 mm) and a maximum ampacity of 230 amps at 75 degrees Celsius. It is commonly paired with a 225 amp breaker for large electrical feeders or residential service entrances.",
+   "overview": "4/0 AWG copper wire, also known as 0000 gauge, is a heavy duty conductor designed for high demand electrical applications in the United States. With a substantial diameter of 0.46 inches (11.684 mm), this wire size is frequently deployed for primary residential service entrances, large subpanels, commercial feeders, and industrial battery banks. According to the National Electrical Code, copper 4/0 wire has an ampacity rating of 230 amps at 75 degrees Celsius, allowing it to safely support a 225 amp main breaker. When installing, you must pay close attention to the temperature ratings of your equipment terminals, as 60 degrees Celsius terminations limit the allowable breaker size to 175 amps. Additionally, while aluminum 4/0 is commonly used for standard 200 amp residential services under NEC Section 310.12, copper conductors of the same size offer lower resistance of just 0.049 ohms per thousand feet, ensuring superior efficiency and voltage drop performance.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 4/0 AWG copper wire?",
+     "a": "Under the National Electrical Code, copper 4/0 AWG wire has an ampacity of 195 amps at 60C, 230 amps at 75C, and 260 amps at 90C. The final allowable ampacity depends on the temperature rating of the equipment terminals."
+    },
+    {
+     "q": "What size breaker do I need for 4/0 AWG wire?",
+     "a": "For copper 4/0 AWG wire, you will typically use a 225 amp breaker when using standard 75C terminations. If the terminations are rated for 60C, the breaker size must be restricted to 175 amps."
+    },
+    {
+     "q": "What is the outer diameter of 4/0 AWG wire?",
+     "a": "The metal conductor diameter of 4/0 AWG wire is 0.46 inches (11.684 mm). The actual outer diameter of the overall cable will be larger depending on the thickness of the insulation jacket."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "000-awg-wire-specs",
+  "path": "awg/000-awg-wire-specs/",
+  "name": "3/0 (000) AWG",
+  "short": "3/0 AWG",
+  "awg": "000",
+  "alias": "3/0",
+  "d_in": 0.4096,
+  "d_mm": 10.405,
+  "mm2": 85.029,
+  "cmil": 167806,
+  "r_kft": 0.0618,
+  "r_km": 0.203,
+  "a60": 165,
+  "a75": 200,
+  "a90": 225,
+  "breaker": "200A (75C terminations) / 150A (60C terminations)",
+  "apps": "150-200A copper service conductors, subpanel feeders, large inverter and battery cables, generator interconnects.",
+  "al60": 130,
+  "al75": 155,
+  "al90": 175,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 19,
+   "str_dia": 0.47,
+   "cmil": 167800,
+   "cu_solid": null,
+   "cu_str": 0.0766,
+   "al": 0.126
+  },
+  "constructions": [
+   {
+    "n": 19,
+    "strand_in": 0.094,
+    "strand_awg": "11",
+    "od_in": 0.47,
+    "od_mm": 11.94
+   },
+   {
+    "n": 37,
+    "strand_in": 0.0673,
+    "strand_awg": "14",
+    "od_in": 0.471,
+    "od_mm": 11.97
+   }
+  ],
+  "iec_below": 70,
+  "iec_above": 95,
+  "content": {
+   "title": "3/0 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Learn 3/0 AWG wire specs including 200A ampacity, 0.4096 inch diameter, resistance, and NEC breaker sizes for service entrance and subpanel feeders.",
+   "quick_answer": "3/0 AWG copper wire has a diameter of 0.4096 inches (10.405 mm) and can carry up to 200 amps at 75 degrees Celsius termination temperatures. This gauge is commonly paired with a 200-amp circuit breaker for residential service entrance conductors and subpanel feeders.",
+   "overview": "3/0 AWG copper wire, also known as triple-ought, is a heavy-duty electrical conductor designed for high-capacity applications in residential and commercial installations. With an outer diameter of 0.4096 inches (10.405 mm) and a cross-sectional area of 167,806 circular mils, this wire offers a low electrical resistance of only 0.0618 ohms per 1,000 feet. In standard US residential electrical systems, it is most commonly installed as a 200-amp service entrance conductor or as a feeder cable to supply a large subpanel. A critical National Electrical Code safety caveat involves matching the terminal temperature ratings of your equipment. While the wire is rated for 225 amps at 90 degrees Celsius, you must size your overcurrent protection based on the 75 degrees Celsius limit of 200 amps if the lugs or breakers are rated for 75 degrees Celsius, or 150 amps if they are rated for 60 degrees Celsius.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 3/0 AWG copper wire?",
+     "a": "The ampacity of 3/0 AWG copper wire is 165 amps at 60 degrees Celsius, 200 amps at 75 degrees Celsius, and 225 amps at 90 degrees Celsius termination ratings. In most residential installations, the 75 degrees Celsius rating of 200 amps determines the maximum allowable current limit."
+    },
+    {
+     "q": "What size breaker do I need for 3/0 AWG wire?",
+     "a": "You typically need a 200-amp circuit breaker when using 3/0 AWG copper wire with 75 degrees Celsius rated terminations. If the equipment terminations are limited to 60 degrees Celsius, you must use a 150-amp breaker to comply with national safety standards."
+    },
+    {
+     "q": "What is the diameter of 3/0 AWG wire in inches and millimeters?",
+     "a": "The physical diameter of a solid 3/0 AWG conductor is 0.4096 inches, which is equivalent to 10.405 millimeters. Note that stranded versions of this cable will have a slightly larger outer diameter to accommodate the spaces between individual copper strands."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "00-awg-wire-specs",
+  "path": "awg/00-awg-wire-specs/",
+  "name": "2/0 (00) AWG",
+  "short": "2/0 AWG",
+  "awg": "00",
+  "alias": "2/0",
+  "d_in": 0.3648,
+  "d_mm": 9.266,
+  "mm2": 67.431,
+  "cmil": 133077,
+  "r_kft": 0.0779,
+  "r_km": 0.256,
+  "a60": 145,
+  "a75": 175,
+  "a90": 195,
+  "breaker": "175A (75C terminations) / 125A (60C terminations)",
+  "apps": "150-175A feeders, 150A copper service, RV and marine battery cables, large EV/generator transfer equipment.",
+  "al60": 115,
+  "al75": 135,
+  "al90": 150,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 19,
+   "str_dia": 0.418,
+   "cmil": 133100,
+   "cu_solid": null,
+   "cu_str": 0.0967,
+   "al": 0.159
+  },
+  "constructions": [
+   {
+    "n": 19,
+    "strand_in": 0.0837,
+    "strand_awg": "12",
+    "od_in": 0.418,
+    "od_mm": 10.63
+   },
+   {
+    "n": 37,
+    "strand_in": 0.06,
+    "strand_awg": "15",
+    "od_in": 0.42,
+    "od_mm": 10.66
+   }
+  ],
+  "iec_below": 50,
+  "iec_above": 70,
+  "content": {
+   "title": "2/0 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Find 2/0 AWG wire specs including 0.3648 inch diameter, ampacity ratings up to 195A, NEC breaker sizes, resistance, and common electrical applications.",
+   "quick_answer": "2/0 AWG wire has a conductor diameter of 0.3648 inches (9.266 mm) and is rated for a maximum of 175 amps at 75 degrees Celsius. Under the National Electrical Code, it is commonly paired with a 175-amp breaker for copper service feeders and heavy-duty electrical transfer equipment.",
+   "overview": "2/0 AWG wire, also known as 00 AWG, is a heavy-duty copper conductor measuring 0.3648 inches (9.266 mm) in diameter with a cross-sectional area of 133,077 circular mils. This thick gauge wire is highly relied upon across the United States for demanding electrical installations, including 150-amp copper residential service entrances, subpanel feeders, and large generator transfer switches. It is also frequently utilized in specialized automotive, RV, and marine battery setups where voltage drop must be minimized over short distances. When planning an installation under the National Electrical Code, always verify your equipment terminal temperature ratings. While 2/0 AWG copper wire supports an ampacity of 195 amps at 90 degrees Celsius, standard installations are restricted to 175 amps when using common 75 degrees Celsius rated terminations, or 125 amps for 60 degrees Celsius terminals, to prevent dangerous overheating at connection points. Correct terminal torque is essential for safe and code-compliant performance.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 2/0 AWG wire?",
+     "a": "The bare conductor diameter of 2/0 AWG wire is 0.3648 inches (9.266 mm). When insulated, the overall outer diameter will vary depending on the specific insulation type, such as THHN or XHHW-2."
+    },
+    {
+     "q": "How many amps can 2/0 AWG copper wire carry?",
+     "a": "Under the National Electrical Code, 2/0 AWG copper wire can safely carry 145 amps at 60C, 175 amps at 75C, and up to 195 amps at 90C. The actual allowable ampacity is usually determined by the lowest temperature rating of any connected terminal or equipment."
+    },
+    {
+     "q": "What size circuit breaker do I need for 2/0 AWG copper wire?",
+     "a": "For standard installations utilizing equipment with 75C terminations, 2/0 AWG copper wire requires a 175-amp breaker. If the terminations are rated for only 60C, you must restrict the circuit breaker size to 125 amps."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "0-awg-wire-specs",
+  "path": "awg/0-awg-wire-specs/",
+  "name": "1/0 (0) AWG",
+  "short": "1/0 AWG",
+  "awg": "0",
+  "alias": "1/0",
+  "d_in": 0.3249,
+  "d_mm": 8.251,
+  "mm2": 53.475,
+  "cmil": 105535,
+  "r_kft": 0.0983,
+  "r_km": 0.322,
+  "a60": 125,
+  "a75": 150,
+  "a90": 170,
+  "breaker": "150A (75C terminations) / 125A (60C terminations)",
+  "apps": "125-150A feeders and subpanels, inverter battery cables, car audio power runs, welding cable.",
+  "al60": 100,
+  "al75": 120,
+  "al90": 135,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 19,
+   "str_dia": 0.372,
+   "cmil": 105600,
+   "cu_solid": null,
+   "cu_str": 0.122,
+   "al": 0.201
+  },
+  "constructions": [
+   {
+    "n": 19,
+    "strand_in": 0.0745,
+    "strand_awg": "13",
+    "od_in": 0.373,
+    "od_mm": 9.47
+   },
+   {
+    "n": 37,
+    "strand_in": 0.0534,
+    "strand_awg": "16",
+    "od_in": 0.374,
+    "od_mm": 9.5
+   }
+  ],
+  "iec_below": 50,
+  "iec_above": 70,
+  "content": {
+   "title": "1/0 AWG Wire Specs: Ampacity, Diameter and Breaker Size",
+   "description": "Find 1/0 AWG wire dimensions, ampacity ratings up to 170A, resistance, and NEC breaker sizes. Learn about subpanel feeders and battery cable uses.",
+   "quick_answer": "1/0 AWG copper wire has a conductor diameter of 0.3249 inches (8.251 mm) and a maximum ampacity of 150 amps at 75 degrees Celsius. Under the National Electrical Code, you must pair this wire with a 150A breaker for standard 75 degrees Celsius rated terminations or a 125A breaker for 60 degrees Celsius terminations.",
+   "overview": "1/0 AWG wire, also known as one aught, is a heavy duty conductor frequently utilized in residential and commercial electrical systems across the United States. With a cross sectional area of 105535 circular mils, this thick copper wire is highly suited for serving as service entrance feeders or supplying power to 125A and 150A subpanels. It is also a popular choice for high draw DC applications, such as large inverter battery cables, welding leads, and high performance car audio power runs. However, when installing 1/0 AWG for building wiring, safety and National Electrical Code compliance are critical. You must verify the temperature rating of your equipment terminals, as the NEC limits ampacity to 125 amps for common 60 degrees Celsius connections, while allowing 150 amps only if all lugs and terminations are rated for 75 degrees Celsius. Exceeding these thermal thresholds can degrade wire insulation and pose severe fire hazards in residential structures.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 1/0 AWG wire?",
+     "a": "The bare copper conductor diameter of 1/0 AWG wire is 0.3249 inches (8.251 mm). The overall outside diameter will vary depending on whether it has standard THHN, XHHW, or thick battery cable insulation."
+    },
+    {
+     "q": "How many amps can a 1/0 AWG wire carry?",
+     "a": "A 1/0 AWG copper wire is rated to carry 125 amps at 60 degrees Celsius, 150 amps at 75 degrees Celsius, and up to 170 amps at 90 degrees Celsius. Most standard electrical panels and breakers restrict the operating limit to the 75 degrees Celsius threshold of 150 amps."
+    },
+    {
+     "q": "What size breaker do I need for 1/0 AWG wire?",
+     "a": "For standard residential building applications, you must use a 150-amp breaker when using 1/0 AWG copper wire with 75 degrees Celsius terminations. If the terminations or equipment lugs are rated for only 60 degrees Celsius, you are limited to a 125-amp breaker."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "1-awg-wire-specs",
+  "path": "awg/1-awg-wire-specs/",
+  "name": "1 AWG",
+  "short": "1 AWG",
+  "awg": "1",
+  "alias": "1",
+  "d_in": 0.2893,
+  "d_mm": 7.348,
+  "mm2": 42.408,
+  "cmil": 83693,
+  "r_kft": 0.1239,
+  "r_km": 0.407,
+  "a60": 110,
+  "a75": 130,
+  "a90": 145,
+  "breaker": "125A (75C terminations) / 110A (60C terminations)",
+  "apps": "110-130A feeders, subpanel runs, large air-handler and heat-pump circuits.",
+  "al60": 85,
+  "al75": 100,
+  "al90": 115,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 19,
+   "str_dia": 0.332,
+   "cmil": 83690,
+   "cu_solid": null,
+   "cu_str": 0.154,
+   "al": 0.253
+  },
+  "constructions": [
+   {
+    "n": 19,
+    "strand_in": 0.0664,
+    "strand_awg": "14",
+    "od_in": 0.332,
+    "od_mm": 8.43
+   },
+   {
+    "n": 37,
+    "strand_in": 0.0476,
+    "strand_awg": "17",
+    "od_in": 0.333,
+    "od_mm": 8.46
+   }
+  ],
+  "iec_below": 35,
+  "iec_above": 50,
+  "content": {
+   "title": "1 AWG Wire Specs: Ampacity, Diameter, and Breaker Sizes",
+   "description": "Learn 1 AWG wire specifications including its 0.2893-inch diameter, ampacity ratings up to 145 amps, and National Electrical Code breaker sizing rules.",
+   "quick_answer": "1 AWG copper wire has a bare conductor diameter of 0.2893 inches (7.348 mm) and carries an ampacity of 110 to 145 amps depending on insulation temperature ratings. According to the NEC, it requires a 125-amp breaker for 75 degrees Celsius terminations or a 110-amp breaker for 60 degrees Celsius terminations.",
+   "overview": "1 AWG (American Wire Gauge) copper wire is a heavy-duty conductor commonly selected for residential and commercial electrical distribution installations. With an overall bare wire diameter of exactly 0.2893 inches (7.348 mm) and a cross-sectional area of 83,693 circular mils (42.408 square mm), this gauge is ideal for routing high-current feeders, supplying subpanel runs, or powering large equipment like central residential air-handling systems and commercial heat-pump circuits. Electrical resistance is exceptionally low, measured at 0.1239 ohms per 1,000 feet (0.407 ohms per km). Under the National Electrical Code, you must size your overcurrent protection based on terminal temperature ratings. Standard installations with 75 degrees Celsius terminations limit the wire to a maximum 125-amp breaker, whereas 60 degrees Celsius terminations cap the circuit at 110 amps. Always verify terminal temperature ratings on both the breaker and the connected equipment to maintain strict code compliance and prevent hazardous overheating.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 1 AWG copper wire?",
+     "a": "The ampacity of 1 AWG copper wire is 110 amps at 60 degrees Celsius, 130 amps at 75 degrees Celsius, and 145 amps at 90 degrees Celsius. These limits are defined by the National Electrical Code based on insulation type and terminal temperature limitations."
+    },
+    {
+     "q": "What size breaker do I need for 1 AWG wire?",
+     "a": "You must pair 1 AWG wire with a 125-amp breaker when using standard 75 degrees Celsius terminations. If your terminals are limited to 60 degrees Celsius, you must use a 110-amp breaker instead."
+    },
+    {
+     "q": "What is the diameter of 1 AWG wire?",
+     "a": "The bare conductor diameter of 1 AWG wire is exactly 0.2893 inches (7.348 mm). The overall diameter will be larger depending on the thickness of the specific insulation jacket used."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "2-awg-wire-specs",
+  "path": "awg/2-awg-wire-specs/",
+  "name": "2 AWG",
+  "short": "2 AWG",
+  "awg": "2",
+  "alias": "2",
+  "d_in": 0.2576,
+  "d_mm": 6.544,
+  "mm2": 33.631,
+  "cmil": 66371,
+  "r_kft": 0.1563,
+  "r_km": 0.513,
+  "a60": 95,
+  "a75": 115,
+  "a90": 130,
+  "breaker": "110A (75C terminations) / 90A (60C terminations)",
+  "apps": "100A subpanel feeders (copper), large HVAC equipment, battery interconnects.",
+  "al60": 75,
+  "al75": 90,
+  "al90": 100,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 7,
+   "str_dia": 0.292,
+   "cmil": 66360,
+   "cu_solid": null,
+   "cu_str": 0.194,
+   "al": 0.319
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0974,
+    "strand_awg": "10",
+    "od_in": 0.292,
+    "od_mm": 7.42
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0591,
+    "strand_awg": "15",
+    "od_in": 0.296,
+    "od_mm": 7.51
+   }
+  ],
+  "iec_below": 25,
+  "iec_above": 35,
+  "content": {
+   "title": "2 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Get accurate 2 AWG wire specifications, including copper ampacity ratings up to 130 amps, diameter dimensions, resistance, and NEC breaker sizes.",
+   "quick_answer": "A copper 2 AWG wire has a conductor diameter of 0.2576 inches (6.544 mm) and can safely carry up to 115 amps at 75 degrees Celsius. Under the National Electrical Code, it is commonly paired with a 110-amp breaker for 75C terminations or a 90-amp breaker for 60C terminations.",
+   "overview": "Copper 2 AWG wire is a heavy duty electrical conductor frequently deployed in residential and commercial installations across the United States. With an overall bare wire diameter of 0.2576 inches (6.544 mm) and a cross sectional area of 66371 circular mils, this gauge is optimized for high demand applications like feeder runs to 100 amp subpanels, large HVAC equipment circuits, and battery interconnect setups. When planning your installation, it is critical to evaluate terminal temperature ratings in accordance with National Electrical Code rules. Under the NEC, 2 AWG copper wire is rated for 95 amps at 60C, 115 amps at 75C, and 130 amps at 90C. For standard applications, you must match your overcurrent protection to the lowest temperature rating of any connected terminal, which typically limits the breaker to 90 amps for 60C terminations or 110 amps for 75C terminations to prevent dangerous overheating and ensure safe power delivery.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 2 AWG copper wire?",
+     "a": "The ampacity of 2 AWG copper wire depends on its insulation temperature rating. It is rated for 95 amps at 60C, 115 amps at 75C, and up to 130 amps at 90C according to standard National Electrical Code rules."
+    },
+    {
+     "q": "What size breaker do I need for 2 AWG wire?",
+     "a": "Under the NEC, you typically pair 2 AWG copper wire with a 110-amp breaker when connecting to 75C terminations. If you are using terminals rated for 60C, you must restrict the breaker size to 90 amps to ensure safety."
+    },
+    {
+     "q": "What is the diameter of 2 AWG wire?",
+     "a": "The bare conductor diameter of 2 AWG wire is 0.2576 inches (6.544 mm). The total outer diameter will be slightly larger depending on the thickness of the insulation jacket used."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "3-awg-wire-specs",
+  "path": "awg/3-awg-wire-specs/",
+  "name": "3 AWG",
+  "short": "3 AWG",
+  "awg": "3",
+  "alias": "3",
+  "d_in": 0.2294,
+  "d_mm": 5.827,
+  "mm2": 26.67,
+  "cmil": 52635,
+  "r_kft": 0.197,
+  "r_km": 0.646,
+  "a60": 85,
+  "a75": 100,
+  "a90": 115,
+  "breaker": "100A (75C terminations) / 80A (60C terminations)",
+  "apps": "100A feeders (copper at 75C), electric furnace and large range circuits.",
+  "al60": 65,
+  "al75": 75,
+  "al90": 85,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 7,
+   "str_dia": 0.26,
+   "cmil": 52620,
+   "cu_solid": null,
+   "cu_str": 0.245,
+   "al": 0.403
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0867,
+    "strand_awg": "11",
+    "od_in": 0.26,
+    "od_mm": 6.61
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0526,
+    "strand_awg": "16",
+    "od_in": 0.263,
+    "od_mm": 6.68
+   }
+  ],
+  "iec_below": 25,
+  "iec_above": 35,
+  "content": {
+   "title": "3 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Get complete 3 AWG wire specifications, including its 0.2294-inch diameter, ampacity ratings up to 115A, and National Electrical Code breaker sizing.",
+   "quick_answer": "A 3 AWG copper wire has a diameter of 0.2294 inches (5.827 mm) and carries a maximum ampacity of 100 amps at a standard 75 degrees Celsius termination rating. Under National Electrical Code rules, this wire is commonly paired with a 100-amp breaker for residential feeder applications or an 80-amp breaker for 60 degrees Celsius terminations.",
+   "overview": "American Wire Gauge 3 AWG copper wire is a heavy-duty conductor widely utilized in residential and light commercial electrical systems. With a solid or stranded copper diameter of 0.2294 inches (5.827 mm) and a cross-sectional area of 52635 circular mils (26.67 square millimeters), this wire size provides excellent conductivity with a low resistance of 0.197 ohms per 1000 feet (0.646 ohms/km). Electricians frequently install 3 AWG copper conductors for 100-amp subpanel feeders, large electric furnaces, and high-demand commercial kitchen ranges. When planning your installation, a critical National Electrical Code safety caveat involves matching the terminal temperature ratings. While 3 AWG copper can handle 115 amps at 90 degrees Celsius, standard equipment terminals are typically rated for 75 degrees Celsius, which limits your maximum overcurrent protection to a 100-amp breaker. Always verify terminal limits to prevent hazardous overheating at connection points. This ensures safe system operations and avoids expensive code violations during inspections.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 3 AWG copper wire?",
+     "a": "The ampacity of 3 AWG copper wire is 100 amps at a 75 degrees Celsius rating, which is the standard rating for most electrical equipment terminals. It can carry up to 115 amps at a 90 degrees Celsius temperature rating, or 85 amps under 60 degrees Celsius conditions."
+    },
+    {
+     "q": "What size breaker do I need for 3 AWG wire?",
+     "a": "For typical 75 degrees Celsius terminations, 3 AWG copper wire requires a 100-amp breaker. If you are terminating the wire at devices limited to a 60 degrees Celsius rating, you must use an 80-amp breaker."
+    },
+    {
+     "q": "What is the diameter of 3 AWG wire in inches and millimeters?",
+     "a": "A 3 AWG wire has an overall conductor diameter of 0.2294 inches (5.827 mm). This size corresponds to a cross-sectional area of 52635 circular mils (26.67 square millimeters)."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "4-awg-wire-specs",
+  "path": "awg/4-awg-wire-specs/",
+  "name": "4 AWG",
+  "short": "4 AWG",
+  "awg": "4",
+  "alias": "4",
+  "d_in": 0.2043,
+  "d_mm": 5.189,
+  "mm2": 21.151,
+  "cmil": 41741,
+  "r_kft": 0.2485,
+  "r_km": 0.815,
+  "a60": 70,
+  "a75": 85,
+  "a90": 95,
+  "breaker": "80A (75C terminations) / 70A (60C terminations)",
+  "apps": "70-85A circuits, 70A subpanels, large heat pumps, EV chargers on 60A/80A circuits.",
+  "al60": 55,
+  "al75": 65,
+  "al90": 75,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 7,
+   "str_dia": 0.232,
+   "cmil": 41740,
+   "cu_solid": null,
+   "cu_str": 0.308,
+   "al": 0.508
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0772,
+    "strand_awg": "12",
+    "od_in": 0.232,
+    "od_mm": 5.88
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0469,
+    "strand_awg": "17",
+    "od_in": 0.234,
+    "od_mm": 5.95
+   }
+  ],
+  "iec_below": 16,
+  "iec_above": 25,
+  "content": {
+   "title": "4 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Clear 4 AWG wire specifications including diameter, resistance, and NEC ampacity ratings. Learn correct breaker sizes and common subpanel applications.",
+   "quick_answer": "4 AWG wire has a copper diameter of 0.2043 inches (5.189 mm) and a maximum ampacity of 85 amps at 75 degrees Celsius. Under the National Electrical Code, it is commonly paired with a 70 amp or 80 amp breaker depending on the temperature rating of your terminal connections.",
+   "overview": "Four AWG wire is a heavy duty electrical conductor frequently used in US residential and light commercial projects. With a copper diameter of 0.2043 inches (5.189 mm) and a cross sectional area of 41741 circular mils, it is ideal for demanding applications like feeding 70 amp subpanels, powering large heat pumps, and connecting high speed electric vehicle chargers. Its resistance is remarkably low at 0.2485 ohms per 1000 feet (0.815 ohms per kilometer), minimizing voltage drop over long runs. According to the National Electrical Code, your choice of circuit breaker must match your termination temperature ratings. You can use an 80 amp breaker with 75 degrees Celsius rated terminals, but you must drop to a 70 amp breaker if your terminals are only rated for 60 degrees Celsius. Always verify terminal temperature ratings on equipment before selecting your overcurrent protection device to prevent overheating and ensure a safe, compliant installation.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 4 AWG copper wire?",
+     "a": "The ampacity of 4 AWG copper wire depends on its temperature rating under the National Electrical Code. It is rated for 70 amps at 60 degrees Celsius, 85 amps at 75 degrees Celsius, and 95 amps at 90 degrees Celsius."
+    },
+    {
+     "q": "What size breaker do I need for 4 AWG wire?",
+     "a": "You need either a 70 amp or 80 amp breaker for 4 AWG wire depending on your terminal ratings. Use an 80 amp breaker if your terminals are rated for 75 degrees Celsius, or a 70 amp breaker if they are rated for 60 degrees Celsius."
+    },
+    {
+     "q": "What is the actual diameter of 4 AWG wire?",
+     "a": "The actual conductor diameter of 4 AWG wire is 0.2043 inches (5.189 mm). This physical size corresponds to a cross sectional area of 21.151 square millimeters or 41741 circular mils."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "6-awg-wire-specs",
+  "path": "awg/6-awg-wire-specs/",
+  "name": "6 AWG",
+  "short": "6 AWG",
+  "awg": "6",
+  "alias": "6",
+  "d_in": 0.162,
+  "d_mm": 4.115,
+  "mm2": 13.302,
+  "cmil": 26251,
+  "r_kft": 0.3951,
+  "r_km": 1.296,
+  "a60": 55,
+  "a75": 65,
+  "a90": 75,
+  "breaker": "60A (75C terminations) / 50A (60C terminations)",
+  "apps": "50-60A circuits: electric ranges, 48A Level 2 EV chargers on 60A circuits, hot tubs, subpanels.",
+  "al60": 40,
+  "al75": 50,
+  "al90": 55,
+  "nec_t8": {
+   "solid_dia": null,
+   "str_n": 7,
+   "str_dia": 0.184,
+   "cmil": 26240,
+   "cu_solid": null,
+   "cu_str": 0.491,
+   "al": 0.808
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0612,
+    "strand_awg": "14",
+    "od_in": 0.184,
+    "od_mm": 4.67
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0372,
+    "strand_awg": "19",
+    "od_in": 0.186,
+    "od_mm": 4.72
+   }
+  ],
+  "iec_below": 10,
+  "iec_above": 16,
+  "content": {
+   "title": "6 AWG Wire Specs: Amperage, Diameter and Breaker Size",
+   "description": "Get full 6 AWG wire specifications, including its 0.162-inch diameter, ampacity ratings up to 75A, and typical NEC breaker sizes for home projects.",
+   "quick_answer": "A 6 AWG wire has a solid diameter of 0.162 inches (4.115 mm) and can safely handle up to 55 amps at 60 degrees Celsius, 65 amps at 75 degrees Celsius, or 75 amps at 90 degrees Celsius. Based on NEC standards, this wire is commonly paired with a 50-amp or 60-amp circuit breaker depending on your terminal temperature ratings.",
+   "overview": "6 AWG copper wire is a heavy-duty conductor widely utilized in residential and commercial electrical systems across the United States. With a cross-sectional area of 26,251 circular mils (13.302 square mm), this wire size excels at feeding demanding 50-amp to 60-amp circuits. Installers frequently run 6 AWG conductors to power modern 48-amp Level 2 electric vehicle chargers, electric kitchen ranges, hot tubs, and residential subpanels. However, when planning your installation, you must pay close attention to the National Electrical Code terminal temperature limitations. Even though 90-degree Celsius wire like THHN is rated for 75 amps, you must size your overcurrent protection based on the 60-degree Celsius limit of 50 amps or the 75-degree Celsius limit of 60 amps if your equipment terminals or jacket material are rated lower. Always verify the temperature ratings of your breakers, receptacles, and enclosures to ensure a code-compliant and fire-safe electrical installation in your home.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 6 AWG wire?",
+     "a": "The solid diameter of a 6 AWG wire is 0.162 inches (4.115 mm). It features a cross-sectional area of 26,251 circular mils (13.302 square mm) and has an electrical resistance of 0.3951 ohms per 1,000 feet (1.296 ohms per kilometer)."
+    },
+    {
+     "q": "How many amps can 6 AWG wire handle?",
+     "a": "The ampacity depends on the temperature rating of the insulation and terminals. A 6 AWG wire can safely carry 55 amps at 60 degrees Celsius, 65 amps at 75 degrees Celsius, and up to 75 amps at 90 degrees Celsius."
+    },
+    {
+     "q": "What size breaker do I need for 6 AWG wire?",
+     "a": "You will typically use a 50-amp breaker for 60-degree Celsius rated terminations or a 60-amp breaker for 75-degree Celsius rated terminations. This allows you to safely supply high-draw appliances like electric ranges or a 48-amp EV charger."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "8-awg-wire-specs",
+  "path": "awg/8-awg-wire-specs/",
+  "name": "8 AWG",
+  "short": "8 AWG",
+  "awg": "8",
+  "alias": "8",
+  "d_in": 0.1285,
+  "d_mm": 3.264,
+  "mm2": 8.366,
+  "cmil": 16510,
+  "r_kft": 0.6282,
+  "r_km": 2.061,
+  "a60": 40,
+  "a75": 50,
+  "a90": 55,
+  "breaker": "50A (75C terminations) / 40A (60C terminations)",
+  "apps": "40-50A circuits: electric ranges, cooktops, 32A Level 2 EV chargers on 40A circuits, central A/C.",
+  "al60": 35,
+  "al75": 40,
+  "al90": 45,
+  "nec_t8": {
+   "solid_dia": 0.128,
+   "str_n": 7,
+   "str_dia": 0.146,
+   "cmil": 16510,
+   "cu_solid": 0.764,
+   "cu_str": 0.778,
+   "al": 1.26
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0486,
+    "strand_awg": "16",
+    "od_in": 0.146,
+    "od_mm": 3.7
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0295,
+    "strand_awg": "21",
+    "od_in": 0.147,
+    "od_mm": 3.74
+   }
+  ],
+  "iec_below": 6,
+  "iec_above": 10,
+  "content": {
+   "title": "8 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Find 8 AWG wire specs including 40 to 55 amp ampacity, 0.1285 inch diameter, resistance, and NEC breaker sizes for electric ranges and EV chargers.",
+   "quick_answer": "An 8 AWG copper wire has a diameter of 0.1285 inches (3.264 mm) and a maximum ampacity of 40 amps at 60 degrees Celsius or 50 amps at 75 degrees Celsius. It is commonly paired with a 40A or 50A breaker to safely power heavy household appliances like electric ranges and central air conditioners.",
+   "overview": "American Wire Gauge size 8 copper wire is a heavy duty conductor designed for high demand residential and light commercial electrical circuits. Sporting a diameter of 0.1285 inches (3.264 mm) and a cross sectional area of 16510 circular mils (8.366 mm2), this wire size features a low electrical resistance of 0.6282 ohms per 1000 feet (2.061 ohms per km). In typical US homes, installers utilize 8 AWG wire for demanding 40 amp and 50 amp branch circuits, which commonly supply power to electric ranges, central air conditioning units, and 32 amp Level 2 electric vehicle chargers. When planning an installation, a critical National Electrical Code safety caveat involves matching the wire ampacity to the terminal temperature rating. While 8 AWG wire is rated up to 55 amps at 90 degrees Celsius, standard equipment terminals limit the maximum overcurrent protection of the circuit to 40 or 50 amps.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 8 AWG copper wire?",
+     "a": "The National Electrical Code rates 8 AWG copper wire at 40 amps for 60 degrees Celsius terminals, 50 amps for 75 degrees Celsius terminals, and 55 amps for 90 degrees Celsius terminals. Most standard residential installations limit this wire to 40 or 50 amps because of the connected equipment terminal temperature limits."
+    },
+    {
+     "q": "What size breaker do I need for 8 AWG wire?",
+     "a": "You need a 40 amp breaker if you are connecting to equipment with 60 degrees Celsius terminations, or a 50 amp breaker if connecting to equipment with 75 degrees Celsius terminations. Always check the terminal temperature ratings on your breaker and appliance to ensure code compliance."
+    },
+    {
+     "q": "Can I use 8 AWG wire for a 50 amp circuit?",
+     "a": "Yes, you can use 8 AWG copper wire for a 50 amp circuit provided that the terminations on both the breaker and the appliance are rated for 75 degrees Celsius. If either termination is only rated for 60 degrees Celsius, you must limit the circuit to 40 amps or step up to a larger 6 AWG wire."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "10-awg-wire-specs",
+  "path": "awg/10-awg-wire-specs/",
+  "name": "10 AWG",
+  "short": "10 AWG",
+  "awg": "10",
+  "alias": "10",
+  "d_in": 0.1019,
+  "d_mm": 2.588,
+  "mm2": 5.261,
+  "cmil": 10383,
+  "r_kft": 0.9988,
+  "r_km": 3.277,
+  "a60": 30,
+  "a75": 35,
+  "a90": 40,
+  "breaker": "30A max (NEC 240.4(D) small-conductor rule)",
+  "apps": "30A circuits: electric dryers, water heaters, window/central A/C units, RV TT-30 outlets.",
+  "al60": 25,
+  "al75": 30,
+  "al90": 35,
+  "nec_t8": {
+   "solid_dia": 0.102,
+   "str_n": 7,
+   "str_dia": 0.116,
+   "cmil": 10380,
+   "cu_solid": 1.21,
+   "cu_str": 1.24,
+   "al": 2.0
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0385,
+    "strand_awg": "18",
+    "od_in": 0.116,
+    "od_mm": 2.93
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0234,
+    "strand_awg": "23",
+    "od_in": 0.117,
+    "od_mm": 2.97
+   }
+  ],
+  "iec_below": 4,
+  "iec_above": 6,
+  "content": {
+   "title": "10 AWG Wire Specs: Ampacity, Diameter, and Breaker Size",
+   "description": "Get 10 AWG wire specifications, including its 0.1019-inch diameter, 30-amp maximum breaker size, resistance ratings, and common US household uses.",
+   "quick_answer": "10 AWG wire has a physical copper diameter of 0.1019 inches (2.588 mm) and is rated for a maximum of 30 amps in residential applications. According to NEC 240.4(D), it must be paired with a maximum 30-amp circuit breaker to ensure electrical safety.",
+   "overview": "10 AWG wire is a fundamental size in residential and commercial electrical systems, bridging the gap between standard branch circuits and heavy-duty power demands. With a copper diameter of 0.1019 inches (2.588 mm) and an area of 10,383 circular mils (5.261 mm2), this gauge balances excellent current capacity with manageable flexibility. Electricians regularly run this wire for dedicated 30-amp circuits, powering crucial 240-volt household appliances like electric clothes dryers, storage water heaters, central air conditioning units, and RV TT-30 receptacles. While the raw ampacity of the copper can reach up to 40 amps under 90-degree Celsius temperature ratings, the National Electrical Code imposes a strict safety caveat. Under NEC 240.4(D), the small-conductor rule limits the overcurrent protection for 10 AWG copper wire to a maximum of 30 amps. This ensures that typical household installations remain safe from thermal overload under continuous use, making the 30-amp breaker the standard pairing for this gauge.",
+   "faqs": [
+    {
+     "q": "What is the maximum ampacity of 10 AWG copper wire?",
+     "a": "Under the National Electrical Code, the maximum allowable ampacity for 10 AWG copper wire is restricted to 30 amps for typical branch circuits due to the small-conductor rule in NEC 240.4(D). However, the raw physical ampacity of the copper itself ranges from 30 amps at 60 degrees Celsius up to 40 amps at 90 degrees Celsius for derating calculations."
+    },
+    {
+     "q": "What size breaker do I need for 10 AWG wire?",
+     "a": "You must pair 10 AWG copper wire with a maximum 30-amp circuit breaker for standard residential branch circuits. This limitation is mandated by NEC 240.4(D) to prevent overheating and ensure safe operation under continuous household loads."
+    },
+    {
+     "q": "What can I run on a 10 AWG wire circuit?",
+     "a": "A 10 AWG wire circuit is designed to power dedicated 30-amp appliances. Typical applications include electric clothes dryers, 30-amp RV TT-30 receptacles, electric water heaters, and smaller central air conditioning units."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "12-awg-wire-specs",
+  "path": "awg/12-awg-wire-specs/",
+  "name": "12 AWG",
+  "short": "12 AWG",
+  "awg": "12",
+  "alias": "12",
+  "d_in": 0.0808,
+  "d_mm": 2.053,
+  "mm2": 3.309,
+  "cmil": 6530,
+  "r_kft": 1.5882,
+  "r_km": 5.211,
+  "a60": 20,
+  "a75": 25,
+  "a90": 30,
+  "breaker": "20A max (NEC 240.4(D) small-conductor rule)",
+  "apps": "20A branch circuits: kitchen and bathroom receptacles, laundry, garage outlets, general receptacle runs.",
+  "al60": 15,
+  "al75": 20,
+  "al90": 25,
+  "nec_t8": {
+   "solid_dia": 0.081,
+   "str_n": 7,
+   "str_dia": 0.092,
+   "cmil": 6530,
+   "cu_solid": 1.93,
+   "cu_str": 1.98,
+   "al": 3.18
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0305,
+    "strand_awg": "20",
+    "od_in": 0.092,
+    "od_mm": 2.33
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0185,
+    "strand_awg": "25",
+    "od_in": 0.093,
+    "od_mm": 2.35
+   }
+  ],
+  "iec_below": 2.5,
+  "iec_above": 4,
+  "content": {
+   "title": "12 AWG Wire Specs: Max Amps, Diameter, and Breaker Size",
+   "description": "Find complete 12 AWG wire specifications, including its 0.0808-inch diameter, resistance, 20-amp breaker limits, and National Electrical Code rules.",
+   "quick_answer": "A 12 AWG wire has a physical diameter of 0.0808 inches (2.053 mm) and a cross-sectional area of 6,530 circular mils. Under standard residential applications, it is rated for a maximum 20-amp breaker in accordance with the NEC small-conductor rule.",
+   "overview": "Twelve AWG wire is a fundamental building block of modern American residential electrical systems, serving as the standard size for 20-amp branch circuits. This copper conductor has a physical diameter of 0.0808 inches (2.053 mm) and a cross-sectional area of 3.309 square millimeters, or 6,530 circular mils. It features a nominal resistance of 1.5882 ohms per 1,000 feet (5.211 ohms per kilometer). In practice, electricians rely on 12 AWG wire to power high-demand areas, including kitchen and bathroom receptacles, laundry outlets, garage receptacles, and general residential branch circuit runs. While the raw ampacity of 12 AWG copper is rated up to 30 amps at a 90-degree Celsius temperature rating, you must adhere to a crucial safety limitation. Under the National Electrical Code Section 240.4(D) small-conductor rule, the maximum overcurrent protection device for 12 AWG copper wire is strictly limited to 20 amps to prevent thermal degradation and fire hazards in standard installations.",
+   "faqs": [
+    {
+     "q": "What is the maximum amp capacity of 12 AWG wire?",
+     "a": "Under the National Electrical Code, the maximum overcurrent protection for 12 AWG copper is 20 amps per the small-conductor rule in Section 240.4(D). However, its raw heat-rated ampacity can be up to 25 amps at 75C or 30 amps at 90C for derating calculations."
+    },
+    {
+     "q": "What is the diameter of 12 AWG wire in inches?",
+     "a": "The physical diameter of a solid 12 AWG conductor is 0.0808 inches (2.053 mm). It also has a cross-sectional area of 3.309 square millimeters, or 6,530 circular mils."
+    },
+    {
+     "q": "Can you run 12 AWG wire on a 20 amp breaker?",
+     "a": "Yes, 12 AWG wire is the standard size used for 20-amp branch circuits. It is commonly used for kitchen, bathroom, laundry, and garage receptacle outlets."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "14-awg-wire-specs",
+  "path": "awg/14-awg-wire-specs/",
+  "name": "14 AWG",
+  "short": "14 AWG",
+  "awg": "14",
+  "alias": "14",
+  "d_in": 0.0641,
+  "d_mm": 1.628,
+  "mm2": 2.081,
+  "cmil": 4107,
+  "r_kft": 2.5254,
+  "r_km": 8.285,
+  "a60": 15,
+  "a75": 20,
+  "a90": 25,
+  "breaker": "15A max (NEC 240.4(D) small-conductor rule)",
+  "apps": "15A branch circuits: general lighting, bedroom receptacles, ceiling fans, smoke detectors.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": {
+   "solid_dia": 0.064,
+   "str_n": 7,
+   "str_dia": 0.073,
+   "cmil": 4110,
+   "cu_solid": 3.07,
+   "cu_str": 3.14,
+   "al": 5.06
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0242,
+    "strand_awg": "22",
+    "od_in": 0.073,
+    "od_mm": 1.85
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0147,
+    "strand_awg": "27",
+    "od_in": 0.074,
+    "od_mm": 1.87
+   }
+  ],
+  "iec_below": 1.5,
+  "iec_above": 2.5,
+  "content": {
+   "title": "14 AWG Wire Specs: Max Amps, Diameter & NEC Breaker Size",
+   "description": "Get complete 14 AWG wire specifications, including the 0.0641 inch diameter, ampacity limits, resistance, and NEC rules for 15 amp breaker sizes.",
+   "quick_answer": "14 AWG wire has a physical diameter of 0.0641 inches (1.628 mm) and is rated for a maximum of 15 amps in standard branch circuits under the NEC small-conductor rule. While its raw conductor ampacity can reach up to 25 amps at higher temperature ratings, it must be protected by a 15-amp circuit breaker in typical residential installations.",
+   "overview": "14 AWG wire is one of the most common conductors used in American residential electrical systems. It features a solid copper diameter of 0.0641 inches (1.628 mm) and a cross-sectional area of 4,107 circular mils (2.081 mm2). Electricians routinely run this wire size for standard 15-amp branch circuits, powering general home lighting systems, bedroom receptacles, ceiling fans, and smoke detector networks. This conductor size provides a DC resistance of 2.5254 ohms per 1,000 feet (8.285 ohms per km). While the National Electrical Code assigns a raw ampacity of up to 25 amps for 14 AWG under 90-degree Celsius conditions, installers must adhere to a crucial safety caveat. According to the NEC 240.4(D) small-conductor rule, the overcurrent protection device for 14 AWG copper wire cannot exceed 15 amps. This strict limitation prevents thermal damage and fire hazards in residential walls. Knowing these guidelines ensures compliant, safe installations.",
+   "faqs": [
+    {
+     "q": "What is the max breaker size for 14 AWG wire?",
+     "a": "Under NEC 240.4(D), the small-conductor rule limits the maximum breaker size for 14 AWG copper wire to 15 amps. This restriction overrides its higher temperature-rated ampacities to ensure safe operation in residential walls."
+    },
+    {
+     "q": "What is the diameter of 14 AWG wire?",
+     "a": "The physical diameter of a solid 14 AWG copper wire is 0.0641 inches (1.628 mm). Its cross-sectional area measures 4,107 circular mils, which is equivalent to 2.081 square millimeters."
+    },
+    {
+     "q": "What is the maximum ampacity of 14 AWG copper wire?",
+     "a": "While the NEC limits it to a 15-amp breaker for standard branch circuits, its raw ampacity varies by temperature rating. It is rated for 15 amps at 60 degrees Celsius, 20 amps at 75 degrees Celsius, and 25 amps at 90 degrees Celsius."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "16-awg-wire-specs",
+  "path": "awg/16-awg-wire-specs/",
+  "name": "16 AWG",
+  "short": "16 AWG",
+  "awg": "16",
+  "alias": "16",
+  "d_in": 0.0508,
+  "d_mm": 1.291,
+  "mm2": 1.309,
+  "cmil": 2583,
+  "r_kft": 4.0155,
+  "r_km": 13.174,
+  "a60": null,
+  "a75": null,
+  "a90": 18,
+  "breaker": "No branch-circuit breaker; cords and fixture wire are protected per NEC 240.5",
+  "apps": "Extension cords (13A), lamp cords, low-voltage landscape lighting, speaker wire, automotive accessory circuits.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": {
+   "solid_dia": 0.051,
+   "str_n": 7,
+   "str_dia": 0.058,
+   "cmil": 2580,
+   "cu_solid": 4.89,
+   "cu_str": 4.99,
+   "al": null
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0192,
+    "strand_awg": "24",
+    "od_in": 0.058,
+    "od_mm": 1.46
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0117,
+    "strand_awg": "29",
+    "od_in": 0.058,
+    "od_mm": 1.48
+   }
+  ],
+  "iec_below": 1,
+  "iec_above": 1.5,
+  "content": {
+   "title": "16 AWG Wire Specs: Ampacity, Diameter, and NEC Code Rules",
+   "description": "Find 16 AWG wire specifications, including its 0.0508 inch diameter, 18 amp limit at 90C, common applications, and NEC branch circuit rules.",
+   "quick_answer": "A 16 AWG copper wire has a nominal diameter of 0.0508 inches (1.291 mm) and has a maximum ampacity rating of 18 amps at 90 degrees Celsius. Under the National Electrical Code, 16 AWG is not assigned a standard branch-circuit breaker size but is protected under NEC Section 240.5 for cords and fixture wires.",
+   "overview": "16 AWG copper electrical wire is a highly versatile conductor frequently utilized in light-duty residential, commercial, and automotive applications throughout the United States. With a nominal cross-sectional area of 2,583 circular mils, this wire is commonly found in household extension cords rated for 13 amps, lamp wiring, low-voltage landscape lighting setups, and speaker runs. It features a physical copper diameter of 0.0508 inches (1.291 mm) and exhibits a nominal DC electrical resistance of 4.0155 ohms per 1,000 feet. While the National Electrical Code allows an ampacity rating of up to 18 amps for 90 degrees Celsius-rated fixture wire, you must never connect 16 AWG wire directly to a standard 15-amp or 20-amp household branch-circuit breaker. Instead, electrical installers must adhere strictly to NEC Section 240.5, which regulates overcurrent protection for flexible cords and fixture wires to prevent dangerous fire hazards from overloaded conductors in everyday consumer appliances.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 16 AWG wire?",
+     "a": "At a temperature rating of 90 degrees Celsius, 16 AWG wire has an ampacity of 18 amps. However, for everyday light-duty extension cords, the safe operating limit is typically limited to 13 amps. Always consult the specific equipment ratings and NEC guidelines before installation."
+    },
+    {
+     "q": "What breaker size should be used for 16 AWG wire?",
+     "a": "There is no standard branch-circuit breaker size assigned to 16 AWG wire since it is not used for standard branch-circuit wiring. Instead, 16 AWG flexible cords and fixture wires are protected under the rules of NEC Section 240.5."
+    },
+    {
+     "q": "What are the common applications for 16 AWG wire?",
+     "a": "Common applications for 16 AWG wire include low-voltage landscape lighting, lamp cords, speaker wire, and automotive accessory circuits. It is also widely used for consumer extension cords rated for up to 13 amps."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "18-awg-wire-specs",
+  "path": "awg/18-awg-wire-specs/",
+  "name": "18 AWG",
+  "short": "18 AWG",
+  "awg": "18",
+  "alias": "18",
+  "d_in": 0.0403,
+  "d_mm": 1.024,
+  "mm2": 0.823,
+  "cmil": 1624,
+  "r_kft": 6.3849,
+  "r_km": 20.948,
+  "a60": null,
+  "a75": null,
+  "a90": 14,
+  "breaker": "No branch-circuit breaker; cords and fixture wire are protected per NEC 240.5",
+  "apps": "Thermostat wire, doorbell wire, fixture wire, lamp cords (10A), low-voltage control circuits.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": {
+   "solid_dia": 0.04,
+   "str_n": 7,
+   "str_dia": 0.046,
+   "cmil": 1620,
+   "cu_solid": 7.77,
+   "cu_str": 7.95,
+   "al": null
+  },
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0152,
+    "strand_awg": "26",
+    "od_in": 0.046,
+    "od_mm": 1.16
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0092,
+    "strand_awg": "31",
+    "od_in": 0.046,
+    "od_mm": 1.17
+   }
+  ],
+  "iec_below": 0.75,
+  "iec_above": 1,
+  "content": {
+   "title": "18 AWG Wire Specs: Ampacity, Diameter, and NEC Rules",
+   "description": "Learn 18 AWG wire specs including its 0.0403 inch diameter, 14 Amp max rating, resistance, and NEC rules for thermostat and low-voltage wiring.",
+   "quick_answer": "An 18 AWG wire has a nominal diameter of 0.0403 inches (1.024 mm) and can carry a maximum of 14 Amps under 90 degree Celsius conditions. However, because it is not used for standard branch circuits, its overcurrent protection must comply with NEC 240.5 rules for cords and fixture wires.",
+   "overview": "18 AWG wire is a highly versatile, small-gauge conductor frequently used in low-voltage residential and commercial systems throughout the United States. With a physical copper diameter of 0.0403 inches (1.024 mm) and a cross-sectional area of 1,624 circular mils (0.823 square mm), this wire size is commonly utilized for installing thermostats, wiring doorbells, setting up low-voltage landscape lighting, and assembling light fixture whips. It features a resistance of 6.3849 ohms per 1,000 feet. While the National Electrical Code permits a maximum ampacity of 14 Amps at 90 degrees Celsius, installers must be careful never to connect this size wire directly to standard 15-amp or 20-amp household branch-circuit breakers. Instead, NEC Article 240.5 dictates the specific overcurrent protection rules for these fixture wires and flexible cords, ensuring they are only used in current-limited control circuits or protected extension applications to prevent overheating and fire hazards. This makes proper understanding of NEC 240.5 essential for safe residential installations.",
+   "faqs": [
+    {
+     "q": "What is the ampacity of 18 AWG wire?",
+     "a": "The maximum ampacity of 18 AWG wire is 14 Amps under 90 degrees Celsius conditions. However, when used in common applications like lamp cords, it is typically restricted to 10 Amps. Always check the temperature rating of the insulation to determine the safe limit."
+    },
+    {
+     "q": "Can I connect 18 AWG wire to a standard breaker?",
+     "a": "No, 18 AWG wire cannot be connected to a standard branch-circuit breaker like a 15-amp or 20-amp breaker for general power outlets. Its overcurrent protection must be managed per NEC Article 240.5, which outlines rules for fixture wires and flexible cords. It is primarily reserved for low-voltage control circuits, thermostats, and signaling."
+    },
+    {
+     "q": "What is the diameter of 18 AWG wire in inches and millimeters?",
+     "a": "The nominal diameter of a solid 18 AWG wire is 0.0403 inches, which is equivalent to 1.024 mm. In cross-sectional area, it measures 1,624 circular mils or 0.823 square mm."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "20-awg-wire-specs",
+  "path": "awg/20-awg-wire-specs/",
+  "name": "20 AWG",
+  "short": "20 AWG",
+  "awg": "20",
+  "alias": "20",
+  "d_in": 0.032,
+  "d_mm": 0.812,
+  "mm2": 0.518,
+  "cmil": 1022,
+  "r_kft": 10.1524,
+  "r_km": 33.308,
+  "a60": null,
+  "a75": null,
+  "a90": null,
+  "breaker": "Not a NEC building-wire size; fuse to the device or Class 2 power-limited source",
+  "apps": "Automotive signal wiring, alarm/security cable, LED strip leads, electronics hook-up wire.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": null,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0121,
+    "strand_awg": "28",
+    "od_in": 0.036,
+    "od_mm": 0.92
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0073,
+    "strand_awg": "33",
+    "od_in": 0.037,
+    "od_mm": 0.93
+   }
+  ],
+  "iec_below": 0.5,
+  "iec_above": 0.75,
+  "content": {
+   "title": "20 AWG Wire Specs: Ampacity, Diameter, and Applications",
+   "description": "Discover 20 AWG wire specs, including its 0.032 inch diameter, 10.1524 ohms resistance, and typical low-voltage applications like alarm or LED wiring.",
+   "quick_answer": "A 20 AWG wire has a conductor diameter of 0.032 inches (0.812 mm) and a cross-sectional area of 1022 circular mils. Because it is not a standard NEC building wire size, it must be fused to the specific device or connected to a Class 2 power-limited source.",
+   "overview": "A 20 AWG conductor is a light-gauge wire primarily utilized for low-voltage signal transmission and light-duty electronic applications. Measuring exactly 0.032 inches (0.812 mm) in diameter with a resistance of 10.1524 ohms per 1,000 feet, this thin wire size is commonly found in US residential security systems, thermostat wiring, LED strip light leads, and automotive control circuits. Because it is not recognized as a standard National Electrical Code building wire for general branch circuits, you cannot terminate 20 AWG wire directly to standard 15-amp or 20-amp circuit breakers in a panel. For safety and NEC compliance, always ensure that any installed 20 AWG wiring is supplied by a Class 2 power-limited source or protected by a dedicated inline fuse rated specifically for the connected electronic device. This safeguard prevents excessive thermal buildup in the thin conductor, which could otherwise pose a serious fire hazard if subjected to household electrical faults.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 20 AWG wire?",
+     "a": "The nominal diameter of a 20 AWG solid wire is 0.032 inches (0.812 mm). This corresponds to a cross-sectional area of approximately 0.518 square millimeters or 1022 circular mils."
+    },
+    {
+     "q": "Can you connect 20 AWG wire to a standard circuit breaker?",
+     "a": "No, 20 AWG wire is not a recognized National Electrical Code building-wire size for branch circuits and cannot be connected directly to a standard 15-amp or 20-amp breaker. It must be connected to a Class 2 power-limited source or protected by a small inline fuse tailored to the device."
+    },
+    {
+     "q": "What is 20 AWG wire used for?",
+     "a": "Common applications for 20 AWG wire include automotive signal wiring, low-voltage alarm and security cables, thermostat wiring, and hook-up wire for electronics. It is also widely used for powering low-wattage LED strip light leads."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "22-awg-wire-specs",
+  "path": "awg/22-awg-wire-specs/",
+  "name": "22 AWG",
+  "short": "22 AWG",
+  "awg": "22",
+  "alias": "22",
+  "d_in": 0.0253,
+  "d_mm": 0.644,
+  "mm2": 0.326,
+  "cmil": 642,
+  "r_kft": 16.1429,
+  "r_km": 52.962,
+  "a60": null,
+  "a75": null,
+  "a90": null,
+  "breaker": "Not a NEC building-wire size; fuse to the device or Class 2 power-limited source",
+  "apps": "Alarm and fire-panel cable, hobby electronics, Arduino/Raspberry Pi hook-up wire, telephone station wire.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": null,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0096,
+    "strand_awg": "30",
+    "od_in": 0.029,
+    "od_mm": 0.73
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0058,
+    "strand_awg": "35",
+    "od_in": 0.029,
+    "od_mm": 0.74
+   }
+  ],
+  "iec_below": null,
+  "iec_above": 0.5,
+  "content": {
+   "title": "22 AWG Wire Specs: Diameter, Resistance and NEC Rules",
+   "description": "Explore 22 AWG wire specifications, including its 0.0253 inch diameter, electrical resistance, common low-voltage applications, and NEC limitations.",
+   "quick_answer": "With a nominal diameter of 0.0253 inches (0.644 mm), 22 AWG wire is a small-gauge conductor frequently used in low-voltage and signal applications. Because it is not a National Electrical Code building-wire size, it cannot connect to standard breakers and must instead be powered from a Class 2 power-limited source or fused to the device.",
+   "overview": "22 AWG wire is widely utilized in US residential and commercial installations for various low-voltage signaling and control applications. With a cross-sectional area of 642 circular mils (0.326 square millimeters) and a conductor resistance of 16.1429 ohms per 1,000 feet (52.962 ohms per kilometer), this thin conductor is ideal for telephone station wiring, home security alarm circuits, and fire-panel installations. It is also a popular staple in hobbyist electronics and microcontroller projects. However, US electrical installers must remember that 22 AWG is not a recognized National Electrical Code building-wire size for standard electrical power branch circuits. Consequently, this small-gauge wire cannot be connected directly to standard residential circuit breakers. It must instead be protected by a Class 2 power-limited source or fused specifically to the connected device to prevent hazardous overheating conditions. Always verify local low-voltage building regulations prior to installing this cable through walls or ceilings.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 22 AWG wire?",
+     "a": "The nominal diameter of 22 AWG wire is 0.0253 inches, which is equivalent to 0.644 millimeters. This thin profile makes it highly flexible and suitable for tight wiring spaces."
+    },
+    {
+     "q": "What is the resistance of 22 AWG copper wire?",
+     "a": "The electrical resistance of 22 AWG copper wire is approximately 16.1429 ohms per 1,000 feet, or 52.962 ohms per kilometer. This level of electrical resistance requires careful voltage drop calculations over longer runs."
+    },
+    {
+     "q": "What is the breaker size for 22 AWG wire?",
+     "a": "There is no standard National Electrical Code circuit breaker size for 22 AWG wire because it is not recognized as a building-wire size. Instead, it must be protected by a Class 2 power-limited source or fused directly to the specific connected device."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "24-awg-wire-specs",
+  "path": "awg/24-awg-wire-specs/",
+  "name": "24 AWG",
+  "short": "24 AWG",
+  "awg": "24",
+  "alias": "24",
+  "d_in": 0.0201,
+  "d_mm": 0.511,
+  "mm2": 0.205,
+  "cmil": 404,
+  "r_kft": 25.6682,
+  "r_km": 84.213,
+  "a60": null,
+  "a75": null,
+  "a90": null,
+  "breaker": "Not a NEC building-wire size; fuse to the device or Class 2 power-limited source",
+  "apps": "Cat5e/Cat6 Ethernet conductors, telephone cable, low-current sensor and signal leads.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": null,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0076,
+    "strand_awg": "32",
+    "od_in": 0.023,
+    "od_mm": 0.58
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0046,
+    "strand_awg": "37",
+    "od_in": 0.023,
+    "od_mm": 0.59
+   }
+  ],
+  "iec_below": null,
+  "iec_above": 0.5,
+  "content": {
+   "title": "24 AWG Wire Specs: Diameter, Resistance and Applications",
+   "description": "Learn 24 AWG wire specifications, including its 0.0201-inch diameter, 25.67 ohms per 1000 feet resistance, and typical low-voltage Ethernet uses.",
+   "quick_answer": "A 24 AWG wire has a physical diameter of 0.0201 inches (0.511 mm) and a cross-sectional area of 404 circular mils. Because it is not a standard National Electrical Code building-wire size, it must be fused directly to the device or connected to a Class 2 power-limited source.",
+   "overview": "24 AWG wire is a highly flexible, small-gauge conductor frequently used by AV and network installers across the United States. With a diameter of 0.0201 inches (0.511 mm) and a cross-sectional area of 0.205 square millimeters (404 circular mils), this wire size is most commonly found inside Cat5e and Cat6 Ethernet cables, telephone wiring, and low-current signal lines. Because of its high electrical resistance of 25.6682 ohms per 1,000 feet, 24 AWG copper wire is unsuitable for carrying high-current power over significant distances. From a safety perspective, 24 AWG is not classified as a standard National Electrical Code building-wire size for branch circuits. Therefore, you must never connect this wire directly to standard household circuit breakers. Instead, US installers must ensure any power running through 24 AWG lines originates from a Class 2 power-limited source or is properly fused at the connected device to prevent overheating and fire hazards.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 24 AWG wire?",
+     "a": "The physical diameter of a 24 AWG wire is 0.0201 inches, which is equivalent to 0.511 millimeters. It also features a cross-sectional area of 0.205 square millimeters or 404 circular mils."
+    },
+    {
+     "q": "What is the resistance of 24 AWG wire per 1000 feet?",
+     "a": "The electrical resistance of 24 AWG copper wire is 25.6682 ohms per 1,000 feet (84.213 ohms per kilometer). This high level of resistance makes it unsuitable for standard power delivery applications over long runs."
+    },
+    {
+     "q": "Can you use 24 AWG wire for 120V household circuits?",
+     "a": "No, 24 AWG is not an approved National Electrical Code building-wire size for branch circuits. It must be connected to a Class 2 power-limited source or fused directly to the specific low-current device to ensure safety."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "26-awg-wire-specs",
+  "path": "awg/26-awg-wire-specs/",
+  "name": "26 AWG",
+  "short": "26 AWG",
+  "awg": "26",
+  "alias": "26",
+  "d_in": 0.0159,
+  "d_mm": 0.405,
+  "mm2": 0.129,
+  "cmil": 254,
+  "r_kft": 40.8141,
+  "r_km": 133.904,
+  "a60": null,
+  "a75": null,
+  "a90": null,
+  "breaker": "Not a NEC building-wire size; fuse to the device or Class 2 power-limited source",
+  "apps": "Patch cords, ribbon cable, thin Ethernet patch cables, small-signal electronics wiring.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": null,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.006,
+    "strand_awg": "34",
+    "od_in": 0.018,
+    "od_mm": 0.46
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0037,
+    "strand_awg": "39",
+    "od_in": 0.018,
+    "od_mm": 0.46
+   }
+  ],
+  "iec_below": null,
+  "iec_above": 0.5,
+  "content": {
+   "title": "26 AWG Wire Specs: Diameter, Resistance & NEC Breaker Info",
+   "description": "Learn about 26 AWG wire dimensions, including its 0.0159 inch diameter, resistance of 40.8 ohms per 1000 feet, and national electrical code rules.",
+   "quick_answer": "A 26 AWG wire has a physical diameter of 0.0159 inches (0.405 mm) and a cross-sectional area of 254 circular mils (0.129 square mm). Because it is not a standard National Electrical Code building-wire size, you must fuse it to the specific device or connect it to a Class 2 power-limited source.",
+   "overview": "26 AWG wire is a highly flexible, small-gauge conductor frequently used in low-voltage US applications such as thin Ethernet patch cables, ribbon cables, and small-signal electronics. With a diameter of only 0.0159 inches (0.405 mm), this thin conductor is ideal for dense wiring harnesses where space is limited but lacks the mechanical strength and current capacity for power distribution. Its high electrical resistance of 40.8141 ohms per 1000 feet means that voltage drop is a significant factor even over moderate distances. Because of this, installers must never use 26 AWG wire for standard branch circuit wiring. Under the National Electrical Code, it is not recognized as a standard building-wire size; instead, it must be fused to the connected device or supplied by a Class 2 power-limited source. Always verify that your signal transmission or low-voltage power application stays within the safe thermal limits of this delicate wire size, which is best reserved for specialized communications projects.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 26 AWG wire?",
+     "a": "The physical diameter of a 26 AWG wire is 0.0159 inches, which is equivalent to 0.405 mm. This thin profile makes it suitable for tight spaces in low-voltage electronics."
+    },
+    {
+     "q": "What is the resistance of 26 AWG wire?",
+     "a": "A 26 AWG copper wire has an electrical resistance of 40.8141 ohms per 1000 feet (133.904 ohms per kilometer). This high resistance causes notable voltage drop over long runs, so keep distances short."
+    },
+    {
+     "q": "What size breaker do I use for 26 AWG wire?",
+     "a": "You cannot use a standard building breaker for 26 AWG wire because it is not an NEC-recognized size for branch circuit wiring. Instead, you must protect the circuit by fusing it directly to the connected device or powering it via a Class 2 power-limited source."
+    }
+   ]
+  }
+ },
+ {
+  "type": "awg",
+  "slug": "28-awg-wire-specs",
+  "path": "awg/28-awg-wire-specs/",
+  "name": "28 AWG",
+  "short": "28 AWG",
+  "awg": "28",
+  "alias": "28",
+  "d_in": 0.0126,
+  "d_mm": 0.321,
+  "mm2": 0.081,
+  "cmil": 160,
+  "r_kft": 64.8969,
+  "r_km": 212.916,
+  "a60": null,
+  "a75": null,
+  "a90": null,
+  "breaker": "Not a NEC building-wire size; fuse to the device or Class 2 power-limited source",
+  "apps": "Ribbon cables, USB data pairs, PCB jumpers, flat flexible cable, very low-current signal wiring.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "nec_t8": null,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0048,
+    "strand_awg": "36",
+    "od_in": 0.014,
+    "od_mm": 0.36
+   },
+   {
+    "n": 19,
+    "strand_in": 0.0029,
+    "strand_awg": "41",
+    "od_in": 0.015,
+    "od_mm": 0.37
+   }
+  ],
+  "iec_below": null,
+  "iec_above": 0.5,
+  "content": {
+   "title": "28 AWG Wire Specs: Diameter, Resistance, and Code Limits",
+   "description": "Get detailed technical specifications for 28 AWG wire, including its 0.0126-inch diameter, 160 circular mils area, resistance, and NEC limitations.",
+   "quick_answer": "A 28 AWG wire has a nominal diameter of 0.0126 inches (0.321 mm) and a cross-sectional area of 160 circular mils (0.081 mm2). Because it is not a standard building-wire size, it cannot be connected to standard household circuit breakers and must instead be fused to the device or run from a Class 2 power-limited source.",
+   "overview": "With a nominal diameter of only 0.0126 inches (0.321 mm) and a cross-sectional area of 160 circular mils (0.081 mm2), 28 AWG wire is an exceptionally thin conductor designed for low-current applications. In standard US homes and commercial spaces, you will find this wire size utilized inside USB data pairs, ribbon cables, flat flexible cables, and printed circuit board jumpers. Due to its very high resistance of approximately 64.8969 ohms per 1,000 feet (212.916 ohms per kilometer), it is entirely unsuitable for standard power transmission. A critical safety and code caveat for installers to note is that 28 AWG is not recognized as a standard National Electrical Code building-wire size. It cannot be connected to standard household circuit breakers. Instead, you must fuse it directly to the end device or connect it to a designated Class 2 power-limited source to prevent dangerous overheating and potential fire hazards in low-current signal wiring systems.",
+   "faqs": [
+    {
+     "q": "What is the diameter of 28 AWG wire?",
+     "a": "The physical diameter of a solid 28 AWG wire is 0.0126 inches, which translates to 0.321 millimeters. Its overall cross-sectional area is 160 circular mils, or 0.081 square millimeters."
+    },
+    {
+     "q": "What is the resistance of 28 AWG wire?",
+     "a": "The resistance of 28 AWG wire is approximately 64.8969 ohms per 1,000 feet, which is equivalent to 212.916 ohms per kilometer. This high level of resistance makes it highly efficient for low-current signals but unsuitable for normal electrical power circuits."
+    },
+    {
+     "q": "Can you use 28 AWG wire for standard household outlets?",
+     "a": "No, 28 AWG is not a standard National Electrical Code building-wire size and cannot be protected by a standard residential breaker. For safe operation, you must fuse it directly to the specific electronic device or power it using a Class 2 power-limited source."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "1.5mm2-wire-specs",
+  "path": "metric/1.5mm2-wire-specs/",
+  "name": "1.5 mm²",
+  "short": "1.5 mm²",
+  "mm2": 1.5,
+  "d_in": 0.0544,
+  "d_mm": 1.382,
+  "cmil": 2960,
+  "r_km": 12.1,
+  "r_kft": 3.6881,
+  "near_awg": "16",
+  "a60": null,
+  "a75": null,
+  "a90": 18,
+  "iec_amps": 19.5,
+  "breaker": "Size as for 16 AWG: No branch-circuit breaker; cords and fixture wire are protected per NEC 240.5",
+  "apps": "Lighting circuits on 230V systems in Europe/Asia, imported equipment cords, US equivalent to 16 AWG.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0206,
+    "strand_awg": "24",
+    "od_in": 0.062,
+    "od_mm": 1.57
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "1.5 mm2 Wire Specs: Amps, Diameter, and US AWG Equivalent",
+   "description": "Find 1.5 mm2 wire specs, including its 0.0544 inch diameter, 18-amp rating at 90C, equivalent 16 AWG size, and NEC breaker protection guidelines.",
+   "quick_answer": "A 1.5 mm2 metric wire has a diameter of 0.0544 inches (1.382 mm) and is closest in size to a 16 AWG American wire. It has a 90C ampacity of 18 amps and is typically protected according to NEC 240.5 guidelines for cords and fixture wires rather than standard branch-circuit breakers.",
+   "overview": "The 1.5 mm2 metric wire is a common international standard often encountered by US electricians working with imported machinery, lighting fixtures, or European equipment cords. With a cross-sectional area of 2,960 circular mils, it is closest in size to 16 AWG wire. This copper conductor features a diameter of approximately 0.0544 inches (1.382 mm) and a resistance of 3.6881 ohms per 1,000 feet (12.1 ohms per kilometer). In terms of ampacity, it is rated for 18 amps at 90 degrees Celsius, while its IEC rating stands at 19.5 amps. A practical US use case includes servicing imported equipment cords and specialized lighting circuits. However, from a safety and National Electrical Code perspective, users must remember that this size does not have a standard branch-circuit breaker rating. Instead, these conductors must be protected in accordance with NEC Section 240.5 for fixture wires and flexible cords to prevent hazardous overcurrent situations.",
+   "faqs": [
+    {
+     "q": "What is the US AWG equivalent for 1.5 mm2 wire?",
+     "a": "The closest American Wire Gauge equivalent to a 1.5 mm2 wire is 16 AWG. While they are very similar, you should verify specific dimensions and ampacity rules before substituting them in US installations."
+    },
+    {
+     "q": "What is the amp rating of 1.5 mm2 wire?",
+     "a": "At 90 degrees Celsius, 1.5 mm2 wire has a US amp rating of 18 amps. Its international IEC rating is 19.5 amps."
+    },
+    {
+     "q": "What size breaker do I use for 1.5 mm2 wire?",
+     "a": "Under the National Electrical Code, 1.5 mm2 wire is treated like 16 AWG and does not have a standard branch-circuit breaker size. Instead, these cords and fixture wires must be protected in accordance with NEC Section 240.5."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "2.5mm2-wire-specs",
+  "path": "metric/2.5mm2-wire-specs/",
+  "name": "2.5 mm²",
+  "short": "2.5 mm²",
+  "mm2": 2.5,
+  "d_in": 0.0702,
+  "d_mm": 1.784,
+  "cmil": 4934,
+  "r_km": 7.41,
+  "r_kft": 2.2586,
+  "near_awg": "14",
+  "a60": 15,
+  "a75": 20,
+  "a90": 25,
+  "iec_amps": 27,
+  "breaker": "Size as for 14 AWG: 15A max (NEC 240.4(D) small-conductor rule)",
+  "apps": "European socket ring/radial circuits, imported appliance cords, roughly 14 AWG in US terms.",
+  "al60": null,
+  "al75": null,
+  "al90": null,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0265,
+    "strand_awg": "22",
+    "od_in": 0.08,
+    "od_mm": 2.02
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "2.5 mm² Wire Specs: Amperage, Diameter and AWG Size",
+   "description": "Learn about 2.5 mm² wire specifications, including its 0.0702 inch (1.784 mm) diameter, 14 AWG equivalence, ampacity ratings, and NEC breaker limits.",
+   "quick_answer": "A 2.5 mm² wire has an overall conductor diameter of 0.0702 inches (1.784 mm) and closely compares to a 14 AWG wire in US sizing. While it has an IEC capacity of 27 amps, US installations require pairing it with a 15-amp breaker per NEC small-conductor rules.",
+   "overview": "The 2.5 mm² wire is a standard European metric size frequently encountered by US electricians when dealing with imported equipment, machinery, or international appliance power cords. With a cross-sectional area of 4,934 circular mils, this conductor is physically similar to a US 14 AWG wire, measuring 0.0702 inches (1.784 mm) in diameter. In international applications like European ring or radial socket circuits, it carries an IEC rating of up to 27 amps. However, when integrated into US electrical systems, a critical safety and code caveat applies under the National Electrical Code. You must treat this size as equivalent to 14 AWG, limiting the overcurrent protection to a maximum 15-amp breaker in accordance with the NEC 240.4(D) small-conductor rule. This standardizes the safe operating limit regardless of the wire's 75-degree Celsius rating of 20 amps or 90-degree Celsius rating of 25 amps. Its electrical resistance is 2.2586 ohms per kilofoot (7.41 ohms per kilometer).",
+   "faqs": [
+    {
+     "q": "What is the US AWG equivalent for 2.5 mm2 wire?",
+     "a": "The closest US AWG equivalent for 2.5 mm² wire is 14 AWG. While 2.5 mm² is slightly larger with a conductor diameter of 0.0702 inches (1.784 mm) compared to standard 14 AWG, they are treated similarly for electrical circuit designs."
+    },
+    {
+     "q": "What size breaker do I use for 2.5 mm2 wire?",
+     "a": "Under US National Electrical Code rules, you must use a maximum 15-amp breaker for 2.5 mm² wire. This follows the NEC 240.4(D) small-conductor rule, matching the standard safety limitation placed on 14 AWG conductors."
+    },
+    {
+     "q": "How many amps can a 2.5 mm2 wire carry?",
+     "a": "Internationally, 2.5 mm² wire has an IEC rating of 27 amps, but US ratings depend on standard NEC temperature limits. The US National Electrical Code specifies limits of 15 amps at 60°C, 20 amps at 75°C, and 25 amps at 90°C."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "4mm2-wire-specs",
+  "path": "metric/4mm2-wire-specs/",
+  "name": "4 mm²",
+  "short": "4 mm²",
+  "mm2": 4.0,
+  "d_in": 0.0888,
+  "d_mm": 2.257,
+  "cmil": 7894,
+  "r_km": 4.61,
+  "r_kft": 1.4051,
+  "near_awg": "12",
+  "a60": 20,
+  "a75": 25,
+  "a90": 30,
+  "iec_amps": 36,
+  "breaker": "Size as for 12 AWG: 20A max (NEC 240.4(D) small-conductor rule)",
+  "apps": "Electric showers and cookers on IEC systems, solar PV string cable (4mm2 PV1-F), close to 12 AWG.",
+  "al60": 15,
+  "al75": 20,
+  "al90": 25,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0336,
+    "strand_awg": "20",
+    "od_in": 0.101,
+    "od_mm": 2.56
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "4 mm2 Wire Specs: Amps, Diameter, and AWG Equivalent",
+   "description": "Learn 4 mm2 wire specifications including its 12 AWG equivalence, 0.0888 inch diameter, standard ampacity ratings, and NEC 20A breaker sizing rules.",
+   "quick_answer": "A 4 mm2 wire has a diameter of 0.0888 inches (2.257 mm) and is closest in size to 12 AWG. Under National Electrical Code rules, it is limited to a 20-amp maximum breaker size using the 240.4(D) small-conductor rule.",
+   "overview": "The 4 mm2 metric wire size is a common standard in international installations and is frequently encountered by US installers working on imported equipment, international solar PV projects, or marine applications. With a cross-sectional area of 7,894 circular mils, this conductor is closest to a standard 12 AWG wire. In international IEC systems, 4 mm2 wire is commonly used for electric showers, cookers, and solar PV string cabling like PV1-F, where it can carry up to 36 amps. However, when adapting these systems to US installations under the National Electrical Code, you must observe strict safety limits. For general branch circuits, the NEC 240.4(D) small-conductor rule restricts this size to a maximum 20-amp breaker, matching 12 AWG limitations. The wire features a physical diameter of 0.0888 inches (2.257 mm) and has a resistance of 1.4051 ohms per 1,000 feet (4.61 ohms per kilometer), which must be factored into voltage drop calculations.",
+   "faqs": [
+    {
+     "q": "What is the AWG equivalent of 4 mm2 wire?",
+     "a": "The closest AWG equivalent to a 4 mm2 wire is 12 AWG. The 4 mm2 conductor has a cross-sectional area of 7,894 circular mils and a physical diameter of 0.0888 inches (2.257 mm), making it a very close physical match."
+    },
+    {
+     "q": "How many amps can 4 mm2 wire carry?",
+     "a": "In international IEC applications, 4 mm2 wire is rated to carry up to 36 amps. Under US NEC standards, its ampacity is rated at 20 amps for 60C, 25 amps for 75C, and 30 amps for 90C terminals."
+    },
+    {
+     "q": "What size breaker do I need for 4 mm2 wire?",
+     "a": "You must use a maximum breaker size of 20 amps for 4 mm2 wire in standard US installations. This matches the breaker sizing rule for 12 AWG wire as mandated by the NEC 240.4(D) small-conductor rule."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "6mm2-wire-specs",
+  "path": "metric/6mm2-wire-specs/",
+  "name": "6 mm²",
+  "short": "6 mm²",
+  "mm2": 6.0,
+  "d_in": 0.1088,
+  "d_mm": 2.764,
+  "cmil": 11841,
+  "r_km": 3.08,
+  "r_kft": 0.9388,
+  "near_awg": "10",
+  "a60": 30,
+  "a75": 35,
+  "a90": 40,
+  "iec_amps": 46,
+  "breaker": "Size as for 10 AWG: 30A max (NEC 240.4(D) small-conductor rule)",
+  "apps": "Solar PV DC runs, EV charger feeds, electric showers; sits between 10 AWG and 9 AWG.",
+  "al60": 25,
+  "al75": 30,
+  "al90": 35,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0411,
+    "strand_awg": "18",
+    "od_in": 0.123,
+    "od_mm": 3.13
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "6mm2 Wire Specs: Ampacity, Diameter, and AWG Equivalent",
+   "description": "Find 6 mm2 wire specifications, including its 10 AWG equivalent, ampacity ratings up to 40 amps, diameter in inches, and NEC breaker sizing rules.",
+   "quick_answer": "A 6 mm2 wire has a diameter of 0.1088 inches (2.764 mm) and is closest in size to 10 AWG. For US installations under NEC rules, it is limited to a 30-amp maximum breaker size based on the small-conductor rule.",
+   "overview": "A 6 mm2 metric wire serves as a highly capable conductor that sits between 10 AWG and 9 AWG in cross-sectional area, measuring exactly 11841 circular mils. In the United States, this specialty import size is frequently encountered in solar PV DC runs, imported European machinery, and certain level 2 EV charger feeds. While European IEC standards rate this wire size up to 46 amps, US installers must adhere to National Electrical Code guidelines. Under the NEC 240.4(D) small-conductor rule, you must treat this wire similarly to a standard 10 AWG copper conductor, capping your overcurrent protection device at a maximum of 30 amps. The conductor features a physical diameter of 0.1088 inches (2.764 mm) and exhibits a low electrical resistance of 0.9388 ohms per 1,000 feet. Always verify that your terminal lugs and distribution blocks are dual-rated for metric cross-sections to ensure a safe, long-lasting, code-compliant connection.",
+   "faqs": [
+    {
+     "q": "What is the AWG equivalent of 6mm2 wire?",
+     "a": "The closest standard AWG equivalent to a 6 mm2 wire is 10 AWG. The 6 mm2 metric wire has a slightly larger cross-sectional area of 11841 circular mils compared to the 10380 circular mils of 10 AWG."
+    },
+    {
+     "q": "How many amps can 6mm2 wire carry?",
+     "a": "In US jurisdictions, a 6 mm2 wire is rated for 30 amps at 60C, 35 amps at 75C, and 40 amps at 90C. While international IEC standards allow up to 46 amps, local NEC safety rules limit overcurrent protection to 30 amps."
+    },
+    {
+     "q": "What size breaker do I need for 6mm2 wire?",
+     "a": "Under National Electrical Code Section 240.4(D) small-conductor rules, you must use a maximum breaker size of 30 amps. This ensures safety alignment with standard 10 AWG wire limits."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "10mm2-wire-specs",
+  "path": "metric/10mm2-wire-specs/",
+  "name": "10 mm²",
+  "short": "10 mm²",
+  "mm2": 10.0,
+  "d_in": 0.1405,
+  "d_mm": 3.568,
+  "cmil": 19735,
+  "r_km": 1.83,
+  "r_kft": 0.5578,
+  "near_awg": "8",
+  "a60": 40,
+  "a75": 50,
+  "a90": 55,
+  "iec_amps": 63,
+  "breaker": "Size as for 8 AWG: 50A (75C terminations) / 40A (60C terminations)",
+  "apps": "Solar inverter output, EV chargers, small subpanel feeds; just above 8 AWG.",
+  "al60": 35,
+  "al75": 40,
+  "al90": 45,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0531,
+    "strand_awg": "16",
+    "od_in": 0.159,
+    "od_mm": 4.05
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "10 mm2 Wire Specs: Ampacity, Diameter, and AWG Equivalent",
+   "description": "Get complete 10 mm2 wire specs, including its 0.1405-inch diameter, AWG 8 equivalent, ampacity ratings up to 55A, and NEC breaker sizing rules.",
+   "quick_answer": "A 10 mm2 wire has a diameter of 0.1405 inches (3.568 mm) and is closest in size to an 8 AWG US conductor. It has a maximum ampacity of 50 amps at 75 degrees Celsius, requiring a 40-amp or 50-amp breaker depending on terminal temperature ratings.",
+   "overview": "The 10 mm2 metric wire is a highly capable conductor measuring 0.1405 inches (3.568 mm) in diameter, positioning it just above a standard 8 AWG wire in cross-sectional area. In the United States, this wire size is frequently encountered in specialized applications like solar inverter output circuits, electric vehicle (EV) charging stations, and feeds for small residential subpanels. When designing circuits using this metric size, understanding the National Electrical Code rules is vital. Its ampacity is rated at 40 amps for 60 degrees Celsius terminals, 50 amps for 75 degrees Celsius terminals, and 55 amps for 90 degrees Celsius terminals. Because it does not map perfectly to standard US wire sizes, you must size your overcurrent protection device carefully. A major safety and code caveat is that you should size your circuit breaker at 40 amps or 50 amps based on the lowest temperature rating of any connected terminal in the system.",
+   "faqs": [
+    {
+     "q": "What AWG is 10 mm2 wire?",
+     "a": "A 10 mm2 wire is closest in size to an 8 AWG conductor, though it is slightly larger. It has a cross-sectional area of 19,735 circular mils, putting it just above 8 AWG."
+    },
+    {
+     "q": "What is the ampacity of 10 mm2 wire?",
+     "a": "The wire has an ampacity of 40 amps at 60C, 50 amps at 75C, and 55 amps at 90C. For international IEC applications, its maximum current rating is 63 amps."
+    },
+    {
+     "q": "What size breaker do I need for 10 mm2 wire?",
+     "a": "You should size the breaker for 10 mm2 wire the same as you would for an 8 AWG conductor. This means using a 40-amp breaker for 60C terminations or a 50-amp breaker for 75C terminations."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "16mm2-wire-specs",
+  "path": "metric/16mm2-wire-specs/",
+  "name": "16 mm²",
+  "short": "16 mm²",
+  "mm2": 16.0,
+  "d_in": 0.1777,
+  "d_mm": 4.514,
+  "cmil": 31576,
+  "r_km": 1.15,
+  "r_kft": 0.3505,
+  "near_awg": "6",
+  "a60": 55,
+  "a75": 65,
+  "a90": 75,
+  "iec_amps": 85,
+  "breaker": "Size as for 6 AWG: 60A (75C terminations) / 50A (60C terminations)",
+  "apps": "Submains, larger inverters, battery cables; slightly larger than 6 AWG.",
+  "al60": 40,
+  "al75": 50,
+  "al90": 55,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0672,
+    "strand_awg": "14",
+    "od_in": 0.201,
+    "od_mm": 5.12
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "16 mm2 Wire Specs: AWG Equivalent, Ampacity and Diameter",
+   "description": "Learn about 16 mm2 wire specifications including its nearest US size (6 AWG), ampacity ratings up to 75A, dimensions, and breaker sizing rules.",
+   "quick_answer": "A 16 mm2 metric wire is slightly larger than a 6 AWG US wire and has a nominal diameter of 0.1777 inches (4.514 mm). It supports a maximum ampacity of 65 amps at 75C, typically requiring a 60-amp breaker for standard terminations.",
+   "overview": "A 16 mm2 metric electrical wire is a heavy duty conductor that is commonly encountered in imported industrial equipment, solar inverter installations, and marine battery systems. With a cross sectional area of 31576 circular mils, this wire is slightly larger than a standard US 6 AWG conductor, which measures 26240 circular mils. Because of this size difference, you can safely use standard US fittings designed for 6 AWG, but you must verify the physical fit before final installation. For US installations, standard NEC ampacity rules apply based on terminal temperature ratings. At 75C (167F) terminations, this wire is rated for 65 amps and requires a 60-amp circuit breaker, while 60C (140F) terminations limit it to 55 amps protected by a 50-amp breaker. Always consult local building codes and the National Electrical Code before substituting metric wiring in residential or commercial distribution systems to prevent hazardous overheating.",
+   "faqs": [
+    {
+     "q": "What is the AWG equivalent of 16 mm2 wire?",
+     "a": "The closest standard US equivalent to a 16 mm2 wire is 6 AWG. Because 16 mm2 wire has a cross-sectional area of 31576 circular mils, it is slightly larger than a standard 6 AWG conductor."
+    },
+    {
+     "q": "What is the ampacity rating of 16 mm2 wire under US standards?",
+     "a": "The NEC-aligned ampacity for a 16 mm2 wire is 55 amps at 60C, 65 amps at 75C, and 75 amps at 90C. In international IEC applications, it is rated for up to 85 amps."
+    },
+    {
+     "q": "What is the diameter and resistance of 16 mm2 wire?",
+     "a": "A 16 mm2 conductor has a nominal diameter of 0.1777 inches (4.514 mm). Its electrical resistance is approximately 0.3505 ohms per 1000 feet (1.15 ohms per kilometer) at standard temperatures."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "25mm2-wire-specs",
+  "path": "metric/25mm2-wire-specs/",
+  "name": "25 mm²",
+  "short": "25 mm²",
+  "mm2": 25.0,
+  "d_in": 0.2221,
+  "d_mm": 5.642,
+  "cmil": 49338,
+  "r_km": 0.727,
+  "r_kft": 0.2216,
+  "near_awg": "4",
+  "a60": 70,
+  "a75": 85,
+  "a90": 95,
+  "iec_amps": 112,
+  "breaker": "Size as for 4 AWG: 80A (75C terminations) / 70A (60C terminations)",
+  "apps": "Service tails, battery banks, welding cable; between 4 AWG and 3 AWG.",
+  "al60": 55,
+  "al75": 65,
+  "al90": 75,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.084,
+    "strand_awg": "12",
+    "od_in": 0.252,
+    "od_mm": 6.4
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "25 mm2 Wire Specs: Ampacity, Diameter, and AWG Equivalent",
+   "description": "Learn about 25 mm2 wire specifications, including its 0.2221 inch diameter, ampacity up to 95A, resistance, and equivalent 4 AWG US breaker sizes.",
+   "quick_answer": "A 25 mm2 wire has a diameter of 0.2221 inches (5.642 mm) and is closest in size to a US 4 AWG conductor. It has an allowable ampacity of 85 Amps at 75 degrees Celsius, requiring either a 70 Amp or 80 Amp circuit breaker depending on termination ratings.",
+   "overview": "A 25 square millimeter (25 mm2) electrical wire is an international metric size that is commonly imported for use in specialized US projects, including heavy-duty battery banks, welding equipment, and solar power inverters. Measuring approximately 0.2221 inches (5.642 mm) in diameter, this cable size has a cross-sectional area of 49,338 circular mils, placing it directly between 4 AWG and 3 AWG in the American Wire Gauge system. For US installations, the closest standard equivalent is 4 AWG. When routing this wire, electricians must remember that the National Electrical Code does not officially list metric sizes in standard ampacity tables. Therefore, you must size your overcurrent protection based on the nearest smaller AWG equivalent. Under standard conditions, a 25 mm2 conductor supports a maximum of 85 Amps at 75 degrees Celsius, meaning you should pair it with an 80 Amp breaker for 75C terminations or a 70 Amp breaker for 60C terminations to ensure a safe installation.",
+   "faqs": [
+    {
+     "q": "What AWG is equivalent to 25 mm2 wire?",
+     "a": "The closest American Wire Gauge equivalent to a 25 mm2 wire is 4 AWG. A 25 mm2 conductor has an area of 49,338 circular mils, which falls between 4 AWG and 3 AWG, but it is typically treated as 4 AWG for practical US sizing purposes."
+    },
+    {
+     "q": "How many amps can a 25 mm2 wire carry?",
+     "a": "A 25 mm2 wire has an allowable ampacity of 85 Amps at 75 degrees Celsius or up to 95 Amps under 90 degrees Celsius limits. For metric-rated equipment in IEC applications, it is rated up to 112 Amps."
+    },
+    {
+     "q": "What size breaker do I need for 25 mm2 wire?",
+     "a": "When installing 25 mm2 wire in the US, you should size the breaker as you would for a 4 AWG conductor. Use an 80 Amp circuit breaker if you have 75 degrees Celsius terminations, or a 70 Amp breaker if the terminations are rated for 60 degrees Celsius."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "35mm2-wire-specs",
+  "path": "metric/35mm2-wire-specs/",
+  "name": "35 mm²",
+  "short": "35 mm²",
+  "mm2": 35.0,
+  "d_in": 0.2628,
+  "d_mm": 6.676,
+  "cmil": 69073,
+  "r_km": 0.524,
+  "r_kft": 0.1597,
+  "near_awg": "2",
+  "a60": 95,
+  "a75": 115,
+  "a90": 130,
+  "iec_amps": 138,
+  "breaker": "Size as for 2 AWG: 110A (75C terminations) / 90A (60C terminations)",
+  "apps": "Battery/inverter cable, generator leads, feeders; just above 2 AWG.",
+  "al60": 75,
+  "al75": 90,
+  "al90": 100,
+  "constructions": [
+   {
+    "n": 7,
+    "strand_in": 0.0993,
+    "strand_awg": "10",
+    "od_in": 0.298,
+    "od_mm": 7.57
+   }
+  ],
+  "iec_class2_strands": 7,
+  "content": {
+   "title": "35mm2 Wire Specs: AWG Equivalent, Amps & Diameter (US)",
+   "description": "35 mm2 wire specs for US users: 6.68 mm diameter, 69,073 circular mils, nearest AWG (2 AWG), NEC ampacity, resistance per km and common battery uses.",
+   "quick_answer": "35 mm² copper wire has a 6.68 mm (0.263 in) solid diameter and 69,073 circular mils, slightly larger than 2 AWG. Sized conservatively as 2 AWG, it carries 95A at 60°C, 115A at 75°C and 130A at 90°C under NEC Table 310.16.",
+   "overview": "35 mm² is the metric size US installers most often meet on imported inverters, battery systems, generators and European machinery. With 69,073 circular mils it sits just above 2 AWG (66,360 cmil) and well below 1 AWG, so when the NEC applies it is safest to treat it as 2 AWG for ampacity and pick the breaker from that column. In practice 35 mm² fine-strand welding or battery cable is a popular choice for 12 V and 24 V inverter runs in RVs, boats and off-grid cabins, where short distances and high current make low resistance (0.524 ohms per km) matter more than code tables. Lugs are usually stamped for 35 mm² or 2 AWG, and the two are often interchangeable on crimp dies, but check the lug label first. Remember that NEC listings apply to building wiring, so a metric cable used in a US structure must still carry a US listing and be installed per the code your inspector enforces.",
+   "faqs": [
+    {
+     "q": "What AWG is 35mm2 wire?",
+     "a": "35 mm² is closest to 2 AWG (33.6 mm²). It is slightly larger, so 2 AWG ampacity values are a conservative stand-in for US calculations."
+    },
+    {
+     "q": "How many amps can 35mm2 cable carry?",
+     "a": "Treated as 2 AWG copper, it is rated 95A at 60°C, 115A at 75°C and 130A at 90°C per NEC Table 310.16. IEC tables give about 138A for PVC cable in conduit on a wall."
+    },
+    {
+     "q": "What is 35mm2 cable used for?",
+     "a": "Common uses include inverter and battery cables, generator leads, welding cable and feeders. It is popular for 12 V and 24 V inverter systems of roughly 1,500 to 2,000 watts."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "50mm2-wire-specs",
+  "path": "metric/50mm2-wire-specs/",
+  "name": "50 mm²",
+  "short": "50 mm²",
+  "mm2": 50.0,
+  "d_in": 0.3141,
+  "d_mm": 7.979,
+  "cmil": 98676,
+  "r_km": 0.387,
+  "r_kft": 0.118,
+  "near_awg": "1",
+  "a60": 110,
+  "a75": 130,
+  "a90": 145,
+  "iec_amps": 168,
+  "breaker": "Size as for 1 AWG: 125A (75C terminations) / 110A (60C terminations)",
+  "apps": "Large battery banks, welding leads, feeders; between 1 AWG and 1/0 AWG.",
+  "al60": 85,
+  "al75": 100,
+  "al90": 115,
+  "constructions": [
+   {
+    "n": 19,
+    "strand_in": 0.0721,
+    "strand_awg": "13",
+    "od_in": 0.36,
+    "od_mm": 9.15
+   }
+  ],
+  "iec_class2_strands": 19,
+  "content": {
+   "title": "50mm2 Wire Specs: AWG Equivalent, Ampacity & Diameter",
+   "description": "50 mm2 copper wire specs: 7.98 mm diameter, 98,676 circular mils, AWG equivalent between 1 and 1/0, NEC ampacity, resistance and battery cable uses.",
+   "quick_answer": "50 mm² copper wire has a 7.98 mm (0.314 in) solid diameter and 98,676 circular mils, between 1 AWG and 1/0 AWG. Sized as 1 AWG for US code purposes, it carries 110A at 60°C, 130A at 75°C and 145A at 90°C.",
+   "overview": "50 mm² cable shows up in the US mostly on large battery banks, forklift and golf-cart chargers, welding machines and imported switchgear. At 98,676 circular mils it is about 18 percent larger than 1 AWG and about 7 percent smaller than 1/0 AWG, which is why it should never be treated as a drop-in 1/0 replacement when an ampacity table governs the job. For NEC-style sizing, rate it as 1 AWG: 130A at 75°C terminations, protected by a 125A breaker. In low-voltage DC systems, 50 mm² is a strong match for 24 V inverters around 3,000 watts or 12 V systems with short runs. Its low resistance of 0.387 ohms per km keeps voltage drop small. Crimp lugs are often labeled for 50 mm² or 1/0; confirm the barrel size, because an oversized lug crimped on smaller cable can loosen and overheat under load.",
+   "faqs": [
+    {
+     "q": "Is 50mm2 the same as 1/0 AWG?",
+     "a": "No. 1/0 AWG is 53.5 mm², so 50 mm² is slightly smaller. For US ampacity it is safest to rate 50 mm² as 1 AWG."
+    },
+    {
+     "q": "How many amps can 50mm2 cable handle?",
+     "a": "Rated as 1 AWG copper it carries 110A at 60°C, 130A at 75°C and 145A at 90°C under NEC Table 310.16. IEC tables list about 168A for PVC cable in conduit on a wall."
+    },
+    {
+     "q": "What is the diameter of 50mm2 cable?",
+     "a": "The bare copper area equals a 7.98 mm (0.314 in) solid round conductor. Stranded cable is larger, and insulated welding cable is typically about 13 to 15 mm overall."
+    }
+   ]
+  }
+ },
+ {
+  "type": "metric",
+  "slug": "70mm2-wire-specs",
+  "path": "metric/70mm2-wire-specs/",
+  "name": "70 mm²",
+  "short": "70 mm²",
+  "mm2": 70.0,
+  "d_in": 0.3717,
+  "d_mm": 9.441,
+  "cmil": 138147,
+  "r_km": 0.268,
+  "r_kft": 0.0817,
+  "near_awg": "2/0",
+  "a60": 145,
+  "a75": 175,
+  "a90": 195,
+  "iec_amps": 213,
+  "breaker": "Size as for 2/0 AWG: 175A (75C terminations) / 125A (60C terminations)",
+  "apps": "Main feeders, large inverter and forklift battery cable; slightly above 2/0 AWG.",
+  "al60": 115,
+  "al75": 135,
+  "al90": 150,
+  "constructions": [
+   {
+    "n": 19,
+    "strand_in": 0.0853,
+    "strand_awg": "12",
+    "od_in": 0.426,
+    "od_mm": 10.83
+   }
+  ],
+  "iec_class2_strands": 19,
+  "content": {
+   "title": "70mm2 Wire Specs: AWG Equivalent (2/0), Amps & Diameter",
+   "description": "70 mm2 wire specs for US installers: 9.44 mm diameter, 138,147 circular mils, 2/0 AWG equivalent, NEC 60/75/90C ampacity, resistance and feeder uses.",
+   "quick_answer": "70 mm² copper wire has a 9.44 mm (0.372 in) solid diameter and 138,147 circular mils, slightly larger than 2/0 AWG. Sized as 2/0 AWG, it carries 145A at 60°C, 175A at 75°C and 195A at 90°C under NEC Table 310.16.",
+   "overview": "70 mm² is the largest common metric size on this site and the one US electricians meet on big inverters, forklift batteries, data center UPS systems and imported industrial equipment. With 138,147 circular mils it is about 4 percent larger than 2/0 AWG, so the 2/0 row of NEC Table 310.16 is a fair, conservative reference: 175A at 75°C with a 175A breaker. In 48 V solar and battery systems, 70 mm² handles large inverter currents with minimal voltage drop thanks to its 0.268 ohms per km resistance. Because it is so close to 2/0, many crimp lugs and dies are dual-marked, yet fine-strand flexible cable often needs lugs rated for Class K or Class M stranding. Using standard lugs on very fine strands is a common cause of loose, hot connections. For building feeders inside the US, use listed 2/0 conductors rather than unlisted metric cable.",
+   "faqs": [
+    {
+     "q": "What is 70mm2 in AWG?",
+     "a": "70 mm² is closest to 2/0 AWG (67.4 mm²). It is slightly larger than 2/0 and smaller than 3/0."
+    },
+    {
+     "q": "How many amps can 70mm2 copper carry?",
+     "a": "Using 2/0 AWG values it carries 145A at 60°C, 175A at 75°C and 195A at 90°C. IEC tables list about 213A for PVC cable in conduit on a wall."
+    },
+    {
+     "q": "Can I use 2/0 lugs on 70mm2 cable?",
+     "a": "Often yes, since many lugs are dual-marked for 2/0 and 70 mm². Confirm the lug and die are rated for the strand class of your cable, especially fine-strand welding cable."
+    }
+   ]
+  }
+ }
+]

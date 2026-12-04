@@ -1,0 +1,3297 @@
+[
+ {
+  "type": "pinout",
+  "slug": "rj45-t568b",
+  "path": "pinout/rj45-t568b/",
+  "name": "RJ45 T568B Pinout",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White/Orange",
+    "signal": "BI_DA+ (TX+ on 10/100)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "2",
+    "color": "Orange",
+    "signal": "BI_DA- (TX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "3",
+    "color": "White/Green",
+    "signal": "BI_DB+ (RX+)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3"
+   },
+   {
+    "pin": "4",
+    "color": "Blue",
+    "signal": "BI_DC+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; unused on 10/100, PoE Mode B"
+   },
+   {
+    "pin": "5",
+    "color": "White/Blue",
+    "signal": "BI_DC-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; PoE Mode B"
+   },
+   {
+    "pin": "6",
+    "color": "Green",
+    "signal": "BI_DB- (RX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3 (split pair)"
+   },
+   {
+    "pin": "7",
+    "color": "White/Brown",
+    "signal": "BI_DD+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4; gigabit and PoE Mode B"
+   },
+   {
+    "pin": "8",
+    "color": "Brown",
+    "signal": "BI_DD-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4"
+   }
+  ],
+  "specs": [
+   [
+    "Standard",
+    "ANSI/TIA-568.2-D"
+   ],
+   [
+    "Connector",
+    "8P8C modular"
+   ],
+   [
+    "Most common use",
+    "US commercial and residential installs"
+   ]
+  ],
+  "rel": [
+   "rj45-t568a",
+   "t568a-vs-t568b",
+   "rj45-crossover",
+   "cat6",
+   "cat5e",
+   "cat6a"
+  ],
+  "note": "",
+  "content": {
+   "title": "RJ45 T568B Pinout: Ethernet Color Code & Wiring Order",
+   "description": "RJ45 T568B pinout and color order: white/orange, orange, white/green, blue, white/blue, green, white/brown, brown. Pin signals, PoE pairs and wiring tips.",
+   "quick_answer": "The T568B color order for pins 1 to 8 is white/orange, orange, white/green, blue, white/blue, green, white/brown, brown. Use T568B on both ends for a standard straight-through Ethernet cable.",
+   "overview": "T568B is the most common RJ45 wiring scheme in US commercial buildings, and most pre-made patch cords you buy follow it. The standard comes from ANSI/TIA-568 and defines which of the four twisted pairs land on each of the eight pins of an 8P8C modular plug or jack. The orange pair sits on pins 1 and 2, the green pair is split across pins 3 and 6, blue takes the center pins 4 and 5, and brown takes pins 7 and 8. That split green pair is the part people most often get wrong, and it causes crosstalk failures even when a simple continuity tester shows the cable as good. 10/100 Ethernet uses only pins 1, 2, 3 and 6, while gigabit and faster use all four pairs. PoE can ride on either the data pairs or the spare pairs. Pick T568B or T568A for a building and stay consistent.",
+   "faqs": [
+    {
+     "q": "What is the T568B color code?",
+     "a": "Pins 1 through 8: white/orange, orange, white/green, blue, white/blue, green, white/brown, brown."
+    },
+    {
+     "q": "Should I use T568A or T568B?",
+     "a": "Both perform identically. T568B is the common US commercial default, while T568A is required on many government and residential projects; just use the same standard on both ends."
+    },
+    {
+     "q": "Which RJ45 pins are used for 100Mbps Ethernet?",
+     "a": "10BASE-T and 100BASE-TX use pins 1 and 2 to transmit and pins 3 and 6 to receive. Gigabit Ethernet uses all eight pins."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "rj45-t568a",
+  "path": "pinout/rj45-t568a/",
+  "name": "RJ45 T568A Pinout",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White/Green",
+    "signal": "BI_DA+ (TX+ on 10/100)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3"
+   },
+   {
+    "pin": "2",
+    "color": "Green",
+    "signal": "BI_DA- (TX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3"
+   },
+   {
+    "pin": "3",
+    "color": "White/Orange",
+    "signal": "BI_DB+ (RX+)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "4",
+    "color": "Blue",
+    "signal": "BI_DC+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1"
+   },
+   {
+    "pin": "5",
+    "color": "White/Blue",
+    "signal": "BI_DC-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1"
+   },
+   {
+    "pin": "6",
+    "color": "Orange",
+    "signal": "BI_DB- (RX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2 (split pair)"
+   },
+   {
+    "pin": "7",
+    "color": "White/Brown",
+    "signal": "BI_DD+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4"
+   },
+   {
+    "pin": "8",
+    "color": "Brown",
+    "signal": "BI_DD-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4"
+   }
+  ],
+  "specs": [
+   [
+    "Standard",
+    "ANSI/TIA-568.2-D"
+   ],
+   [
+    "Connector",
+    "8P8C modular"
+   ],
+   [
+    "Required by",
+    "US federal/government contracts, many residential specs"
+   ]
+  ],
+  "rel": [
+   "rj45-t568b",
+   "t568a-vs-t568b",
+   "rj45-crossover",
+   "cat6",
+   "cat5e",
+   "rj11"
+  ],
+  "note": "",
+  "content": {
+   "title": "RJ45 T568A Pinout: Color Code, Pin Order & When to Use",
+   "description": "RJ45 T568A pinout: white/green, green, white/orange, blue, white/blue, orange, white/brown, brown. Pin signals, pair assignments and US government use.",
+   "quick_answer": "The T568A color order for pins 1 to 8 is white/green, green, white/orange, blue, white/blue, orange, white/brown, brown. It performs the same as T568B and only swaps the orange and green pairs.",
+   "overview": "T568A is the other wiring pattern defined in ANSI/TIA-568 for 8-position modular jacks, and it is the preferred scheme in the standard itself. US federal government contracts and many residential structured-cabling specs call for it because it is backward compatible with older single-pair and two-pair telephone wiring: the blue pair in the center and orange on pins 3 and 6 line up with USOC voice conventions. Electrically, T568A and T568B are identical. Each pair is still twisted, the green or orange pair is still split across pins 3 and 6, and data rates are the same. The only real risk is mixing the two inside one building, which creates accidental crossover cables and confusing troubleshooting. Most keystone jacks print both color codes on the label, so check which row you are following before you punch down. If an existing installation uses T568A, match it for every new jack and patch cord.",
+   "faqs": [
+    {
+     "q": "What is the T568A wiring order?",
+     "a": "Pins 1 through 8: white/green, green, white/orange, blue, white/blue, orange, white/brown, brown."
+    },
+    {
+     "q": "Is T568A better than T568B?",
+     "a": "No. They are electrically identical and support the same speeds. T568A is required by US government and many residential specs, while T568B is more common commercially."
+    },
+    {
+     "q": "What happens if one end is T568A and the other is T568B?",
+     "a": "You get a crossover cable. Modern devices with Auto-MDIX will usually still link, but it is nonstandard for building wiring."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "rj45-crossover",
+  "path": "pinout/rj45-crossover/",
+  "name": "RJ45 Crossover Cable Pinout",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White/Green (A) / White/Orange (B)",
+    "signal": "TX+ to RX+",
+    "volt": "Ethernet signal levels",
+    "notes": "Pin 1 lands on pin 3 at far end"
+   },
+   {
+    "pin": "2",
+    "color": "Green (A) / Orange (B)",
+    "signal": "TX- to RX-",
+    "volt": "Ethernet signal levels",
+    "notes": "Pin 2 lands on pin 6"
+   },
+   {
+    "pin": "3",
+    "color": "White/Orange (A) / White/Green (B)",
+    "signal": "RX+ to TX+",
+    "volt": "Ethernet signal levels",
+    "notes": "Pin 3 lands on pin 1"
+   },
+   {
+    "pin": "4",
+    "color": "Blue (both ends)",
+    "signal": "BI_DC+",
+    "volt": "Ethernet signal levels",
+    "notes": "Gigabit crossover: 4 to 7"
+   },
+   {
+    "pin": "5",
+    "color": "White/Blue (both ends)",
+    "signal": "BI_DC-",
+    "volt": "Ethernet signal levels",
+    "notes": "Gigabit crossover: 5 to 8"
+   },
+   {
+    "pin": "6",
+    "color": "Orange (A) / Green (B)",
+    "signal": "RX- to TX-",
+    "volt": "Ethernet signal levels",
+    "notes": "Pin 6 lands on pin 2"
+   },
+   {
+    "pin": "7",
+    "color": "White/Brown (both ends)",
+    "signal": "BI_DD+",
+    "volt": "Ethernet signal levels",
+    "notes": "Gigabit crossover: 7 to 4"
+   },
+   {
+    "pin": "8",
+    "color": "Brown (both ends)",
+    "signal": "BI_DD-",
+    "volt": "Ethernet signal levels",
+    "notes": "Gigabit crossover: 8 to 5"
+   }
+  ],
+  "specs": [
+   [
+    "End 1",
+    "T568A"
+   ],
+   [
+    "End 2",
+    "T568B"
+   ],
+   [
+    "Needed?",
+    "Rarely; Auto-MDIX on most gear since ~2005"
+   ]
+  ],
+  "rel": [
+   "rj45-t568a",
+   "rj45-t568b",
+   "t568a-vs-t568b",
+   "cat5e",
+   "cat6",
+   "rs485"
+  ],
+  "note": "",
+  "content": {
+   "title": "RJ45 Crossover Cable Pinout: T568A to T568B Wiring Guide",
+   "description": "RJ45 crossover cable pinout: wire one end T568A and the other T568B. Pin mapping 1-3, 2-6 plus gigabit 4-7 and 5-8, and when crossover is still needed.",
+   "quick_answer": "A crossover cable is wired T568A on one end and T568B on the other, so pins 1 and 2 connect to pins 3 and 6. A full gigabit crossover also swaps 4-5 with 7-8, though most modern gear uses Auto-MDIX and no longer needs one.",
+   "overview": "A crossover Ethernet cable connects two like devices, such as two computers or two older switches, by routing each transmit pair to the other side's receive pair. For 10/100 networks that only means swapping the orange and green pairs, which is exactly what you get by terminating one end T568A and the other T568B. Gigabit Ethernet transmits and receives on all four pairs, so a true gigabit crossover also swaps blue with brown, landing pin 4 on 7 and pin 5 on 8. Since roughly the mid-2000s nearly every network card, switch and router supports Auto-MDIX, which detects the pair arrangement and corrects it electronically. That makes dedicated crossover cables mostly a legacy item, still useful for older industrial controllers, some PLCs and lab gear. Label crossover cables clearly or use a different jacket color, because they look identical to straight-through patch cords and cause hard-to-trace link problems.",
+   "faqs": [
+    {
+     "q": "How do you wire an RJ45 crossover cable?",
+     "a": "Terminate one end using T568A and the other using T568B. For gigabit crossover, also swap the blue and brown pairs."
+    },
+    {
+     "q": "Do I still need a crossover cable?",
+     "a": "Usually not. Most devices made since the mid-2000s support Auto-MDIX, which automatically handles straight-through or crossover wiring."
+    },
+    {
+     "q": "What pins are swapped in a crossover cable?",
+     "a": "Pin 1 goes to 3, pin 2 goes to 6, pin 3 goes to 1 and pin 6 goes to 2. A gigabit crossover also maps 4 to 7, 5 to 8, 7 to 4 and 8 to 5."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "rj11",
+  "path": "pinout/rj11/",
+  "name": "RJ11 Phone Jack Pinout",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "(not used)",
+    "signal": "-",
+    "volt": "-",
+    "notes": "6P2C/6P4C: empty"
+   },
+   {
+    "pin": "2",
+    "color": "Black",
+    "signal": "Tip 2 (Line 2)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": "Used only on 2-line RJ14 wiring"
+   },
+   {
+    "pin": "3",
+    "color": "Red",
+    "signal": "Ring 1 (Line 1)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": "Line 1 ring (-48 V side)"
+   },
+   {
+    "pin": "4",
+    "color": "Green",
+    "signal": "Tip 1 (Line 1)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": "Line 1 tip (near ground)"
+   },
+   {
+    "pin": "5",
+    "color": "Yellow",
+    "signal": "Ring 2 (Line 2)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": "Used only on 2-line RJ14 wiring"
+   },
+   {
+    "pin": "6",
+    "color": "(not used)",
+    "signal": "-",
+    "volt": "-",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Connector",
+    "6P2C (RJ11) or 6P4C (RJ14)"
+   ],
+   [
+    "Legacy quad colors",
+    "Red/Green line 1, Yellow/Black line 2"
+   ],
+   [
+    "Cat3/5 colors",
+    "Blue+White/Blue line 1, Orange+White/Orange line 2"
+   ]
+  ],
+  "rel": [
+   "rj12",
+   "rj45-t568a",
+   "rj45-t568b",
+   "cat5e",
+   "rs232-db9",
+   "rs485"
+  ],
+  "note": "",
+  "content": {
+   "title": "RJ11 Pinout: Phone Jack Wiring Colors for 1 and 2 Lines",
+   "description": "RJ11 phone jack pinout: red and green on the center pins for line 1, yellow and black for line 2. Tip and ring, voltages, and Cat5 color equivalents.",
+   "quick_answer": "An RJ11 phone jack carries line 1 on the center pins 3 and 4, red (ring) and green (tip). A two-line RJ14 adds line 2 on pins 2 and 5, using black and yellow.",
+   "overview": "RJ11 is the familiar six-position telephone jack found in US homes, fax machines, DSL filters and alarm panels. Technically RJ11 uses only the center two contacts (6P2C), while the four-contact version that supports two phone lines is RJ14 (6P4C), though both are sold as RJ11 at the hardware store. The traditional quad wire colors are red and green for line 1, yellow and black for line 2. When you wire a jack with Cat3 or Cat5 cable instead, the blue pair usually becomes line 1 and the orange pair becomes line 2. Tip is near ground potential and ring sits at about -48 V DC when the phone is on-hook. Incoming ring voltage can reach roughly 90 V AC, enough to give a painful shock, so avoid working on live lines with bare fingers. Polarity rarely matters for modern phones, but some alarm dialers and older equipment are sensitive to reversed tip and ring.",
+   "faqs": [
+    {
+     "q": "What color wires are used in an RJ11 jack?",
+     "a": "Line 1 uses red (ring) and green (tip) on the center pins. Line 2 uses yellow and black on the next pins out."
+    },
+    {
+     "q": "What is the difference between RJ11 and RJ14?",
+     "a": "Both use the same 6-position connector. RJ11 wires one line on 2 contacts, while RJ14 wires two lines on 4 contacts."
+    },
+    {
+     "q": "What voltage is on a phone line?",
+     "a": "About 48 V DC when on-hook, dropping to roughly 6 to 10 V when off-hook. Ringing adds about 90 V AC at 20 Hz."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "rj12",
+  "path": "pinout/rj12/",
+  "name": "RJ12 (6P6C) Pinout",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White",
+    "signal": "Tip 3 / Data",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA (telco)",
+    "notes": "Line 3 or data/control in non-telco use"
+   },
+   {
+    "pin": "2",
+    "color": "Black",
+    "signal": "Tip 2 (Line 2)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": ""
+   },
+   {
+    "pin": "3",
+    "color": "Red",
+    "signal": "Ring 1 (Line 1)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "Green",
+    "signal": "Tip 1 (Line 1)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": ""
+   },
+   {
+    "pin": "5",
+    "color": "Yellow",
+    "signal": "Ring 2 (Line 2)",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA",
+    "notes": ""
+   },
+   {
+    "pin": "6",
+    "color": "Blue",
+    "signal": "Ring 3 / Data",
+    "volt": "On-hook ~48 V DC; ringing ~90 V AC 20 Hz; loop 20-80 mA (telco)",
+    "notes": "Line 3 or data/control"
+   }
+  ],
+  "specs": [
+   [
+    "Connector",
+    "6P6C modular"
+   ],
+   [
+    "True USOC name",
+    "RJ25 when wired for 3 lines"
+   ],
+   [
+    "Other uses",
+    "PLC, security panels, ICSP programmers (pinouts vary)"
+   ]
+  ],
+  "rel": [
+   "rj11",
+   "rj45-t568b",
+   "rs485",
+   "rs232-db9",
+   "cat5e",
+   "rj45-t568a"
+  ],
+  "note": "",
+  "content": {
+   "title": "RJ12 6P6C Pinout: Wire Colors, Signals & Common Uses",
+   "description": "RJ12 (6P6C) pinout with all six wire colors: white, black, red, green, yellow, blue. Telephone line pairs, RJ25 naming and PLC, alarm and data uses.",
+   "quick_answer": "RJ12 is a 6-position, 6-contact (6P6C) modular connector using all six pins: white, black, red, green, yellow and blue. In telephone use it carries three lines, with line 1 on the center red and green pins.",
+   "overview": "RJ12 refers to a six-position plug or jack with all six contacts populated, often written as 6P6C. It looks exactly like an RJ11, so the quickest way to tell them apart is to count the gold contacts. In telephone systems a fully wired six-conductor jack carries three lines, and the formal USOC name for that layout is RJ25, though most suppliers simply call it RJ12. Line 1 sits on the center pins 3 and 4, line 2 on pins 2 and 5, and line 3 on the outer pins 1 and 6. Outside telephony, 6P6C connectors are used for PLC programming ports, security keypads, UPS data cables, solar charge controller remotes and microcontroller programmers. Those uses define their own pinouts, so never assume a 6P6C cable from one brand will work with another. Check whether you need a straight or reversed (rolled) cable, since flat satin phone cords are reversed by default.",
+   "faqs": [
+    {
+     "q": "What is the difference between RJ11 and RJ12?",
+     "a": "They use the same 6-position connector body. RJ11 typically has 2 or 4 contacts, while RJ12 has all 6 contacts installed."
+    },
+    {
+     "q": "What is the RJ12 color code?",
+     "a": "Pins 1 through 6 in traditional telephone colors: white, black, red, green, yellow, blue."
+    },
+    {
+     "q": "Can I plug an RJ11 cable into an RJ12 jack?",
+     "a": "Yes, it fits physically and the center lines will connect. The outer pins will not be connected, so devices that need all six wires will not work."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "cat5e",
+  "path": "pinout/cat5e/",
+  "name": "Cat5e Cable Pinout & Specs",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White/Orange",
+    "signal": "BI_DA+ (TX+ on 10/100)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "2",
+    "color": "Orange",
+    "signal": "BI_DA- (TX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "3",
+    "color": "White/Green",
+    "signal": "BI_DB+ (RX+)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3"
+   },
+   {
+    "pin": "4",
+    "color": "Blue",
+    "signal": "BI_DC+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; unused on 10/100, PoE Mode B"
+   },
+   {
+    "pin": "5",
+    "color": "White/Blue",
+    "signal": "BI_DC-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; PoE Mode B"
+   },
+   {
+    "pin": "6",
+    "color": "Green",
+    "signal": "BI_DB- (RX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3 (split pair)"
+   },
+   {
+    "pin": "7",
+    "color": "White/Brown",
+    "signal": "BI_DD+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4; gigabit and PoE Mode B"
+   },
+   {
+    "pin": "8",
+    "color": "Brown",
+    "signal": "BI_DD-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4"
+   }
+  ],
+  "specs": [
+   [
+    "Bandwidth",
+    "100 MHz"
+   ],
+   [
+    "Max speed",
+    "1 Gbps (2.5GBASE-T to 100 m in most installs)"
+   ],
+   [
+    "Max channel length",
+    "100 m (328 ft): 90 m permanent link + 10 m cords"
+   ],
+   [
+    "Conductor",
+    "23-24 AWG solid (horizontal) or stranded (patch)"
+   ],
+   [
+    "Standard",
+    "ANSI/TIA-568.2-D"
+   ],
+   [
+    "Fire ratings (NEC 800)",
+    "CM, CMR (riser), CMP (plenum)"
+   ]
+  ],
+  "rel": [
+   "cat6",
+   "cat5e-vs-cat6",
+   "rj45-t568b",
+   "rj45-t568a",
+   "cat6a",
+   "t568a-vs-t568b"
+  ],
+  "note": "Shown with T568B colors; T568A swaps the orange and green pairs.",
+  "content": {
+   "title": "Cat5e Pinout & Specs: Color Code, Speed and Max Length",
+   "description": "Cat5e cable pinout and specs: T568B color order, 100 MHz bandwidth, 1 Gbps to 100 m (328 ft), conductor gauge and NEC CM, CMR and CMP fire ratings.",
+   "quick_answer": "Cat5e uses the standard RJ45 T568B or T568A color order and is rated for 100 MHz and gigabit Ethernet up to 100 m (328 ft). It also handles 2.5GBASE-T on most installed runs.",
+   "overview": "Cat5e, short for Category 5 enhanced, is the cable behind millions of US home and office networks. It improved on original Cat5 with tighter crosstalk limits, making four-pair gigabit Ethernet reliable over the full 100 meter channel, which is 90 meters of in-wall permanent link plus 10 meters of patch cords. The cable contains four twisted pairs, usually 24 AWG, and terminates with the same T568B or T568A color code as any RJ45 cable. Solid-conductor Cat5e is meant for in-wall runs punched down to jacks, while stranded cable is for flexible patch cords. Cat5e still makes sense for budget gigabit drops and many 2.5 Gbps Wi-Fi access points, but new commercial projects usually specify Cat6 or Cat6a. For runs through walls, risers or air plenums, choose the NEC Article 800 fire rating that matches the space: CM, CMR or CMP.",
+   "faqs": [
+    {
+     "q": "What is the max length of Cat5e cable?",
+     "a": "100 m (328 ft) per channel, made up of a 90 m permanent link and up to 10 m of patch cords."
+    },
+    {
+     "q": "Can Cat5e do 10 Gbps?",
+     "a": "It is not rated for 10GBASE-T. Short runs sometimes work, but Cat6 or Cat6a is the reliable choice for 10 Gbps."
+    },
+    {
+     "q": "What color code does Cat5e use?",
+     "a": "The same RJ45 standards as all Ethernet: T568B (white/orange, orange, white/green, blue, white/blue, green, white/brown, brown) or T568A."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "cat6",
+  "path": "pinout/cat6/",
+  "name": "Cat6 Cable Pinout & Specs",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White/Orange",
+    "signal": "BI_DA+ (TX+ on 10/100)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "2",
+    "color": "Orange",
+    "signal": "BI_DA- (TX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "3",
+    "color": "White/Green",
+    "signal": "BI_DB+ (RX+)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3"
+   },
+   {
+    "pin": "4",
+    "color": "Blue",
+    "signal": "BI_DC+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; unused on 10/100, PoE Mode B"
+   },
+   {
+    "pin": "5",
+    "color": "White/Blue",
+    "signal": "BI_DC-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; PoE Mode B"
+   },
+   {
+    "pin": "6",
+    "color": "Green",
+    "signal": "BI_DB- (RX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3 (split pair)"
+   },
+   {
+    "pin": "7",
+    "color": "White/Brown",
+    "signal": "BI_DD+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4; gigabit and PoE Mode B"
+   },
+   {
+    "pin": "8",
+    "color": "Brown",
+    "signal": "BI_DD-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4"
+   }
+  ],
+  "specs": [
+   [
+    "Bandwidth",
+    "250 MHz"
+   ],
+   [
+    "Max speed",
+    "1 Gbps to 100 m; 10 Gbps to 37-55 m"
+   ],
+   [
+    "Max channel length",
+    "100 m (328 ft): 90 m permanent link + 10 m cords"
+   ],
+   [
+    "Conductor",
+    "23-24 AWG solid (horizontal) or stranded (patch)"
+   ],
+   [
+    "Standard",
+    "ANSI/TIA-568.2-D"
+   ],
+   [
+    "Fire ratings (NEC 800)",
+    "CM, CMR (riser), CMP (plenum)"
+   ]
+  ],
+  "rel": [
+   "cat6a",
+   "cat5e",
+   "cat5e-vs-cat6",
+   "cat6-vs-cat6a",
+   "rj45-t568b",
+   "rj45-t568a"
+  ],
+  "note": "Shown with T568B colors; T568A swaps the orange and green pairs.",
+  "content": {
+   "title": "Cat6 Pinout & Specs: Wiring Order, Speed & Max Distance",
+   "description": "Cat6 cable pinout and specs: T568B color order, 250 MHz bandwidth, 1 Gbps to 100 m, 10 Gbps up to 55 m, 23 AWG conductors and NEC CMR/CMP ratings.",
+   "quick_answer": "Cat6 uses the standard RJ45 T568B or T568A wiring order and is rated for 250 MHz. It runs gigabit Ethernet to 100 m (328 ft) and 10 Gbps up to about 37 to 55 m.",
+   "overview": "Cat6 is the default cable for most new US office and home network installs. Compared with Cat5e it more than doubles the rated bandwidth to 250 MHz and adds stricter crosstalk limits, often using a plastic spline that separates the four pairs and slightly heavier 23 AWG conductors. The wiring itself does not change: Cat6 jacks and plugs follow the same T568B or T568A color order as any RJ45 cable. What does change is termination care. Keep pair twists within about half an inch of the contact, avoid tight bends below four times the cable diameter and use Cat6-rated jacks, or the link may fail certification. Cat6 supports 10GBASE-T only on shorter runs, roughly 37 to 55 meters depending on bundling and alien crosstalk. For guaranteed 10 Gbps at full length, step up to Cat6a. Use CMR cable in walls and risers and CMP in plenum air spaces.",
+   "faqs": [
+    {
+     "q": "How far can Cat6 run at 10 Gbps?",
+     "a": "About 37 to 55 m (121 to 180 ft), depending on installation and crosstalk. For 10 Gbps to 100 m, use Cat6a."
+    },
+    {
+     "q": "Is Cat6 wired differently than Cat5e?",
+     "a": "No. Both use the same RJ45 T568A or T568B color order; Cat6 just requires Cat6-rated connectors and careful termination."
+    },
+    {
+     "q": "What gauge is Cat6 cable?",
+     "a": "Usually 23 AWG solid copper for in-wall cable. Patch cords are often 24 to 28 AWG stranded."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "cat6a",
+  "path": "pinout/cat6a/",
+  "name": "Cat6a Cable Pinout & Specs",
+  "group": "Networking",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White/Orange",
+    "signal": "BI_DA+ (TX+ on 10/100)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "2",
+    "color": "Orange",
+    "signal": "BI_DA- (TX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 2"
+   },
+   {
+    "pin": "3",
+    "color": "White/Green",
+    "signal": "BI_DB+ (RX+)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3"
+   },
+   {
+    "pin": "4",
+    "color": "Blue",
+    "signal": "BI_DC+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; unused on 10/100, PoE Mode B"
+   },
+   {
+    "pin": "5",
+    "color": "White/Blue",
+    "signal": "BI_DC-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 1; PoE Mode B"
+   },
+   {
+    "pin": "6",
+    "color": "Green",
+    "signal": "BI_DB- (RX-)",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 3 (split pair)"
+   },
+   {
+    "pin": "7",
+    "color": "White/Brown",
+    "signal": "BI_DD+",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4; gigabit and PoE Mode B"
+   },
+   {
+    "pin": "8",
+    "color": "Brown",
+    "signal": "BI_DD-",
+    "volt": "Ethernet differential ~1 V (1000BASE-T) / 2.5 V (100BASE-TX); PoE 44-57 V DC",
+    "notes": "Pair 4"
+   }
+  ],
+  "specs": [
+   [
+    "Bandwidth",
+    "500 MHz"
+   ],
+   [
+    "Max speed",
+    "10 Gbps to 100 m"
+   ],
+   [
+    "Max channel length",
+    "100 m (328 ft): 90 m permanent link + 10 m cords"
+   ],
+   [
+    "Conductor",
+    "23-24 AWG solid (horizontal) or stranded (patch)"
+   ],
+   [
+    "Standard",
+    "ANSI/TIA-568.2-D"
+   ],
+   [
+    "Fire ratings (NEC 800)",
+    "CM, CMR (riser), CMP (plenum)"
+   ]
+  ],
+  "rel": [
+   "cat6",
+   "cat6-vs-cat6a",
+   "cat5e",
+   "rj45-t568b",
+   "rj45-t568a",
+   "single-mode-fiber-os2"
+  ],
+  "note": "Shown with T568B colors; T568A swaps the orange and green pairs.",
+  "content": {
+   "title": "Cat6a Pinout & Specs: Color Code, 10Gbps & Cable Size",
+   "description": "Cat6a cable pinout and specs: RJ45 T568B color order, 500 MHz bandwidth, 10 Gbps to 100 m (328 ft), larger diameter, PoE++ heat handling and fire ratings.",
+   "quick_answer": "Cat6a uses the standard RJ45 T568B or T568A color order and is rated for 500 MHz. It supports 10 Gbps Ethernet over the full 100 m (328 ft) channel.",
+   "overview": "Cat6a, or augmented Category 6, is the go-to choice when a network must deliver guaranteed 10 Gbps over full-length runs or power high-wattage PoE++ devices such as Wi-Fi 6E and Wi-Fi 7 access points, PTZ cameras and LED lighting. It doubles Cat6 bandwidth to 500 MHz and controls alien crosstalk between neighboring cables, usually with thicker insulation, extra separation or shielding. That performance costs space: Cat6a is noticeably fatter and stiffer, which affects conduit fill, tray capacity and bend radius. Its pinout is unchanged, with the same T568B or T568A order, but you need Cat6a-rated jacks and plugs, and shielded (F/UTP) versions must be bonded correctly at both ends. Larger conductors also run cooler in big PoE bundles, a concern addressed in NEC 840.160 and Table 725.144. For new commercial backbones and wireless drops, Cat6a is a solid long-life choice.",
+   "faqs": [
+    {
+     "q": "Can Cat6a run 10Gbps at 100 meters?",
+     "a": "Yes. Cat6a is specified for 10GBASE-T over the full 100 m (328 ft) channel."
+    },
+    {
+     "q": "Is Cat6a pinout the same as Cat6?",
+     "a": "Yes. It uses the same RJ45 T568A or T568B color order, but requires Cat6a-rated connectors."
+    },
+    {
+     "q": "Why is Cat6a cable thicker?",
+     "a": "Extra insulation, pair separation and sometimes shielding reduce alien crosstalk at 500 MHz. Typical outside diameter is about 0.29 to 0.35 inches."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "usb-2-4-pin",
+  "path": "pinout/usb-2-4-pin/",
+  "name": "USB 2.0 Type-A Pinout (4-Pin)",
+  "group": "USB & Data",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "Red",
+    "signal": "VBUS",
+    "volt": "+5 V DC, 500 mA (USB 2.0 port)",
+    "notes": "Longer contact: mates first"
+   },
+   {
+    "pin": "2",
+    "color": "White",
+    "signal": "D-",
+    "volt": "3.3 V differential, 480 Mbps",
+    "notes": "Twisted with D+, 90 ohm"
+   },
+   {
+    "pin": "3",
+    "color": "Green",
+    "signal": "D+",
+    "volt": "3.3 V differential",
+    "notes": "Pull-up on D+ signals full/high speed device"
+   },
+   {
+    "pin": "4",
+    "color": "Black",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": "Longer contact: mates first"
+   },
+   {
+    "pin": "Shell",
+    "color": "Bare/braid",
+    "signal": "Shield",
+    "volt": "-",
+    "notes": "Drain/shield, bond at host"
+   }
+  ],
+  "specs": [
+   [
+    "Max speed",
+    "480 Mbps (High Speed)"
+   ],
+   [
+    "Max cable length",
+    "5 m (16.4 ft)"
+   ],
+   [
+    "Charging",
+    "Up to 1.5 A with USB BC 1.2"
+   ]
+  ],
+  "rel": [
+   "usb-3-9-pin",
+   "micro-usb",
+   "usb-c-24-pin",
+   "rs232-db9",
+   "sata-power-data",
+   "rs485"
+  ],
+  "note": "",
+  "content": {
+   "title": "USB 2.0 Pinout (4-Pin): Wire Colors, Voltage & Signals",
+   "description": "USB 2.0 Type-A 4-pin pinout: red VBUS +5V, white D-, green D+, black ground. Port current limits, 480 Mbps data pair details and max cable length.",
+   "quick_answer": "USB 2.0 uses four wires: red VBUS (+5 V), white D-, green D+ and black ground. A standard USB 2.0 port supplies up to 500 mA and data runs at up to 480 Mbps.",
+   "overview": "The USB 2.0 Type-A connector has four flat contacts and is still the most common USB port on chargers, desktops, cars and TVs. Pins 1 and 4 carry power and ground and are slightly longer than the data pins, so power connects first when you plug in. The data pair, D+ and D-, is a twisted 90 ohm differential pair; the device signals its speed by pulling one of the lines high through a resistor. Standard ports supply 500 mA at 5 V, while dedicated charging ports following USB Battery Charging 1.2 can deliver up to 1.5 A by shorting the data lines. The red, white, green and black colors are a convention, not a guarantee, so cheap cables sometimes use different colors. If you are splicing a USB cable for a DIY project, confirm each wire with a meter before applying power. Keep USB 2.0 cables at 5 m or shorter.",
+   "faqs": [
+    {
+     "q": "What are the 4 wires in a USB cable?",
+     "a": "Red is +5 V power, white is D- data, green is D+ data and black is ground."
+    },
+    {
+     "q": "How much current can a USB 2.0 port supply?",
+     "a": "500 mA at 5 V for a standard port. Charging ports using USB BC 1.2 can provide up to 1.5 A."
+    },
+    {
+     "q": "What is the maximum length of a USB 2.0 cable?",
+     "a": "5 m (16.4 ft). Longer runs need active extension cables or powered hubs."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "usb-3-9-pin",
+  "path": "pinout/usb-3-9-pin/",
+  "name": "USB 3.0 Type-A Pinout (9-Pin)",
+  "group": "USB & Data",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "Red",
+    "signal": "VBUS",
+    "volt": "+5 V DC, 900 mA (USB 3.x port)",
+    "notes": ""
+   },
+   {
+    "pin": "2",
+    "color": "White",
+    "signal": "D-",
+    "volt": "USB 2.0 data",
+    "notes": "Backward-compatible pair"
+   },
+   {
+    "pin": "3",
+    "color": "Green",
+    "signal": "D+",
+    "volt": "USB 2.0 data",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "Black",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": "Power ground"
+   },
+   {
+    "pin": "5",
+    "color": "Blue",
+    "signal": "SSRX-",
+    "volt": "SuperSpeed receive, 5 Gbps",
+    "notes": "Shielded differential pair"
+   },
+   {
+    "pin": "6",
+    "color": "Yellow",
+    "signal": "SSRX+",
+    "volt": "SuperSpeed receive",
+    "notes": ""
+   },
+   {
+    "pin": "7",
+    "color": "Drain (bare)",
+    "signal": "GND_DRAIN",
+    "volt": "0 V",
+    "notes": "Signal ground for SS pairs"
+   },
+   {
+    "pin": "8",
+    "color": "Purple",
+    "signal": "SSTX-",
+    "volt": "SuperSpeed transmit",
+    "notes": ""
+   },
+   {
+    "pin": "9",
+    "color": "Orange",
+    "signal": "SSTX+",
+    "volt": "SuperSpeed transmit",
+    "notes": ""
+   },
+   {
+    "pin": "Shell",
+    "color": "Braid",
+    "signal": "Shield",
+    "volt": "-",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Max speed",
+    "5 Gbps (USB 3.2 Gen 1)"
+   ],
+   [
+    "Insert color",
+    "Blue (often)"
+   ],
+   [
+    "Practical cable length",
+    "~3 m (9.8 ft)"
+   ]
+  ],
+  "rel": [
+   "usb-2-4-pin",
+   "usb-c-24-pin",
+   "micro-usb",
+   "sata-power-data",
+   "displayport",
+   "hdmi-type-a"
+  ],
+  "note": "",
+  "content": {
+   "title": "USB 3.0 Pinout (9-Pin): Type-A Wire Colors & SuperSpeed",
+   "description": "USB 3.0 Type-A 9-pin pinout with wire colors: VBUS, D-, D+, ground plus blue, yellow, purple and orange SuperSpeed pairs. 5 Gbps and 900 mA details.",
+   "quick_answer": "USB 3.0 Type-A keeps the four USB 2.0 pins and adds five more for SuperSpeed: two differential pairs plus a drain ground. It delivers 5 Gbps data and up to 900 mA of power at 5 V.",
+   "overview": "USB 3.0, now called USB 3.2 Gen 1, added a second row of five contacts deeper inside the Type-A port, which is why the plastic insert is often blue. Pins 1 to 4 are the same as USB 2.0 so older devices still work. Pins 5 and 6 are the SuperSpeed receive pair, typically blue and yellow wires, and pins 8 and 9 are the transmit pair, purple and orange. Pin 7 is the drain wire, a bare ground that serves the shielded SuperSpeed pairs. Each SuperSpeed pair is individually shielded to support 5 Gbps signaling, which makes these cables thicker than USB 2.0. Ports deliver 900 mA, almost double USB 2.0. Practical passive cable length is about 3 m before signal quality drops. If a USB 3 device only connects at USB 2.0 speed, a damaged SuperSpeed pair or a USB 2.0-only extension cable is the usual cause.",
+   "faqs": [
+    {
+     "q": "How many pins does USB 3.0 have?",
+     "a": "USB 3.0 Type-A has 9 pins: the original 4 USB 2.0 pins plus 5 SuperSpeed pins."
+    },
+    {
+     "q": "What are the USB 3.0 wire colors?",
+     "a": "Red VBUS, white D-, green D+, black ground, blue SSRX-, yellow SSRX+, bare drain, purple SSTX- and orange SSTX+."
+    },
+    {
+     "q": "How much power does a USB 3.0 port provide?",
+     "a": "Up to 900 mA at 5 V, or 4.5 W, for a standard USB 3.x port."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "usb-c-24-pin",
+  "path": "pinout/usb-c-24-pin/",
+  "name": "USB-C Pinout (24-Pin)",
+  "group": "USB & Data",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "A1",
+    "color": "Black (GND)",
+    "signal": "GND",
+    "volt": "0 V, return up to 5 A",
+    "notes": ""
+   },
+   {
+    "pin": "A2",
+    "color": "None standard",
+    "signal": "TX1+",
+    "volt": "SuperSpeed, up to 20 Gbps/lane",
+    "notes": ""
+   },
+   {
+    "pin": "A3",
+    "color": "None standard",
+    "signal": "TX1-",
+    "volt": "SuperSpeed",
+    "notes": ""
+   },
+   {
+    "pin": "A4",
+    "color": "Red (VBUS)",
+    "signal": "VBUS",
+    "volt": "5 V default; 9/15/20 V PD; up to 48 V EPR",
+    "notes": "3 A std, 5 A e-marked cable"
+   },
+   {
+    "pin": "A5",
+    "color": "None standard",
+    "signal": "CC1",
+    "volt": "5 V pull-up/down; also VCONN",
+    "notes": "Orientation and PD negotiation"
+   },
+   {
+    "pin": "A6",
+    "color": "Green (D+)",
+    "signal": "D+",
+    "volt": "USB 2.0 data",
+    "notes": ""
+   },
+   {
+    "pin": "A7",
+    "color": "White (D-)",
+    "signal": "D-",
+    "volt": "USB 2.0 data",
+    "notes": ""
+   },
+   {
+    "pin": "A8",
+    "color": "None standard",
+    "signal": "SBU1",
+    "volt": "Sideband (DP AUX in Alt Mode)",
+    "notes": ""
+   },
+   {
+    "pin": "A9",
+    "color": "Red (VBUS)",
+    "signal": "VBUS",
+    "volt": "Same as A4",
+    "notes": ""
+   },
+   {
+    "pin": "A10",
+    "color": "None standard",
+    "signal": "RX2-",
+    "volt": "SuperSpeed",
+    "notes": ""
+   },
+   {
+    "pin": "A11",
+    "color": "None standard",
+    "signal": "RX2+",
+    "volt": "SuperSpeed",
+    "notes": ""
+   },
+   {
+    "pin": "A12",
+    "color": "Black (GND)",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "B1",
+    "color": "Black (GND)",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "B2",
+    "color": "None standard",
+    "signal": "TX2+",
+    "volt": "SuperSpeed",
+    "notes": ""
+   },
+   {
+    "pin": "B3",
+    "color": "None standard",
+    "signal": "TX2-",
+    "volt": "SuperSpeed",
+    "notes": ""
+   },
+   {
+    "pin": "B4",
+    "color": "Red (VBUS)",
+    "signal": "VBUS",
+    "volt": "Same as A4",
+    "notes": ""
+   },
+   {
+    "pin": "B5",
+    "color": "None standard",
+    "signal": "CC2 / VCONN",
+    "volt": "Powers e-marker chip in cable",
+    "notes": ""
+   },
+   {
+    "pin": "B6",
+    "color": "Green (D+)",
+    "signal": "D+",
+    "volt": "USB 2.0 (not all cables wire B6/B7)",
+    "notes": ""
+   },
+   {
+    "pin": "B7",
+    "color": "White (D-)",
+    "signal": "D-",
+    "volt": "USB 2.0",
+    "notes": ""
+   },
+   {
+    "pin": "B8",
+    "color": "None standard",
+    "signal": "SBU2",
+    "volt": "Sideband",
+    "notes": ""
+   },
+   {
+    "pin": "B9",
+    "color": "Red (VBUS)",
+    "signal": "VBUS",
+    "volt": "Same as A4",
+    "notes": ""
+   },
+   {
+    "pin": "B10",
+    "color": "None standard",
+    "signal": "RX1-",
+    "volt": "SuperSpeed",
+    "notes": ""
+   },
+   {
+    "pin": "B11",
+    "color": "None standard",
+    "signal": "RX1+",
+    "volt": "SuperSpeed",
+    "notes": ""
+   },
+   {
+    "pin": "B12",
+    "color": "Black (GND)",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Reversible",
+    "Yes, rotationally symmetric"
+   ],
+   [
+    "Max power",
+    "240 W (48 V x 5 A, USB PD 3.1 EPR)"
+   ],
+   [
+    "Max data",
+    "40-80 Gbps (USB4)"
+   ],
+   [
+    "Legacy C-to-A cable",
+    "Requires 56k ohm pull-up on CC"
+   ]
+  ],
+  "rel": [
+   "usb-3-9-pin",
+   "usb-2-4-pin",
+   "micro-usb",
+   "displayport",
+   "hdmi-type-a",
+   "dc-barrel-polarity"
+  ],
+  "note": "",
+  "content": {
+   "title": "USB-C Pinout (24-Pin): Power, Data & CC Pins Explained",
+   "description": "USB-C 24-pin pinout explained: VBUS, ground, CC1/CC2, D+/D-, SuperSpeed TX/RX pairs and SBU. USB PD voltages up to 48V and 240W, plus cable tips.",
+   "quick_answer": "USB-C has 24 pins in two mirrored rows of 12, including four VBUS, four ground, two CC, USB 2.0 D+/D- and four SuperSpeed pairs. It supports up to 240 W with USB Power Delivery and 40 to 80 Gbps with USB4.",
+   "overview": "USB-C is the reversible connector now standard on phones, laptops and accessories sold in the US. Its 24 contacts are arranged in two rows, A1 to A12 and B1 to B12, mirrored so the plug works either way up. VBUS and ground appear four times each to share current, up to 3 A in standard cables and 5 A in e-marked cables. The CC (configuration channel) pins detect orientation, set default current and carry USB Power Delivery negotiation, which can raise VBUS from 5 V to 9, 15, 20 V or up to 48 V with Extended Power Range. Four high-speed pairs carry USB 3.x, USB4, Thunderbolt or DisplayPort Alt Mode, with SBU pins as sidebands. Unlike USB 2.0, there is no official wire color code. A common problem is cheap USB-C to USB-A cables missing the required 56k ohm pull-up resistor, which can let a device draw more current than the legacy port can safely supply.",
+   "faqs": [
+    {
+     "q": "How many pins does USB-C have?",
+     "a": "24 pins, arranged in two mirrored rows of 12 (A1 to A12 and B1 to B12)."
+    },
+    {
+     "q": "What is the CC pin on USB-C?",
+     "a": "The configuration channel detects plug orientation and attachment, sets default current and carries USB Power Delivery messages. CC2 can also supply VCONN to power an e-marker chip."
+    },
+    {
+     "q": "What voltage does USB-C provide?",
+     "a": "5 V by default. With USB Power Delivery it can negotiate 9, 15 or 20 V, and up to 48 V for 240 W with Extended Power Range."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "micro-usb",
+  "path": "pinout/micro-usb/",
+  "name": "Micro USB (Micro-B) Pinout",
+  "group": "USB & Data",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "Red",
+    "signal": "VBUS",
+    "volt": "+5 V DC, up to 1.8 A typical charging",
+    "notes": ""
+   },
+   {
+    "pin": "2",
+    "color": "White",
+    "signal": "D-",
+    "volt": "USB 2.0 data",
+    "notes": ""
+   },
+   {
+    "pin": "3",
+    "color": "Green",
+    "signal": "D+",
+    "volt": "USB 2.0 data",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "(no wire in standard cable)",
+    "signal": "ID",
+    "volt": "Floating = device; grounded = OTG host",
+    "notes": "OTG adapters short ID to GND"
+   },
+   {
+    "pin": "5",
+    "color": "Black",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Max speed",
+    "480 Mbps"
+   ],
+   [
+    "Rated cycles",
+    "10,000 insertions"
+   ],
+   [
+    "Common on",
+    "Older Android phones, Bluetooth gear, dev boards"
+   ]
+  ],
+  "rel": [
+   "usb-2-4-pin",
+   "usb-c-24-pin",
+   "usb-3-9-pin",
+   "dc-barrel-polarity",
+   "rs232-db9",
+   "sata-power-data"
+  ],
+  "note": "",
+  "content": {
+   "title": "Micro USB Pinout: 5-Pin Micro-B Wire Colors & OTG ID Pin",
+   "description": "Micro USB (Micro-B) 5-pin pinout: VBUS +5V red, D- white, D+ green, ID pin for OTG and black ground. Charging current, data speed and repair tips.",
+   "quick_answer": "Micro USB has five pins: VBUS (+5 V), D-, D+, ID and ground. The ID pin floats for normal devices and is tied to ground to make a device act as a USB OTG host.",
+   "overview": "Micro USB Type-B was the standard phone charging connector in the US for most of the 2010s and is still common on Bluetooth speakers, e-readers, power banks and development boards like Arduino variants and older Raspberry Pi models. It carries USB 2.0 signals only, so data tops out at 480 Mbps. The four wires in a typical cable match full-size USB colors: red, white, green and black. The fifth contact, ID, is usually not wired through the cable. Instead, an On-The-Go adapter grounds the ID pin so a phone or tablet switches into host mode and can power a flash drive or keyboard. Charging current depends on the charger and device, commonly 1 to 2 A at 5 V. Micro USB is rated for about 10,000 insertions, and worn or bent sockets are a frequent failure. If a device charges only at certain angles, the socket solder joints or the cable plug are likely loose.",
+   "faqs": [
+    {
+     "q": "What are the 5 pins on micro USB?",
+     "a": "Pin 1 VBUS (+5 V), pin 2 D-, pin 3 D+, pin 4 ID and pin 5 ground."
+    },
+    {
+     "q": "What does the ID pin do on micro USB?",
+     "a": "It selects the device role. Left floating, the device acts as a peripheral; grounded by an OTG adapter, it becomes a USB host."
+    },
+    {
+     "q": "Is micro USB the same as USB-C?",
+     "a": "No. Micro USB is a smaller, non-reversible USB 2.0 connector, while USB-C is reversible and supports faster data and more power."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "rs232-db9",
+  "path": "pinout/rs232-db9/",
+  "name": "RS-232 DB9 Serial Pinout",
+  "group": "USB & Data",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "No standard color",
+    "signal": "DCD (Data Carrier Detect)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Input to DTE"
+   },
+   {
+    "pin": "2",
+    "color": "No standard color",
+    "signal": "RXD (Receive Data)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Input to DTE"
+   },
+   {
+    "pin": "3",
+    "color": "No standard color",
+    "signal": "TXD (Transmit Data)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Output from DTE"
+   },
+   {
+    "pin": "4",
+    "color": "No standard color",
+    "signal": "DTR (Data Terminal Ready)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Output"
+   },
+   {
+    "pin": "5",
+    "color": "No standard color",
+    "signal": "GND (Signal Ground)",
+    "volt": "0 V reference",
+    "notes": "Always connect"
+   },
+   {
+    "pin": "6",
+    "color": "No standard color",
+    "signal": "DSR (Data Set Ready)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Input"
+   },
+   {
+    "pin": "7",
+    "color": "No standard color",
+    "signal": "RTS (Request To Send)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Output"
+   },
+   {
+    "pin": "8",
+    "color": "No standard color",
+    "signal": "CTS (Clear To Send)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Input"
+   },
+   {
+    "pin": "9",
+    "color": "No standard color",
+    "signal": "RI (Ring Indicator)",
+    "volt": "+/-3 to +/-15 V (typically +/-5 to +/-12 V)",
+    "notes": "Input"
+   }
+  ],
+  "specs": [
+   [
+    "Connector",
+    "DE-9 (often called DB9), male on PC/DTE"
+   ],
+   [
+    "Null modem",
+    "Swap 2-3, 7-8, 4-6 (+1)"
+   ],
+   [
+    "Max length",
+    "~15 m (50 ft) at 19,200 bps"
+   ]
+  ],
+  "rel": [
+   "rs485",
+   "usb-2-4-pin",
+   "rj12",
+   "obd2-16-pin",
+   "vga-15-pin",
+   "rj11"
+  ],
+  "note": "",
+  "content": {
+   "title": "RS232 DB9 Pinout: Serial Port Pins, Signals & Null Modem",
+   "description": "RS-232 DB9 serial pinout: DCD, RXD, TXD, DTR, GND, DSR, RTS, CTS and RI on pins 1-9. Voltage levels, DTE vs DCE and null modem wiring explained.",
+   "quick_answer": "On a DB9 RS-232 port, pin 2 is receive data, pin 3 is transmit data and pin 5 is signal ground. A null modem cable swaps pins 2 and 3 so two computers or DTE devices can talk directly.",
+   "overview": "RS-232 is the classic serial interface still found on industrial controllers, network switch console ports, CNC machines, lab instruments and point-of-sale gear. The nine-pin connector is properly called DE-9, but nearly everyone calls it DB9. Computers and terminals are wired as DTE with male connectors; modems and many instruments are DCE, which reverses the direction of the data and handshake pins. Signals swing between roughly plus and minus 3 to 15 V, so never connect RS-232 directly to 3.3 V or 5 V microcontroller pins without a level shifter like a MAX232. A minimal working link needs only TXD, RXD and ground; the handshake lines RTS, CTS, DTR and DSR are optional depending on flow control settings. There is no wire color standard, so check each conductor with a meter. Keep cables under about 15 m (50 ft) at 19,200 bps, or use RS-485 for longer distances.",
+   "faqs": [
+    {
+     "q": "What are the RS232 DB9 pin assignments?",
+     "a": "1 DCD, 2 RXD, 3 TXD, 4 DTR, 5 GND, 6 DSR, 7 RTS, 8 CTS, 9 RI (DTE side)."
+    },
+    {
+     "q": "What is a null modem cable?",
+     "a": "A serial cable that crosses TXD and RXD (pins 2 and 3) and usually RTS/CTS and DTR/DSR, so two DTE devices can communicate directly."
+    },
+    {
+     "q": "What voltage does RS232 use?",
+     "a": "Logic levels between about plus and minus 3 and 15 V, typically plus and minus 5 to 12 V. A negative voltage represents logic 1."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "rs485",
+  "path": "pinout/rs485/",
+  "name": "RS-485 Pinout (Modbus RJ45)",
+  "group": "USB & Data",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "4",
+    "color": "Blue (T568B)",
+    "signal": "D1 / B / B' (non-inverting, +)",
+    "volt": "Differential >= 1.5 V into 54 ohm; common mode -7 to +12 V",
+    "notes": "Positive when line idle (mark)"
+   },
+   {
+    "pin": "5",
+    "color": "White/Blue",
+    "signal": "D0 / A / A' (inverting, -)",
+    "volt": "Differential >= 1.5 V into 54 ohm; common mode -7 to +12 V",
+    "notes": "Many vendors label A/B the opposite way"
+   },
+   {
+    "pin": "7",
+    "color": "White/Brown",
+    "signal": "VP (optional power)",
+    "volt": "5-24 V DC",
+    "notes": "Optional per Modbus spec"
+   },
+   {
+    "pin": "8",
+    "color": "Brown",
+    "signal": "Common (signal ground)",
+    "volt": "0 V",
+    "notes": "Required for reliable links"
+   },
+   {
+    "pin": "1,2,3,6",
+    "color": "Orange/Green pairs",
+    "signal": "Reserved / unused",
+    "volt": "-",
+    "notes": "Do not connect"
+   }
+  ],
+  "specs": [
+   [
+    "Standard",
+    "TIA/EIA-485-A; Modbus over Serial Line V1.02"
+   ],
+   [
+    "Termination",
+    "120 ohm at each end of bus"
+   ],
+   [
+    "Max length",
+    "1,200 m (4,000 ft) at 100 kbps"
+   ],
+   [
+    "Max nodes",
+    "32 unit loads"
+   ]
+  ],
+  "rel": [
+   "rs232-db9",
+   "rj45-t568b",
+   "cat5e",
+   "dmx-5-pin",
+   "rj12",
+   "usb-2-4-pin"
+  ],
+  "note": "",
+  "content": {
+   "title": "RS485 Pinout: Modbus RJ45 Wiring, A/B Lines & Termination",
+   "description": "RS-485 pinout for Modbus RJ45: D1/B on pin 4, D0/A on pin 5, common on pin 8. A/B naming confusion, 120 ohm termination, distance and node limits.",
+   "quick_answer": "On Modbus RJ45 connectors, RS-485 D1 (B) is on pin 4, D0 (A) is on pin 5 and signal common is on pin 8. Terminate both ends of the bus with 120 ohm resistors.",
+   "overview": "RS-485 is a differential serial standard used for Modbus RTU, BACnet MS/TP, building automation, solar inverters, VFDs and access control. It defines electrical levels, not a connector, so terminal blocks, DB9 and RJ45 layouts all exist. The Modbus over Serial Line specification places the data pair on RJ45 pins 4 and 5 and common on pin 8, which conveniently lands on one twisted pair in standard Ethernet cable. The biggest source of trouble is naming: the standard calls the inverting line A and the non-inverting line B, but many manufacturers label them the other way. If a two-wire link refuses to talk, swap A and B first. RS-485 runs up to 1,200 m (4,000 ft) at 100 kbps with 32 unit loads. Use daisy-chain wiring rather than stars, terminate only the two end devices with 120 ohm resistors and always connect the signal common.",
+   "faqs": [
+    {
+     "q": "Which RJ45 pins are used for RS485 Modbus?",
+     "a": "Pin 4 is D1 (B, positive), pin 5 is D0 (A, negative) and pin 8 is signal common, per the Modbus serial line specification."
+    },
+    {
+     "q": "Do I need a 120 ohm resistor on RS485?",
+     "a": "Yes, on long or fast networks. Place one 120 ohm terminator at each physical end of the bus, not on every device."
+    },
+    {
+     "q": "How far can RS485 run?",
+     "a": "About 1,200 m (4,000 ft) at data rates up to roughly 100 kbps. Higher speeds shorten the maximum distance."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "sata-power-data",
+  "path": "pinout/sata-power-data/",
+  "name": "SATA Power & Data Pinout",
+  "group": "USB & Data",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "D1, D4, D7",
+    "color": "n/a (twinax)",
+    "signal": "Data GND",
+    "volt": "0 V",
+    "notes": "7-pin data connector"
+   },
+   {
+    "pin": "D2 / D3",
+    "color": "n/a",
+    "signal": "A+ / A- (transmit)",
+    "volt": "Differential, up to 6 Gbps",
+    "notes": ""
+   },
+   {
+    "pin": "D5 / D6",
+    "color": "n/a",
+    "signal": "B- / B+ (receive)",
+    "volt": "Differential",
+    "notes": ""
+   },
+   {
+    "pin": "P1-P3",
+    "color": "Orange",
+    "signal": "+3.3 V (P3 = PWDIS on SATA 3.3)",
+    "volt": "3.3 V, 1.5 A per pin",
+    "notes": "PWDIS can keep some drives powered off"
+   },
+   {
+    "pin": "P4-P6",
+    "color": "Black",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "P7-P9",
+    "color": "Red",
+    "signal": "+5 V",
+    "volt": "5 V, 1.5 A per pin",
+    "notes": ""
+   },
+   {
+    "pin": "P10, P12",
+    "color": "Black",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "P11",
+    "color": "(varies)",
+    "signal": "Staggered spin-up / activity LED",
+    "volt": "Open-collector",
+    "notes": ""
+   },
+   {
+    "pin": "P13-P15",
+    "color": "Yellow",
+    "signal": "+12 V",
+    "volt": "12 V, 1.5 A per pin",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Power connector",
+    "15-pin, 4.5 A per rail (3 pins)"
+   ],
+   [
+    "Data connector",
+    "7-pin"
+   ],
+   [
+    "Max data cable length",
+    "1 m (39 in)"
+   ]
+  ],
+  "rel": [
+   "usb-3-9-pin",
+   "usb-2-4-pin",
+   "usb-c-24-pin",
+   "dc-barrel-polarity",
+   "ul-1007",
+   "displayport"
+  ],
+  "note": "",
+  "content": {
+   "title": "SATA Power & Data Pinout: 15-Pin and 7-Pin Connector Guide",
+   "description": "SATA 15-pin power and 7-pin data pinout: 3.3V orange, 5V red, 12V yellow, ground black, PWDIS pin 3, and A+/A-, B+/B- data pairs with current limits.",
+   "quick_answer": "The SATA 15-pin power connector supplies 3.3 V (orange), 5 V (red) and 12 V (yellow), with three pins per voltage rated 1.5 A each. The separate 7-pin data connector carries two differential pairs and three grounds.",
+   "overview": "Every SATA hard drive and SSD uses two connectors: a wide 15-pin power plug and a narrow 7-pin data plug. On the power side, pins 1 to 3 carry 3.3 V, pins 7 to 9 carry 5 V and pins 13 to 15 carry 12 V, with ground pins in between. Each pin is rated 1.5 A, giving 4.5 A per voltage. Newer drives following SATA 3.3 redefine pin 3 as Power Disable (PWDIS), which can keep a shucked external drive from spinning up in some desktop power supplies; taping over pin 3 or using a Molex adapter fixes it. Pin 11 handles staggered spin-up and activity LEDs. The data connector carries one transmit pair and one receive pair, each separated by ground pins, at up to 6 Gbps. Data cables should be 1 m or shorter. Avoid cheap molded Molex-to-SATA adapters, which have a known record of melting and starting fires.",
+   "faqs": [
+    {
+     "q": "What voltages does SATA power provide?",
+     "a": "3.3 V on the orange wires, 5 V on the red wires and 12 V on the yellow wires, with black ground wires."
+    },
+    {
+     "q": "What is pin 3 on a SATA power connector?",
+     "a": "In the SATA 3.3 spec, pin 3 is Power Disable (PWDIS). If a power supply holds it at 3.3 V, compatible drives will not power on."
+    },
+    {
+     "q": "How many amps can a SATA power connector carry?",
+     "a": "Each pin is rated 1.5 A and each voltage uses three pins, so about 4.5 A per rail."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "xlr-3-pin",
+  "path": "pinout/xlr-3-pin/",
+  "name": "XLR 3-Pin Pinout",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "Bare/drain (shield)",
+    "signal": "Ground / shield",
+    "volt": "0 V",
+    "notes": "Carries phantom power return"
+   },
+   {
+    "pin": "2",
+    "color": "Red (typical)",
+    "signal": "Hot (+)",
+    "volt": "Mic level ~ -60 to -40 dBu; line +4 dBu; phantom +48 V DC",
+    "notes": "AES14 / IEC 60268-12 standard"
+   },
+   {
+    "pin": "3",
+    "color": "White or Black",
+    "signal": "Cold (-)",
+    "volt": "Mic level ~ -60 to -40 dBu; line +4 dBu; phantom +48 V DC",
+    "notes": "Balanced inverse of pin 2"
+   }
+  ],
+  "specs": [
+   [
+    "Standard",
+    "AES14 / IEC 60268-12 (pin 2 hot)"
+   ],
+   [
+    "Impedance",
+    "Balanced, low impedance (~150-600 ohm)"
+   ],
+   [
+    "Used for",
+    "Microphones, line-level balanced audio"
+   ]
+  ],
+  "rel": [
+   "xlr-vs-trs",
+   "trs-3-5mm",
+   "dmx-5-pin",
+   "rca-av",
+   "trrs-ctia-vs-omtp",
+   "rs485"
+  ],
+  "note": "",
+  "content": {
+   "title": "XLR 3-Pin Pinout: Pin 2 Hot, Balanced Mic Cable Wiring",
+   "description": "XLR 3-pin pinout: pin 1 ground/shield, pin 2 hot (+), pin 3 cold (-). Balanced audio wiring per AES14, phantom power, wire colors and soldering tips.",
+   "quick_answer": "On a 3-pin XLR, pin 1 is ground and shield, pin 2 is hot (+) and pin 3 is cold (-). This pin 2 hot convention is the AES and IEC standard used on all modern US pro audio gear.",
+   "overview": "The 3-pin XLR is the standard connector for microphones, mixers, powered speakers and pro audio interfaces. It carries a balanced signal: the same audio on pin 2 and an inverted copy on pin 3, so noise picked up along the cable cancels at the receiving end. Pin 1 connects to the cable shield and chassis ground, and it also serves as the return path for 48 V phantom power, which condenser microphones draw through pins 2 and 3. Older American gear sometimes used pin 3 hot, but AES14 and IEC 60268-12 settled on pin 2 hot, and today that is universal. Most mic cable uses a red or white conductor for pin 2 and black or blue for pin 3, but colors vary by brand. When soldering, keep the shield drain tidy and insulated so it cannot touch pins 2 or 3. Balanced XLR runs of 100 feet or more are routine at mic and line levels.",
+   "faqs": [
+    {
+     "q": "Which XLR pin is hot?",
+     "a": "Pin 2 is hot (+) under the AES14 and IEC 60268-12 standard. Pin 3 is cold (-) and pin 1 is ground."
+    },
+    {
+     "q": "What is pin 1 on an XLR cable?",
+     "a": "Pin 1 is the shield and ground connection. It also carries the return for 48 V phantom power."
+    },
+    {
+     "q": "How long can an XLR cable be?",
+     "a": "Balanced mic cables commonly run 100 ft (30 m) or more without noticeable loss or noise, thanks to common-mode noise rejection."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "dmx-5-pin",
+  "path": "pinout/dmx-5-pin/",
+  "name": "DMX512 5-Pin Pinout",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "Drain/shield",
+    "signal": "Common / ground",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "2",
+    "color": "Varies (often black or blue)",
+    "signal": "Data 1- (primary)",
+    "volt": "RS-485 levels, 250 kbps; 120 ohm cable",
+    "notes": ""
+   },
+   {
+    "pin": "3",
+    "color": "Varies (often white or red)",
+    "signal": "Data 1+ (primary)",
+    "volt": "RS-485 levels, 250 kbps; 120 ohm cable",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "Varies",
+    "signal": "Data 2- (optional)",
+    "volt": "RS-485 levels, 250 kbps; 120 ohm cable",
+    "notes": "Often unused"
+   },
+   {
+    "pin": "5",
+    "color": "Varies",
+    "signal": "Data 2+ (optional)",
+    "volt": "RS-485 levels, 250 kbps; 120 ohm cable",
+    "notes": "Often unused"
+   }
+  ],
+  "specs": [
+   [
+    "Standard",
+    "ANSI E1.11 (USITT DMX512-A)"
+   ],
+   [
+    "Channels",
+    "512 per universe"
+   ],
+   [
+    "Termination",
+    "120 ohm terminator at last fixture"
+   ],
+   [
+    "Max length",
+    "~300 m (1,000 ft) recommended"
+   ]
+  ],
+  "rel": [
+   "xlr-3-pin",
+   "rs485",
+   "xlr-vs-trs",
+   "cat5e",
+   "trs-3-5mm",
+   "rca-av"
+  ],
+  "note": "",
+  "content": {
+   "title": "DMX 5-Pin Pinout: DMX512 Wiring, Data Pins & Termination",
+   "description": "DMX512 5-pin XLR pinout: pin 1 common, pins 2 and 3 Data 1-/+, pins 4 and 5 optional Data 2. 120 ohm cable, terminators, 512 channels and run lengths.",
+   "quick_answer": "DMX512 5-pin XLR uses pin 1 for common, pin 2 for Data 1- and pin 3 for Data 1+, with pins 4 and 5 reserved for an optional second data link. Use 120 ohm DMX cable and a terminator at the last fixture.",
+   "overview": "DMX512 is the control protocol for stage lighting, moving heads, LED fixtures, foggers and architectural lighting. The ANSI E1.11 standard specifies the 5-pin XLR connector, though many budget fixtures use 3-pin XLR with the same pin 1 to 3 assignments. Electrically, DMX is RS-485 running at 250 kbps, which is why it needs proper 120 ohm data cable rather than microphone cable. Mic cable usually works on short runs but its higher capacitance causes flicker and erratic fixtures on longer chains. Each DMX universe carries 512 channels and should be daisy-chained from fixture to fixture, never split with a simple Y cable. A 120 ohm terminator plugged into the last fixture's output absorbs reflections. Practical run length is about 300 m (1,000 ft) with up to 32 devices before you need an opto-isolated splitter. Pins 4 and 5 are optional and unused by most equipment.",
+   "faqs": [
+    {
+     "q": "What is the DMX 5-pin pinout?",
+     "a": "Pin 1 common/shield, pin 2 Data 1-, pin 3 Data 1+, pin 4 Data 2- and pin 5 Data 2+ (optional)."
+    },
+    {
+     "q": "Can I use XLR mic cable for DMX?",
+     "a": "It may work on short runs, but DMX should use 120 ohm data cable. Mic cable can cause flicker and data errors on longer chains."
+    },
+    {
+     "q": "Do I need a DMX terminator?",
+     "a": "Yes, a 120 ohm terminator at the last fixture is recommended to prevent signal reflections, especially on long runs."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "trs-3-5mm",
+  "path": "pinout/trs-3-5mm/",
+  "name": "3.5mm TRS Headphone Jack Pinout",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "Tip",
+    "color": "Commonly white, green or blue (varies)",
+    "signal": "Left audio",
+    "volt": "Line/headphone, ~1 V RMS max",
+    "notes": "Balanced use: Hot (+)"
+   },
+   {
+    "pin": "Ring",
+    "color": "Commonly red (varies)",
+    "signal": "Right audio",
+    "volt": "Line/headphone",
+    "notes": "Balanced use: Cold (-)"
+   },
+   {
+    "pin": "Sleeve",
+    "color": "Bare/copper",
+    "signal": "Ground",
+    "volt": "0 V",
+    "notes": "Common return"
+   }
+  ],
+  "specs": [
+   [
+    "Sizes",
+    "3.5 mm (1/8 in), 6.35 mm (1/4 in), 2.5 mm"
+   ],
+   [
+    "Stereo",
+    "Unbalanced L/R"
+   ],
+   [
+    "Mono balanced",
+    "Tip +, Ring -, Sleeve shield"
+   ]
+  ],
+  "rel": [
+   "trrs-ctia-vs-omtp",
+   "xlr-vs-trs",
+   "xlr-3-pin",
+   "rca-av",
+   "usb-c-24-pin",
+   "dmx-5-pin"
+  ],
+  "note": "",
+  "content": {
+   "title": "3.5mm TRS Pinout: Headphone Jack Tip, Ring & Sleeve Wiring",
+   "description": "3.5mm TRS headphone jack pinout: tip left audio, ring right audio, sleeve ground. Balanced mono wiring, 1/4 inch TRS and how to identify wire colors.",
+   "quick_answer": "On a 3.5 mm TRS stereo plug, the tip carries left audio, the ring carries right audio and the sleeve is ground. For balanced mono, the tip is hot, the ring is cold and the sleeve is shield.",
+   "overview": "TRS stands for tip, ring, sleeve, the three contact zones on a plug separated by insulating bands. The 3.5 mm (1/8 inch) version is the classic headphone and aux jack, while the 6.35 mm (1/4 inch) version is common on studio headphones, mixers and patch bays. In stereo use, tip is left, ring is right and the sleeve is a shared ground. Pro audio gear often uses the same connector for balanced mono signals instead: tip hot, ring cold, sleeve shield, much like an XLR. That dual role means a balanced TRS output plugged into a stereo input can sound thin or one-sided. Wire colors inside headphone cables are not standardized and are often thin enameled litz wire that must be burned or scraped before soldering. Test with a meter instead of trusting colors. If you need a microphone contact as well, you need a four-contact TRRS plug.",
+   "faqs": [
+    {
+     "q": "Which part of a 3.5mm jack is left?",
+     "a": "The tip carries the left channel. The ring is right and the sleeve is ground."
+    },
+    {
+     "q": "What is the difference between TRS and TS?",
+     "a": "TS has two contacts for unbalanced mono, like guitar cables. TRS adds a ring for stereo or balanced mono signals."
+    },
+    {
+     "q": "Is TRS balanced?",
+     "a": "It can be. Wired as tip hot, ring cold and sleeve shield, a TRS cable carries balanced mono audio."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "trrs-ctia-vs-omtp",
+  "path": "pinout/trrs-ctia-vs-omtp/",
+  "name": "TRRS CTIA vs OMTP Pinout",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "Tip",
+    "color": "Varies",
+    "signal": "Left audio (CTIA and OMTP)",
+    "volt": "Headphone level",
+    "notes": "Same on both"
+   },
+   {
+    "pin": "Ring 1",
+    "color": "Varies",
+    "signal": "Right audio (CTIA and OMTP)",
+    "volt": "Headphone level",
+    "notes": "Same on both"
+   },
+   {
+    "pin": "Ring 2",
+    "color": "Varies",
+    "signal": "CTIA: Ground / OMTP: Microphone",
+    "volt": "Mic bias ~2-3 V",
+    "notes": "Swapped between standards"
+   },
+   {
+    "pin": "Sleeve",
+    "color": "Varies",
+    "signal": "CTIA: Microphone / OMTP: Ground",
+    "volt": "Mic bias ~2-3 V",
+    "notes": "Swapped between standards"
+   }
+  ],
+  "specs": [
+   [
+    "CTIA (AHJ) used by",
+    "Apple, Samsung, Google, most US devices since ~2012"
+   ],
+   [
+    "OMTP used by",
+    "Older Nokia, older Sony Ericsson, some early Android"
+   ],
+   [
+    "Symptom of mismatch",
+    "Loud hum, vocals missing, mic not working"
+   ]
+  ],
+  "rel": [
+   "trs-3-5mm",
+   "xlr-vs-trs",
+   "usb-c-24-pin",
+   "rca-av",
+   "xlr-3-pin",
+   "micro-usb"
+  ],
+  "note": "",
+  "content": {
+   "title": "TRRS Pinout: CTIA vs OMTP Headset Jack Wiring Explained",
+   "description": "TRRS 3.5mm headset pinout: CTIA vs OMTP. Both put left on tip and right on ring 1, but swap mic and ground on ring 2 and sleeve. Fix hum and silent mics.",
+   "quick_answer": "CTIA and OMTP both put left audio on the tip and right on ring 1, but swap the last two contacts: CTIA uses ring 2 for ground and the sleeve for the mic, while OMTP is the reverse. CTIA is the standard on Apple, Samsung, Google and most US devices.",
+   "overview": "A TRRS plug adds a fourth contact to the familiar headphone plug so a single 3.5 mm jack can carry stereo audio and a microphone. Two incompatible layouts exist. CTIA, sometimes called AHJ, places ground on ring 2 and the microphone on the sleeve. OMTP flips those two. Nearly every phone, laptop and game controller sold in the US since about 2012 follows CTIA, while OMTP survives on some older Nokia, Sony Ericsson and early Android handsets and certain Chinese-market products. Plugging an OMTP headset into a CTIA jack, or the reverse, typically produces a loud hum, music with the vocals missing because only the difference between channels gets through, or a microphone that does not work. Pressing and holding the remote button often makes the audio suddenly sound normal, a quick sign of a mismatch. Inexpensive CTIA-to-OMTP adapters solve the problem without rewiring anything.",
+   "faqs": [
+    {
+     "q": "What is the difference between CTIA and OMTP?",
+     "a": "Both use tip for left and ring 1 for right. CTIA puts ground on ring 2 and mic on the sleeve; OMTP swaps them."
+    },
+    {
+     "q": "Do iPhones use CTIA or OMTP?",
+     "a": "Apple devices use CTIA, as do current Samsung, Google and most other phones sold in the US."
+    },
+    {
+     "q": "Why does my headset only play background music with no vocals?",
+     "a": "This usually means a CTIA/OMTP mismatch. Ground is landing on the wrong contact, so only the difference between left and right is heard; use an adapter."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "rca-av",
+  "path": "pinout/rca-av/",
+  "name": "RCA AV Cable Color Code & Pinout",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "Yellow plug (center/sleeve)",
+    "color": "Yellow",
+    "signal": "Composite video",
+    "volt": "1 V p-p into 75 ohm",
+    "notes": "Sleeve = ground"
+   },
+   {
+    "pin": "White plug",
+    "color": "White (or black)",
+    "signal": "Left audio",
+    "volt": "Consumer line -10 dBV (0.316 V RMS)",
+    "notes": "Mono uses white"
+   },
+   {
+    "pin": "Red plug",
+    "color": "Red",
+    "signal": "Right audio",
+    "volt": "-10 dBV",
+    "notes": ""
+   },
+   {
+    "pin": "Green plug",
+    "color": "Green",
+    "signal": "Component Y (luma + sync)",
+    "volt": "1 V p-p, 75 ohm",
+    "notes": "Component video"
+   },
+   {
+    "pin": "Blue plug",
+    "color": "Blue",
+    "signal": "Component Pb",
+    "volt": "0.7 V p-p, 75 ohm",
+    "notes": ""
+   },
+   {
+    "pin": "Red plug (component)",
+    "color": "Red",
+    "signal": "Component Pr",
+    "volt": "0.7 V p-p, 75 ohm",
+    "notes": "Not the audio red"
+   },
+   {
+    "pin": "Orange plug",
+    "color": "Orange",
+    "signal": "S/PDIF coaxial digital audio",
+    "volt": "0.5 V p-p, 75 ohm",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Center pin",
+    "Signal"
+   ],
+   [
+    "Outer sleeve",
+    "Ground/shield"
+   ],
+   [
+    "Cable",
+    "75 ohm coax for video and digital"
+   ]
+  ],
+  "rel": [
+   "hdmi-type-a",
+   "vga-15-pin",
+   "rg59",
+   "trs-3-5mm",
+   "xlr-3-pin",
+   "displayport"
+  ],
+  "note": "",
+  "content": {
+   "title": "RCA Cable Color Code: Yellow, White & Red AV Pinout Guide",
+   "description": "RCA AV cable color code: yellow composite video, white left audio, red right audio, plus green, blue and red component video and orange digital coax.",
+   "quick_answer": "For composite AV, yellow is video, white is left audio and red is right audio. Component video uses green (Y), blue (Pb) and red (Pr), and orange is coaxial digital audio.",
+   "overview": "RCA connectors, also called phono plugs, were the standard for consumer audio and video in US homes for decades, and they still appear on turntables, subwoofers, AV receivers, older game consoles and security DVRs. Each plug carries a single signal on its center pin with the outer metal sleeve as ground. The color code tells you what that signal is. Composite video bundles all picture information on one yellow cable, while component video splits it into three, green, blue and red, for much sharper analog HD up to 1080i. Because red appears in both the audio and component sets, mixing them up is a common hookup mistake. Video and digital audio need 75 ohm coax for clean results, while analog audio at consumer line level (-10 dBV) works fine on standard shielded cable. An orange or black jack marked coaxial carries S/PDIF digital audio for Dolby Digital and DTS.",
+   "faqs": [
+    {
+     "q": "What do the red, white and yellow cables mean?",
+     "a": "Yellow is composite video, white is left audio and red is right audio."
+    },
+    {
+     "q": "What are the green, blue and red RCA cables?",
+     "a": "That is component video: green carries Y (brightness plus sync), blue carries Pb and red carries Pr color difference signals."
+    },
+    {
+     "q": "Can I use an RCA audio cable for video?",
+     "a": "It may work over short distances, but video should use 75 ohm coax for a sharp, stable picture."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "hdmi-type-a",
+  "path": "pinout/hdmi-type-a/",
+  "name": "HDMI Type A Pinout (19-Pin)",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "n/a",
+    "signal": "TMDS Data2+",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": ""
+   },
+   {
+    "pin": "2",
+    "color": "Drain",
+    "signal": "TMDS Data2 Shield",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "3",
+    "color": "n/a",
+    "signal": "TMDS Data2-",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "n/a",
+    "signal": "TMDS Data1+",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": ""
+   },
+   {
+    "pin": "5",
+    "color": "Drain",
+    "signal": "TMDS Data1 Shield",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "6",
+    "color": "n/a",
+    "signal": "TMDS Data1-",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": ""
+   },
+   {
+    "pin": "7",
+    "color": "n/a",
+    "signal": "TMDS Data0+",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": ""
+   },
+   {
+    "pin": "8",
+    "color": "Drain",
+    "signal": "TMDS Data0 Shield",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "9",
+    "color": "n/a",
+    "signal": "TMDS Data0-",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": ""
+   },
+   {
+    "pin": "10",
+    "color": "n/a",
+    "signal": "TMDS Clock+",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": "Becomes FRL lane 3 in HDMI 2.1"
+   },
+   {
+    "pin": "11",
+    "color": "Drain",
+    "signal": "TMDS Clock Shield",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "12",
+    "color": "n/a",
+    "signal": "TMDS Clock-",
+    "volt": "TMDS/FRL differential, 3.3 V termination",
+    "notes": ""
+   },
+   {
+    "pin": "13",
+    "color": "n/a",
+    "signal": "CEC",
+    "volt": "3.3 V single wire",
+    "notes": "TV remote control link"
+   },
+   {
+    "pin": "14",
+    "color": "n/a",
+    "signal": "Utility / HEAC+",
+    "volt": "-",
+    "notes": "Ethernet/ARC (HEAC)"
+   },
+   {
+    "pin": "15",
+    "color": "n/a",
+    "signal": "SCL (DDC clock)",
+    "volt": "5 V I2C",
+    "notes": "EDID read"
+   },
+   {
+    "pin": "16",
+    "color": "n/a",
+    "signal": "SDA (DDC data)",
+    "volt": "5 V I2C",
+    "notes": ""
+   },
+   {
+    "pin": "17",
+    "color": "n/a",
+    "signal": "DDC/CEC Ground",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "18",
+    "color": "n/a",
+    "signal": "+5 V Power",
+    "volt": "5 V, min 55 mA",
+    "notes": ""
+   },
+   {
+    "pin": "19",
+    "color": "n/a",
+    "signal": "Hot Plug Detect / HEAC-",
+    "volt": "5 V detect",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Wire colors",
+    "No industry color standard (shielded micro-coax/pairs)"
+   ],
+   [
+    "Max bandwidth",
+    "48 Gbps (HDMI 2.1, Ultra High Speed)"
+   ],
+   [
+    "Passive length",
+    "~3-5 m at 48 Gbps; longer needs active/fiber"
+   ]
+  ],
+  "rel": [
+   "displayport",
+   "hdmi-2-0-vs-hdmi-2-1",
+   "displayport-1-4-vs-hdmi-2-1",
+   "vga-15-pin",
+   "usb-c-24-pin",
+   "rca-av"
+  ],
+  "note": "",
+  "content": {
+   "title": "HDMI Pinout (19-Pin Type A): TMDS, DDC, CEC & HPD Pins",
+   "description": "HDMI Type A 19-pin pinout: TMDS data and clock pairs, shields, CEC, DDC SCL/SDA, +5V on pin 18 and hot plug detect on pin 19. HDMI 2.1 FRL notes.",
+   "quick_answer": "HDMI Type A has 19 pins: pins 1 to 12 carry three TMDS data pairs and a clock pair with shields, pin 13 is CEC, pins 15 and 16 are DDC, pin 18 is +5 V and pin 19 is hot plug detect. HDMI 2.1 reuses the same pins for 48 Gbps FRL signaling.",
+   "overview": "HDMI Type A is the full-size connector on TVs, soundbars, game consoles, streaming sticks and graphics cards. Its 19 pins are organized around four high-speed differential channels. In HDMI 1.x and 2.0, three carry TMDS video and audio data and the fourth carries a clock. HDMI 2.1 switches to Fixed Rate Link and turns the clock pair into a fourth data lane, raising bandwidth to 48 Gbps without changing the connector. Each pair has its own shield pin. The low-speed pins handle everything else: DDC on pins 15 and 16 reads the display's EDID to learn supported resolutions, CEC on pin 13 lets one remote control several devices, and pin 18 supplies 5 V so the display can be read even when it is off. Pin 19 tells the source a display is connected. There is no wire color standard. Long or high-bandwidth runs beyond about 3 to 5 m usually need active or fiber cables.",
+   "faqs": [
+    {
+     "q": "How many pins does an HDMI cable have?",
+     "a": "Standard HDMI Type A has 19 pins."
+    },
+    {
+     "q": "What is pin 18 on HDMI?",
+     "a": "Pin 18 provides +5 V (at least 55 mA) from the source so the display's EDID can be read."
+    },
+    {
+     "q": "Does HDMI 2.1 use a different connector?",
+     "a": "No. HDMI 2.1 uses the same Type A connector, but needs an Ultra High Speed certified cable for full 48 Gbps bandwidth."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "displayport",
+  "path": "pinout/displayport/",
+  "name": "DisplayPort Pinout (20-Pin)",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "n/a",
+    "signal": "ML_Lane 0+",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "2",
+    "color": "n/a",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "3",
+    "color": "n/a",
+    "signal": "ML_Lane 0-",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "n/a",
+    "signal": "ML_Lane 1+",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "5",
+    "color": "n/a",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "6",
+    "color": "n/a",
+    "signal": "ML_Lane 1-",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "7",
+    "color": "n/a",
+    "signal": "ML_Lane 2+",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "8",
+    "color": "n/a",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "9",
+    "color": "n/a",
+    "signal": "ML_Lane 2-",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "10",
+    "color": "n/a",
+    "signal": "ML_Lane 3+",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "11",
+    "color": "n/a",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "12",
+    "color": "n/a",
+    "signal": "ML_Lane 3-",
+    "volt": "Differential main link, up to 8.1 Gbps/lane (HBR3)",
+    "notes": ""
+   },
+   {
+    "pin": "13",
+    "color": "n/a",
+    "signal": "CONFIG1",
+    "volt": "Cable adapter detect",
+    "notes": "Tied to GND on source"
+   },
+   {
+    "pin": "14",
+    "color": "n/a",
+    "signal": "CONFIG2",
+    "volt": "Cable adapter detect",
+    "notes": ""
+   },
+   {
+    "pin": "15",
+    "color": "n/a",
+    "signal": "AUX_CH+",
+    "volt": "1 Mbps aux (EDID, DPCD)",
+    "notes": ""
+   },
+   {
+    "pin": "16",
+    "color": "n/a",
+    "signal": "GND",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "17",
+    "color": "n/a",
+    "signal": "AUX_CH-",
+    "volt": "Aux channel",
+    "notes": ""
+   },
+   {
+    "pin": "18",
+    "color": "n/a",
+    "signal": "Hot Plug Detect",
+    "volt": "3.3-5 V",
+    "notes": ""
+   },
+   {
+    "pin": "19",
+    "color": "n/a",
+    "signal": "Return (DP_PWR return)",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "20",
+    "color": "n/a",
+    "signal": "DP_PWR",
+    "volt": "+3.3 V, 500 mA",
+    "notes": "Not connected end-to-end in standard cables"
+   }
+  ],
+  "specs": [
+   [
+    "Lanes",
+    "4 main-link lanes"
+   ],
+   [
+    "DP 1.4 max",
+    "32.4 Gbps raw (HBR3)"
+   ],
+   [
+    "DP 2.1 max",
+    "80 Gbps (UHBR20)"
+   ],
+   [
+    "Latching",
+    "Yes, standard full-size connector"
+   ]
+  ],
+  "rel": [
+   "hdmi-type-a",
+   "displayport-1-4-vs-hdmi-2-1",
+   "usb-c-24-pin",
+   "vga-15-pin",
+   "hdmi-2-0-vs-hdmi-2-1",
+   "usb-3-9-pin"
+  ],
+  "note": "",
+  "content": {
+   "title": "DisplayPort Pinout (20-Pin): Main Lanes, AUX & DP_PWR",
+   "description": "DisplayPort 20-pin pinout: four main-link lanes, AUX channel, hot plug detect, CONFIG pins and DP_PWR on pin 20. DP 1.4 and DP 2.1 bandwidth notes.",
+   "quick_answer": "DisplayPort uses 20 pins: four differential main-link lanes on pins 1 to 12, an AUX channel on pins 15 and 17, hot plug detect on pin 18 and 3.3 V DP_PWR on pin 20. DP 1.4 reaches 32.4 Gbps and DP 2.1 up to 80 Gbps over the same connector.",
+   "overview": "DisplayPort is the main monitor connection on desktop PCs and graphics cards, and the full-size connector has 20 pins with a latch that keeps it from pulling loose. Four main-link lanes carry video, audio and data as packets, an approach that allows Multi-Stream Transport so one port can daisy-chain several monitors. The AUX channel on pins 15 and 17 handles link training, EDID reading and control, and it can also carry USB or touch data. Pin 20, DP_PWR, supplies 3.3 V at up to 500 mA for adapters, but a standard DP-to-DP cable must not connect pin 20 end to end; poorly made cables that do can back-feed power and cause boot or wake problems. DisplayPort 1.4 provides 32.4 Gbps for 4K at high refresh rates, and DP 2.1 raises that to 80 Gbps. USB-C ports with DisplayPort Alt Mode carry the same signals through a different connector.",
+   "faqs": [
+    {
+     "q": "How many pins are in a DisplayPort connector?",
+     "a": "20 pins on full-size DisplayPort and Mini DisplayPort."
+    },
+    {
+     "q": "What is pin 20 on DisplayPort?",
+     "a": "Pin 20 is DP_PWR, 3.3 V at up to 500 mA for powering adapters. It should not be connected end to end in a standard cable."
+    },
+    {
+     "q": "What does the AUX channel do in DisplayPort?",
+     "a": "It handles link training, EDID and DPCD reads and other control traffic between the source and the display."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "vga-15-pin",
+  "path": "pinout/vga-15-pin/",
+  "name": "VGA 15-Pin (DE-15) Pinout",
+  "group": "Audio & Video",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "Red coax",
+    "signal": "Red video",
+    "volt": "0.7 V p-p, 75 ohm",
+    "notes": ""
+   },
+   {
+    "pin": "2",
+    "color": "Green coax",
+    "signal": "Green video",
+    "volt": "0.7 V p-p, 75 ohm",
+    "notes": "Sync-on-green on some gear"
+   },
+   {
+    "pin": "3",
+    "color": "Blue coax",
+    "signal": "Blue video",
+    "volt": "0.7 V p-p, 75 ohm",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "varies",
+    "signal": "ID2 / Reserved",
+    "volt": "-",
+    "notes": ""
+   },
+   {
+    "pin": "5",
+    "color": "varies",
+    "signal": "GND (HSync return)",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "6",
+    "color": "Red coax shield",
+    "signal": "Red return",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "7",
+    "color": "Green coax shield",
+    "signal": "Green return",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "8",
+    "color": "Blue coax shield",
+    "signal": "Blue return",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "9",
+    "color": "varies",
+    "signal": "+5 V (DDC power)",
+    "volt": "5 V, 50 mA+",
+    "notes": "Key pin on older cables"
+   },
+   {
+    "pin": "10",
+    "color": "varies",
+    "signal": "GND (sync return)",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "11",
+    "color": "varies",
+    "signal": "ID0 / Reserved",
+    "volt": "-",
+    "notes": ""
+   },
+   {
+    "pin": "12",
+    "color": "varies",
+    "signal": "SDA (DDC data)",
+    "volt": "5 V I2C",
+    "notes": "EDID"
+   },
+   {
+    "pin": "13",
+    "color": "varies",
+    "signal": "HSync",
+    "volt": "TTL 0-5 V",
+    "notes": ""
+   },
+   {
+    "pin": "14",
+    "color": "varies",
+    "signal": "VSync",
+    "volt": "TTL 0-5 V",
+    "notes": ""
+   },
+   {
+    "pin": "15",
+    "color": "varies",
+    "signal": "SCL (DDC clock)",
+    "volt": "5 V I2C",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Connector",
+    "DE-15 (HD15), 3 rows"
+   ],
+   [
+    "Signal",
+    "Analog RGBHV"
+   ],
+   [
+    "Max practical",
+    "2048x1536 at short lengths"
+   ]
+  ],
+  "rel": [
+   "hdmi-type-a",
+   "displayport",
+   "rca-av",
+   "rs232-db9",
+   "rg59",
+   "hdmi-2-0-vs-hdmi-2-1"
+  ],
+  "note": "",
+  "content": {
+   "title": "VGA Pinout (15-Pin DE-15): RGB, Sync and DDC Pin Guide",
+   "description": "VGA DE-15 15-pin pinout: red, green and blue video on pins 1-3, HSync pin 13, VSync pin 14, DDC SDA/SCL on pins 12 and 15, and +5V on pin 9.",
+   "quick_answer": "On a VGA DE-15 connector, pins 1, 2 and 3 carry red, green and blue analog video, pin 13 is horizontal sync and pin 14 is vertical sync. Pins 12 and 15 form the DDC bus the computer uses to read the monitor's EDID.",
+   "overview": "VGA is the analog video standard that ran on nearly every PC monitor and projector for over 20 years, and it is still common in classrooms, server racks, KVM switches and industrial panels. The connector is a three-row, 15-pin D-sub, properly called DE-15 or HD15. Red, green and blue video travel on separate 75 ohm micro-coax lines at 0.7 V peak to peak, each with its own return pin. Horizontal and vertical sync are TTL-level signals on pins 13 and 14. Pins 12 and 15 carry the DDC data and clock that let the computer read the monitor's EDID, and pin 9 supplies 5 V so this works even with the monitor off. Because the signal is analog, image quality falls with cable length and resolution, showing up as ghosting or blur. For a quick fix on long runs, use thick, well-shielded cable or a VGA-to-HDMI converter at the source.",
+   "faqs": [
+    {
+     "q": "What are the VGA pin assignments?",
+     "a": "Pins 1-3 red, green, blue video; 6-8 their returns; 13 HSync; 14 VSync; 12 SDA; 15 SCL; 9 +5 V; 5 and 10 ground."
+    },
+    {
+     "q": "Is VGA analog or digital?",
+     "a": "VGA is analog. The RGB color signals are continuous voltages, unlike digital HDMI or DisplayPort."
+    },
+    {
+     "q": "Can VGA carry audio?",
+     "a": "No. VGA carries only video and display data, so audio needs a separate cable."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "obd2-16-pin",
+  "path": "pinout/obd2-16-pin/",
+  "name": "OBD2 16-Pin Connector Pinout",
+  "group": "Auto & Power",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "2",
+    "color": "Varies by vehicle",
+    "signal": "SAE J1850 Bus+ (PWM/VPW)",
+    "volt": "7 V (VPW) / 5 V (PWM)",
+    "notes": "Older GM (VPW), Ford (PWM)"
+   },
+   {
+    "pin": "4",
+    "color": "Black (typical)",
+    "signal": "Chassis ground",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "5",
+    "color": "Black/white (typical)",
+    "signal": "Signal ground",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "6",
+    "color": "Varies",
+    "signal": "CAN High (ISO 15765-4)",
+    "volt": "2.5-3.5 V",
+    "notes": "All US vehicles from MY2008"
+   },
+   {
+    "pin": "7",
+    "color": "Varies",
+    "signal": "K-Line (ISO 9141-2 / 14230)",
+    "volt": "12 V",
+    "notes": ""
+   },
+   {
+    "pin": "10",
+    "color": "Varies",
+    "signal": "SAE J1850 Bus- (PWM)",
+    "volt": "5 V",
+    "notes": ""
+   },
+   {
+    "pin": "14",
+    "color": "Varies",
+    "signal": "CAN Low (ISO 15765-4)",
+    "volt": "1.5-2.5 V",
+    "notes": ""
+   },
+   {
+    "pin": "15",
+    "color": "Varies",
+    "signal": "L-Line (ISO 9141-2)",
+    "volt": "12 V",
+    "notes": "Optional"
+   },
+   {
+    "pin": "16",
+    "color": "Red (typical)",
+    "signal": "Battery +",
+    "volt": "12 V unswitched (24 V trucks)",
+    "notes": "Must be fused"
+   },
+   {
+    "pin": "1, 3, 8, 9, 11, 12, 13",
+    "color": "Varies",
+    "signal": "Manufacturer discretionary",
+    "volt": "Varies",
+    "notes": "OEM-specific"
+   }
+  ],
+  "specs": [
+   [
+    "Standard",
+    "SAE J1962 / ISO 15031-3"
+   ],
+   [
+    "Required",
+    "All US light-duty vehicles from model year 1996"
+   ],
+   [
+    "Location",
+    "Within 2 ft of steering wheel, driver side"
+   ]
+  ],
+  "rel": [
+   "trailer-7-pin",
+   "trailer-4-pin",
+   "rs232-db9",
+   "rs485",
+   "dc-barrel-polarity",
+   "ul-1015"
+  ],
+  "note": "",
+  "content": {
+   "title": "OBD2 Pinout: 16-Pin Connector, CAN Bus Pins & Protocols",
+   "description": "OBD2 16-pin connector pinout: CAN high pin 6, CAN low pin 14, K-line pin 7, J1850 pins 2 and 10, grounds 4 and 5, battery +12V pin 16. US protocol guide.",
+   "quick_answer": "On the OBD2 port, pin 16 is unswitched battery power, pins 4 and 5 are ground, and pins 6 and 14 are CAN high and CAN low. All US cars from model year 2008 use CAN on those pins for diagnostics.",
+   "overview": "Every car and light truck sold in the US since model year 1996 has a 16-pin OBD2 diagnostic connector, usually under the dash within about two feet of the steering wheel. SAE J1962 fixes the shape and the pins used for emissions diagnostics. Which signal pins your vehicle uses depends on its protocol: older GM vehicles used J1850 VPW on pin 2, older Fords used J1850 PWM on pins 2 and 10, and many Asian and European models used ISO 9141 or KWP2000 on the K-line, pin 7. From the 2008 model year, US rules require CAN on pins 6 and 14. Pin 16 provides constant battery voltage, which is why a cheap code reader or tracker can stay powered with the ignition off and slowly drain a weak battery. Pins 1, 3, 8, 9, 11, 12 and 13 are left to each manufacturer for things like body control and airbag modules.",
+   "faqs": [
+    {
+     "q": "Which OBD2 pins are CAN bus?",
+     "a": "Pin 6 is CAN High and pin 14 is CAN Low, per ISO 15765-4."
+    },
+    {
+     "q": "Is OBD2 pin 16 always powered?",
+     "a": "Yes, pin 16 is unswitched battery voltage, typically 12 V in cars and 24 V in some heavy trucks."
+    },
+    {
+     "q": "Do all cars have an OBD2 port?",
+     "a": "All gasoline cars and light trucks sold in the US from model year 1996 have one, and diesel light-duty vehicles followed in 1997."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "trailer-4-pin",
+  "path": "pinout/trailer-4-pin/",
+  "name": "4-Pin Trailer Wiring Diagram (Flat 4)",
+  "group": "Auto & Power",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "1",
+    "color": "White",
+    "signal": "Ground",
+    "volt": "0 V (chassis)",
+    "notes": "Bolt to clean bare metal frame"
+   },
+   {
+    "pin": "2",
+    "color": "Brown",
+    "signal": "Tail / running / marker lights",
+    "volt": "12 V DC",
+    "notes": "Also license plate light"
+   },
+   {
+    "pin": "3",
+    "color": "Yellow",
+    "signal": "Left turn signal & brake",
+    "volt": "12 V DC",
+    "notes": ""
+   },
+   {
+    "pin": "4",
+    "color": "Green",
+    "signal": "Right turn signal & brake",
+    "volt": "12 V DC",
+    "notes": ""
+   }
+  ],
+  "specs": [
+   [
+    "Connector",
+    "4-way flat"
+   ],
+   [
+    "Typical wire",
+    "16-18 AWG"
+   ],
+   [
+    "Used on",
+    "Small utility, boat and cargo trailers without brakes"
+   ]
+  ],
+  "rel": [
+   "trailer-7-pin",
+   "obd2-16-pin",
+   "type-w",
+   "sjoow",
+   "dc-barrel-polarity",
+   "stranded-vs-solid-wire"
+  ],
+  "note": "",
+  "content": {
+   "title": "4-Pin Trailer Wiring Diagram: Flat 4 Color Code Explained",
+   "description": "4-pin flat trailer wiring color code: white ground, brown tail lights, yellow left turn and brake, green right turn and brake. Testing and grounding tips.",
+   "quick_answer": "On a 4-pin flat trailer connector, white is ground, brown is tail and running lights, yellow is left turn and brake, and green is right turn and brake. Most trailer light problems come from a poor white ground connection.",
+   "overview": "The 4-way flat connector is the most common trailer plug in the US, used on small utility trailers, boat trailers, jet ski trailers and cargo carriers without electric brakes. It carries only lighting circuits. The white wire is ground and must bolt to clean, bare metal on both the vehicle and the trailer frame. Brown feeds the tail, side marker and license plate lights. Yellow carries the left turn signal and brake light, and green handles the right side; many vehicles combine turn and brake on the same wire, which is why the trailer has only four conductors. Typical wire is 16 or 18 AWG. When lights flicker, glow dimly or several lights act strangely at once, suspect the ground first, then corroded pins. A dab of dielectric grease and a dust cap help connectors survive boat ramps and road salt. Vehicles with separate turn and brake bulbs need a powered converter module.",
+   "faqs": [
+    {
+     "q": "What color is ground on a 4-pin trailer plug?",
+     "a": "White is ground. It should connect to clean, bare metal on the trailer frame."
+    },
+    {
+     "q": "What does the brown wire do on a trailer?",
+     "a": "Brown powers the tail, running, side marker and license plate lights."
+    },
+    {
+     "q": "Why do my trailer lights not work?",
+     "a": "The most common cause is a bad ground on the white wire, followed by corroded connector pins and burned-out bulbs."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "trailer-7-pin",
+  "path": "pinout/trailer-7-pin/",
+  "name": "7-Pin Trailer Wiring Diagram (RV Blade)",
+  "group": "Auto & Power",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "GD",
+    "color": "White",
+    "signal": "Ground",
+    "volt": "0 V",
+    "notes": "Heaviest wire, 10-12 AWG"
+   },
+   {
+    "pin": "S",
+    "color": "Blue",
+    "signal": "Electric brakes",
+    "volt": "0-12 V from brake controller",
+    "notes": "10-12 AWG"
+   },
+   {
+    "pin": "TM",
+    "color": "Green",
+    "signal": "Tail / running lights",
+    "volt": "12 V",
+    "notes": "Some OEMs use brown"
+   },
+   {
+    "pin": "A",
+    "color": "Black",
+    "signal": "+12 V auxiliary / battery charge",
+    "volt": "12 V, fused 30-40 A",
+    "notes": "Charges trailer battery, breakaway"
+   },
+   {
+    "pin": "LT",
+    "color": "Red",
+    "signal": "Left turn & brake",
+    "volt": "12 V",
+    "notes": "Some OEMs use yellow"
+   },
+   {
+    "pin": "RT",
+    "color": "Brown",
+    "signal": "Right turn & brake",
+    "volt": "12 V",
+    "notes": "Some OEMs use green"
+   },
+   {
+    "pin": "Center",
+    "color": "Yellow or purple",
+    "signal": "Reverse lights / auxiliary",
+    "volt": "12 V",
+    "notes": "Disables surge brakes on some trailers"
+   }
+  ],
+  "specs": [
+   [
+    "Standard",
+    "SAE J2863 (RV-style blade)"
+   ],
+   [
+    "Important",
+    "Wire colors behind the plug vary by vehicle and trailer maker; always confirm with a circuit tester"
+   ],
+   [
+    "Used on",
+    "RVs, campers, trailers with electric brakes"
+   ]
+  ],
+  "rel": [
+   "trailer-4-pin",
+   "obd2-16-pin",
+   "type-w",
+   "soow",
+   "sjoow",
+   "stranded-vs-solid-wire"
+  ],
+  "note": "",
+  "content": {
+   "title": "7-Pin Trailer Wiring Diagram: RV Blade Color Code Guide",
+   "description": "7-pin RV blade trailer wiring guide: white ground, blue electric brakes, green tail, black 12V aux, red and brown turn signals, center reverse. Test tips.",
+   "quick_answer": "A 7-pin RV blade connector adds electric brakes, 12 V battery charging and reverse lights to the four basic lighting circuits. The common color code is white ground, blue brakes, green tail, black 12 V, red left turn, brown right turn and yellow or purple center.",
+   "overview": "The 7-way RV blade connector, standardized by SAE J2863, is the factory-installed plug on most US pickups and SUVs with a tow package. It is required for trailers with electric brakes, campers and larger cargo trailers. Compared with a 4-pin flat, it adds a blue brake output from the in-cab brake controller, a black 12 V auxiliary line that charges the trailer battery and powers the breakaway system, and a center pin usually used for reverse lights. Ground and brake circuits carry the most current and should be 10 or 12 AWG. One important warning: although the terminal positions are standardized, wire colors behind the plug vary by vehicle and trailer manufacturer, and some swap green and brown. Always confirm each terminal with a circuit tester before splicing. Keep the 12 V auxiliary line fused at 30 to 40 A and check that the breakaway battery holds a charge before every trip.",
+   "faqs": [
+    {
+     "q": "What is the color code for a 7-pin trailer plug?",
+     "a": "Common RV colors: white ground, blue electric brakes, green tail lights, black 12 V auxiliary, red left turn, brown right turn and yellow or purple center for reverse. Colors vary by maker, so test first."
+    },
+    {
+     "q": "What is the center pin on a 7-pin trailer plug?",
+     "a": "It is usually reverse lights or an auxiliary circuit. On surge brake trailers it can disable the brakes while backing up."
+    },
+    {
+     "q": "Does a 7-pin plug charge my trailer battery?",
+     "a": "Yes, the black 12 V auxiliary terminal can charge the trailer battery when the vehicle's charge line relay and fuse are installed."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "iec-c13-c14",
+  "path": "pinout/iec-c13-c14/",
+  "name": "IEC C13 / C14 Power Connector Pinout",
+  "group": "Auto & Power",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "L (Line)",
+    "color": "Black (US) / Brown (IEC)",
+    "signal": "Hot",
+    "volt": "120 V or 250 V AC max",
+    "notes": "Right side looking at C13 face (hot)"
+   },
+   {
+    "pin": "N (Neutral)",
+    "color": "White (US) / Blue (IEC)",
+    "signal": "Neutral",
+    "volt": "0 V nominal",
+    "notes": ""
+   },
+   {
+    "pin": "E (Earth, center)",
+    "color": "Green (US) / Green-Yellow (IEC)",
+    "signal": "Equipment ground",
+    "volt": "0 V",
+    "notes": "Longest contact, mates first"
+   }
+  ],
+  "specs": [
+   [
+    "Rating",
+    "10 A (IEC) / 15 A (UL/CSA), 250 V AC"
+   ],
+   [
+    "Max temp",
+    "70 C pin temperature (C15 = 120 C)"
+   ],
+   [
+    "Typical cord",
+    "18 AWG SVT or SJT for 10 A"
+   ]
+  ],
+  "rel": [
+   "nema-5-15",
+   "svt",
+   "sjoow",
+   "14-awg-wire-specs",
+   "16-awg-wire-specs",
+   "18-awg-wire-specs"
+  ],
+  "note": "",
+  "content": {
+   "title": "IEC C13 C14 Pinout: Power Cord Wiring, Ratings & Colors",
+   "description": "IEC C13/C14 power connector pinout: line, neutral and earth, US black/white/green vs IEC brown/blue/green-yellow colors, 10A/15A and 250V ratings.",
+   "quick_answer": "IEC C13 and C14 connectors have three contacts: line (hot), neutral and a center earth ground that mates first. They are rated 10 A internationally and 15 A under UL/CSA at up to 250 V AC.",
+   "overview": "The C13 connector is the familiar socket on the end of computer, monitor, printer and audio gear power cords, and C14 is the matching inlet on the equipment or on a rack PDU. IEC 60320 defines the shapes so a C13 can only mate with a C14. The ground contact is in the center and longer, so it connects first and breaks last. US cords use black for line, white for neutral and green for ground, while international cords use brown, blue and green with a yellow stripe. Internationally the pair is rated 10 A, while UL and CSA allow 15 A at 125 or 250 V, which is why US data centers run C13 equipment from 208 V PDUs. The contacts are rated for 70 °C, so hot devices like kettles use the notched C15/C16 version instead. Most cords use 18 AWG SVT wire for 10 A; heavier loads should use 14 AWG.",
+   "faqs": [
+    {
+     "q": "What is the difference between C13 and C14?",
+     "a": "C13 is the female connector on the cord, and C14 is the male inlet on the device or PDU."
+    },
+    {
+     "q": "How many amps is a C13 cord rated for?",
+     "a": "10 A under IEC and up to 15 A under UL/CSA, depending on the cord's wire gauge."
+    },
+    {
+     "q": "Can I use a C13 cord on 240V?",
+     "a": "Yes. C13/C14 is rated up to 250 V AC, and many US servers run from 208 V or 240 V PDUs."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "nema-5-15",
+  "path": "pinout/nema-5-15/",
+  "name": "NEMA 5-15 Plug & Outlet Wiring",
+  "group": "Auto & Power",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "Narrow blade",
+    "color": "Black (or red)",
+    "signal": "Hot / line",
+    "volt": "120 V AC, 15 A",
+    "notes": "Brass screw"
+   },
+   {
+    "pin": "Wide blade",
+    "color": "White",
+    "signal": "Neutral",
+    "volt": "0 V nominal",
+    "notes": "Silver screw; polarized"
+   },
+   {
+    "pin": "Round pin",
+    "color": "Green or bare",
+    "signal": "Equipment ground",
+    "volt": "0 V",
+    "notes": "Green hex screw"
+   }
+  ],
+  "specs": [
+   [
+    "Rating",
+    "15 A, 125 V"
+   ],
+   [
+    "Branch circuit",
+    "14 AWG on 15 A breaker, or 12 AWG on 20 A (5-15R allowed on 20 A multi-outlet circuits)"
+   ],
+   [
+    "Standard",
+    "NEMA WD 6, NEC 406"
+   ]
+  ],
+  "rel": [
+   "iec-c13-c14",
+   "14-awg-wire-specs",
+   "12-awg-wire-specs",
+   "nm-b-romex",
+   "svt",
+   "thhn"
+  ],
+  "note": "",
+  "content": {
+   "title": "NEMA 5-15 Wiring: Outlet Hot, Neutral & Ground Explained",
+   "description": "NEMA 5-15 plug and outlet wiring: narrow hot blade to black on brass screw, wide neutral to white on silver, round ground to green. 15A 125V rating.",
+   "quick_answer": "On a NEMA 5-15 outlet, the narrow slot is hot (black wire, brass screw), the wide slot is neutral (white wire, silver screw) and the round hole is ground (green or bare, green screw). It is rated 15 A at 125 V and is the standard US household receptacle.",
+   "overview": "NEMA 5-15 is the three-prong plug and receptacle found throughout American homes and offices. Polarization is built in: the wider neutral blade means a lamp's shell or an appliance's switched side stays on the safe side of the circuit. When wiring a receptacle, connect the black hot conductor to the brass screw, the white neutral to the silver screw and the bare or green equipment ground to the green hex screw. Reversed polarity still powers most devices, which is exactly why it goes unnoticed and becomes a shock hazard; a cheap plug-in tester finds it in seconds. A 5-15R can be installed on a 15 A circuit with 14 AWG copper, or on a 20 A circuit with 12 AWG as long as there is more than one receptacle on that circuit. Kitchens, bathrooms, garages and outdoor locations need GFCI protection under NEC 210.8, and most dwelling living areas need AFCI protection as well.",
+   "faqs": [
+    {
+     "q": "Which side of an outlet is hot?",
+     "a": "The smaller (narrow) slot is hot and connects to the brass screw. The larger slot is neutral on the silver screw."
+    },
+    {
+     "q": "Can I put a 15 amp outlet on a 20 amp circuit?",
+     "a": "Yes, NEC 210.21(B)(3) permits 15 A receptacles on a 20 A circuit when there are two or more receptacles on that circuit."
+    },
+    {
+     "q": "What wire size do I need for a NEMA 5-15 outlet?",
+     "a": "Use 14 AWG copper on a 15 A breaker, or 12 AWG copper if the circuit is protected at 20 A."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "dc-barrel-polarity",
+  "path": "pinout/dc-barrel-polarity/",
+  "name": "DC Barrel Jack Polarity & Sizes",
+  "group": "Auto & Power",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "Center pin (tip)",
+    "color": "Red, or striped/marked lead",
+    "signal": "Positive (+) on center-positive",
+    "volt": "Typically 5-24 V DC",
+    "notes": "Most common; symbol shows + at center"
+   },
+   {
+    "pin": "Outer sleeve",
+    "color": "Black, or plain lead",
+    "signal": "Negative (-) on center-positive",
+    "volt": "0 V",
+    "notes": ""
+   },
+   {
+    "pin": "Center pin (center-negative)",
+    "color": "Black",
+    "signal": "Negative (-)",
+    "volt": "Typically 9 V",
+    "notes": "Guitar pedals (BOSS-style) use center-negative"
+   }
+  ],
+  "specs": [
+   [
+    "5.5 x 2.1 mm",
+    "Most common, CCTV/LED/routers"
+   ],
+   [
+    "5.5 x 2.5 mm",
+    "Laptops, higher current; looks nearly identical"
+   ],
+   [
+    "3.5 x 1.35 mm",
+    "Small electronics"
+   ],
+   [
+    "Check",
+    "Polarity symbol on the power supply label"
+   ]
+  ],
+  "rel": [
+   "usb-c-24-pin",
+   "micro-usb",
+   "mc4-solar",
+   "sata-power-data",
+   "20-awg-wire-specs",
+   "18-awg-wire-specs"
+  ],
+  "note": "",
+  "content": {
+   "title": "DC Barrel Jack Polarity & Sizes: Center Positive Explained",
+   "description": "DC barrel jack polarity and sizes: center positive vs center negative, how to read the polarity symbol, 5.5x2.1mm vs 5.5x2.5mm and 3.5x1.35mm plugs.",
+   "quick_answer": "Most DC barrel connectors are center positive, meaning the inner pin is + and the outer sleeve is -. Always check the polarity symbol on the adapter, because guitar pedals and some other devices use center negative.",
+   "overview": "DC barrel plugs power routers, LED strips, security cameras, keyboards, laptops and countless small gadgets. Polarity is marked with a small symbol: a circle with a dot, where lines lead to + and - signs. If the + connects to the center dot, the plug is center positive, which is by far the most common arrangement. BOSS-style 9 V guitar pedals are the best-known center negative exception. Reversing polarity can destroy electronics that lack protection diodes. Size is the second trap. 5.5 x 2.1 mm and 5.5 x 2.5 mm plugs look nearly identical, but a 2.5 mm plug in a 2.1 mm jack will not fit, and a 2.1 mm plug in a 2.5 mm jack makes intermittent contact. Match voltage exactly, polarity exactly and make sure the adapter's current rating meets or exceeds the device's needs. When splicing, the striped or printed lead on zip cord is usually positive, but confirm with a meter.",
+   "faqs": [
+    {
+     "q": "How do I know if a DC plug is center positive?",
+     "a": "Look for the polarity symbol on the adapter label. If the + sign connects to the center dot, it is center positive."
+    },
+    {
+     "q": "What is the most common DC barrel jack size?",
+     "a": "5.5 x 2.1 mm, used on CCTV cameras, LED strips and routers. 5.5 x 2.5 mm is close behind for higher-current devices."
+    },
+    {
+     "q": "What happens if DC polarity is reversed?",
+     "a": "Devices with protection diodes simply will not turn on. Unprotected electronics can be permanently damaged."
+    }
+   ]
+  }
+ },
+ {
+  "type": "pinout",
+  "slug": "mc4-solar",
+  "path": "pinout/mc4-solar/",
+  "name": "MC4 Solar Connector Polarity & Wiring",
+  "group": "Auto & Power",
+  "category": "Connector Pinouts",
+  "rows": [
+   {
+    "pin": "Female housing (socket contact)",
+    "color": "Red or black PV wire",
+    "signal": "Positive (+), common convention",
+    "volt": "Up to 1,000-1,500 V DC",
+    "notes": "Check panel label; conventions are not universal"
+   },
+   {
+    "pin": "Male housing (pin contact)",
+    "color": "Black PV wire",
+    "signal": "Negative (-), common convention",
+    "volt": "Up to 1,000-1,500 V DC",
+    "notes": "Never disconnect under load"
+   }
+  ],
+  "specs": [
+   [
+    "Current",
+    "Typically 30-50 A depending on contact and wire size"
+   ],
+   [
+    "Wire",
+    "10 or 12 AWG PV wire; 4-6 mm2 PV1-F"
+   ],
+   [
+    "IP rating",
+    "IP67/IP68 mated"
+   ],
+   [
+    "Code",
+    "NEC 690.33; mate only same-brand connectors"
+   ]
+  ],
+  "rel": [
+   "pv-solar-wire",
+   "10-awg-wire-specs",
+   "6mm2-wire-specs",
+   "4mm2-wire-specs",
+   "usb-c-24-pin",
+   "dc-barrel-polarity"
+  ],
+  "note": "",
+  "content": {
+   "title": "MC4 Connector Polarity: Solar Panel Male & Female Wiring",
+   "description": "MC4 solar connector polarity and wiring: female housing usually positive, male usually negative, 1000-1500V DC ratings, PV wire sizes and NEC 690 tips.",
+   "quick_answer": "On most solar panels, the positive lead ends in a female MC4 housing and the negative lead ends in a male MC4 housing. Always confirm the polarity markings on the panel label and never disconnect MC4 connectors under load.",
+   "overview": "MC4 connectors are the snap-locking, weatherproof DC connectors used on nearly every residential and commercial solar panel. Each panel has two leads, and by common convention the positive lead carries the female housing, which holds a male pin, while the negative lead carries the male housing with a female socket. Conventions are not universal, so read the panel label and test with a meter before connecting strings. Mated MC4s are rated IP67 or better and typically 1,000 to 1,500 V DC, with current ratings around 30 A depending on the contact and wire size, usually 10 or 12 AWG PV wire. NEC 690.33 requires connectors in a mated pair to be the same type and brand, or listed as compatible, because cross-mating look-alikes is a leading cause of hot spots and PV fires. Use the correct crimp tool, never pull connectors apart while the array is producing current, and use the release tool to unlock them.",
+   "faqs": [
+    {
+     "q": "Is the male MC4 connector positive or negative?",
+     "a": "By common convention the male MC4 housing is on the negative lead and the female housing is on the positive lead. Always check the panel markings."
+    },
+    {
+     "q": "Can I mix MC4 connector brands?",
+     "a": "NEC 690.33 requires mated connectors to be the same manufacturer and type, or listed as compatible. Mixing look-alikes can cause overheating."
+    },
+    {
+     "q": "What size wire is used with MC4 connectors?",
+     "a": "Usually 10 or 12 AWG PV wire, or 4 to 6 mm² PV1-F cable, matched to the connector contact size."
+    }
+   ]
+  }
+ }
+]

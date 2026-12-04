@@ -1,0 +1,723 @@
+{
+ "master": [
+  {
+   "size": "28",
+   "unit": "AWG",
+   "slug": "28-awg-wire-specs",
+   "cmil": 160,
+   "mm2": 0.081,
+   "solid_in": 0.0126,
+   "str_n": 7,
+   "str_in": 0.014,
+   "cu": null,
+   "al": null,
+   "iec": 0.5
+  },
+  {
+   "size": "26",
+   "unit": "AWG",
+   "slug": "26-awg-wire-specs",
+   "cmil": 254,
+   "mm2": 0.129,
+   "solid_in": 0.0159,
+   "str_n": 7,
+   "str_in": 0.018,
+   "cu": null,
+   "al": null,
+   "iec": 0.5
+  },
+  {
+   "size": "24",
+   "unit": "AWG",
+   "slug": "24-awg-wire-specs",
+   "cmil": 404,
+   "mm2": 0.205,
+   "solid_in": 0.0201,
+   "str_n": 7,
+   "str_in": 0.023,
+   "cu": null,
+   "al": null,
+   "iec": 0.5
+  },
+  {
+   "size": "22",
+   "unit": "AWG",
+   "slug": "22-awg-wire-specs",
+   "cmil": 642,
+   "mm2": 0.326,
+   "solid_in": 0.0253,
+   "str_n": 7,
+   "str_in": 0.029,
+   "cu": null,
+   "al": null,
+   "iec": 0.5
+  },
+  {
+   "size": "20",
+   "unit": "AWG",
+   "slug": "20-awg-wire-specs",
+   "cmil": 1022,
+   "mm2": 0.518,
+   "solid_in": 0.032,
+   "str_n": 7,
+   "str_in": 0.036,
+   "cu": null,
+   "al": null,
+   "iec": 0.5
+  },
+  {
+   "size": "18",
+   "unit": "AWG",
+   "slug": "18-awg-wire-specs",
+   "cmil": 1624,
+   "mm2": 0.823,
+   "solid_in": 0.0403,
+   "str_n": 7,
+   "str_in": 0.046,
+   "cu": null,
+   "al": null,
+   "iec": 0.75
+  },
+  {
+   "size": "16",
+   "unit": "AWG",
+   "slug": "16-awg-wire-specs",
+   "cmil": 2583,
+   "mm2": 1.309,
+   "solid_in": 0.0508,
+   "str_n": 7,
+   "str_in": 0.058,
+   "cu": null,
+   "al": null,
+   "iec": 1.5
+  },
+  {
+   "size": "14",
+   "unit": "AWG",
+   "slug": "14-awg-wire-specs",
+   "cmil": 4107,
+   "mm2": 2.081,
+   "solid_in": 0.0641,
+   "str_n": 7,
+   "str_in": 0.073,
+   "cu": [
+    15,
+    20,
+    25
+   ],
+   "al": null,
+   "iec": 2.5
+  },
+  {
+   "size": "12",
+   "unit": "AWG",
+   "slug": "12-awg-wire-specs",
+   "cmil": 6530,
+   "mm2": 3.309,
+   "solid_in": 0.0808,
+   "str_n": 7,
+   "str_in": 0.092,
+   "cu": [
+    20,
+    25,
+    30
+   ],
+   "al": [
+    15,
+    20,
+    25
+   ],
+   "iec": 4
+  },
+  {
+   "size": "10",
+   "unit": "AWG",
+   "slug": "10-awg-wire-specs",
+   "cmil": 10383,
+   "mm2": 5.261,
+   "solid_in": 0.1019,
+   "str_n": 7,
+   "str_in": 0.116,
+   "cu": [
+    30,
+    35,
+    40
+   ],
+   "al": [
+    25,
+    30,
+    35
+   ],
+   "iec": 6
+  },
+  {
+   "size": "8",
+   "unit": "AWG",
+   "slug": "8-awg-wire-specs",
+   "cmil": 16510,
+   "mm2": 8.366,
+   "solid_in": 0.1285,
+   "str_n": 7,
+   "str_in": 0.146,
+   "cu": [
+    40,
+    50,
+    55
+   ],
+   "al": [
+    35,
+    40,
+    45
+   ],
+   "iec": 10
+  },
+  {
+   "size": "6",
+   "unit": "AWG",
+   "slug": "6-awg-wire-specs",
+   "cmil": 26251,
+   "mm2": 13.302,
+   "solid_in": 0.162,
+   "str_n": 7,
+   "str_in": 0.184,
+   "cu": [
+    55,
+    65,
+    75
+   ],
+   "al": [
+    40,
+    50,
+    55
+   ],
+   "iec": 16
+  },
+  {
+   "size": "4",
+   "unit": "AWG",
+   "slug": "4-awg-wire-specs",
+   "cmil": 41741,
+   "mm2": 21.151,
+   "solid_in": 0.2043,
+   "str_n": 7,
+   "str_in": 0.232,
+   "cu": [
+    70,
+    85,
+    95
+   ],
+   "al": [
+    55,
+    65,
+    75
+   ],
+   "iec": 25
+  },
+  {
+   "size": "3",
+   "unit": "AWG",
+   "slug": "3-awg-wire-specs",
+   "cmil": 52635,
+   "mm2": 26.67,
+   "solid_in": 0.2294,
+   "str_n": 7,
+   "str_in": 0.26,
+   "cu": [
+    85,
+    100,
+    115
+   ],
+   "al": [
+    65,
+    75,
+    85
+   ],
+   "iec": 25
+  },
+  {
+   "size": "2",
+   "unit": "AWG",
+   "slug": "2-awg-wire-specs",
+   "cmil": 66371,
+   "mm2": 33.631,
+   "solid_in": 0.2576,
+   "str_n": 7,
+   "str_in": 0.292,
+   "cu": [
+    95,
+    115,
+    130
+   ],
+   "al": [
+    75,
+    90,
+    100
+   ],
+   "iec": 35
+  },
+  {
+   "size": "1",
+   "unit": "AWG",
+   "slug": "1-awg-wire-specs",
+   "cmil": 83693,
+   "mm2": 42.408,
+   "solid_in": 0.2893,
+   "str_n": 19,
+   "str_in": 0.332,
+   "cu": [
+    110,
+    130,
+    145
+   ],
+   "al": [
+    85,
+    100,
+    115
+   ],
+   "iec": 50
+  },
+  {
+   "size": "1/0",
+   "unit": "AWG",
+   "slug": "0-awg-wire-specs",
+   "cmil": 105535,
+   "mm2": 53.475,
+   "solid_in": 0.3249,
+   "str_n": 19,
+   "str_in": 0.372,
+   "cu": [
+    125,
+    150,
+    170
+   ],
+   "al": [
+    100,
+    120,
+    135
+   ],
+   "iec": 50
+  },
+  {
+   "size": "2/0",
+   "unit": "AWG",
+   "slug": "00-awg-wire-specs",
+   "cmil": 133077,
+   "mm2": 67.431,
+   "solid_in": 0.3648,
+   "str_n": 19,
+   "str_in": 0.418,
+   "cu": [
+    145,
+    175,
+    195
+   ],
+   "al": [
+    115,
+    135,
+    150
+   ],
+   "iec": 70
+  },
+  {
+   "size": "3/0",
+   "unit": "AWG",
+   "slug": "000-awg-wire-specs",
+   "cmil": 167806,
+   "mm2": 85.029,
+   "solid_in": 0.4096,
+   "str_n": 19,
+   "str_in": 0.47,
+   "cu": [
+    165,
+    200,
+    225
+   ],
+   "al": [
+    130,
+    155,
+    175
+   ],
+   "iec": 95
+  },
+  {
+   "size": "4/0",
+   "unit": "AWG",
+   "slug": "0000-awg-wire-specs",
+   "cmil": 211600,
+   "mm2": 107.219,
+   "solid_in": 0.46,
+   "str_n": 19,
+   "str_in": 0.528,
+   "cu": [
+    195,
+    230,
+    260
+   ],
+   "al": [
+    150,
+    180,
+    205
+   ],
+   "iec": 120
+  },
+  {
+   "size": "250",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 250000,
+   "mm2": 126.7,
+   "solid_in": null,
+   "str_n": 37,
+   "str_in": 0.575,
+   "cu": [
+    215,
+    255,
+    290
+   ],
+   "al": [
+    170,
+    205,
+    230
+   ],
+   "iec": 120
+  },
+  {
+   "size": "300",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 300000,
+   "mm2": 152.0,
+   "solid_in": null,
+   "str_n": 37,
+   "str_in": 0.63,
+   "cu": [
+    240,
+    285,
+    320
+   ],
+   "al": [
+    195,
+    230,
+    260
+   ],
+   "iec": 150
+  },
+  {
+   "size": "350",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 350000,
+   "mm2": 177.3,
+   "solid_in": null,
+   "str_n": 37,
+   "str_in": 0.681,
+   "cu": [
+    260,
+    310,
+    350
+   ],
+   "al": [
+    210,
+    250,
+    280
+   ],
+   "iec": 185
+  },
+  {
+   "size": "400",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 400000,
+   "mm2": 202.7,
+   "solid_in": null,
+   "str_n": 37,
+   "str_in": 0.728,
+   "cu": [
+    280,
+    335,
+    380
+   ],
+   "al": [
+    225,
+    270,
+    305
+   ],
+   "iec": 185
+  },
+  {
+   "size": "500",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 500000,
+   "mm2": 253.4,
+   "solid_in": null,
+   "str_n": 37,
+   "str_in": 0.813,
+   "cu": [
+    320,
+    380,
+    430
+   ],
+   "al": [
+    260,
+    310,
+    350
+   ],
+   "iec": 240
+  },
+  {
+   "size": "600",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 600000,
+   "mm2": 304.0,
+   "solid_in": null,
+   "str_n": 61,
+   "str_in": 0.893,
+   "cu": [
+    350,
+    420,
+    475
+   ],
+   "al": [
+    285,
+    340,
+    385
+   ],
+   "iec": 300
+  },
+  {
+   "size": "700",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 700000,
+   "mm2": 354.7,
+   "solid_in": null,
+   "str_n": 61,
+   "str_in": 0.964,
+   "cu": [
+    385,
+    460,
+    520
+   ],
+   "al": [
+    315,
+    375,
+    425
+   ],
+   "iec": 400
+  },
+  {
+   "size": "750",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 750000,
+   "mm2": 380.0,
+   "solid_in": null,
+   "str_n": 61,
+   "str_in": 0.998,
+   "cu": [
+    400,
+    475,
+    535
+   ],
+   "al": [
+    320,
+    385,
+    435
+   ],
+   "iec": 400
+  },
+  {
+   "size": "800",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 800000,
+   "mm2": 405.4,
+   "solid_in": null,
+   "str_n": 61,
+   "str_in": 1.03,
+   "cu": [
+    410,
+    490,
+    555
+   ],
+   "al": [
+    330,
+    395,
+    445
+   ],
+   "iec": 400
+  },
+  {
+   "size": "900",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 900000,
+   "mm2": 456.0,
+   "solid_in": null,
+   "str_n": 61,
+   "str_in": 1.09,
+   "cu": [
+    435,
+    520,
+    585
+   ],
+   "al": [
+    355,
+    425,
+    480
+   ],
+   "iec": 500
+  },
+  {
+   "size": "1000",
+   "unit": "kcmil",
+   "slug": null,
+   "cmil": 1000000,
+   "mm2": 506.7,
+   "solid_in": null,
+   "str_n": 61,
+   "str_in": 1.15,
+   "cu": [
+    455,
+    545,
+    615
+   ],
+   "al": [
+    375,
+    445,
+    500
+   ],
+   "iec": 500
+  }
+ ],
+ "iec_to_awg": [
+  {
+   "mm2": 0.5,
+   "cmil": 987,
+   "nearest": "20 AWG",
+   "next_larger": "20 AWG"
+  },
+  {
+   "mm2": 0.75,
+   "cmil": 1480,
+   "nearest": "18 AWG",
+   "next_larger": "18 AWG"
+  },
+  {
+   "mm2": 1,
+   "cmil": 1974,
+   "nearest": "18 AWG",
+   "next_larger": "16 AWG"
+  },
+  {
+   "mm2": 1.5,
+   "cmil": 2960,
+   "nearest": "16 AWG",
+   "next_larger": "14 AWG"
+  },
+  {
+   "mm2": 2.5,
+   "cmil": 4934,
+   "nearest": "14 AWG",
+   "next_larger": "12 AWG"
+  },
+  {
+   "mm2": 4,
+   "cmil": 7894,
+   "nearest": "12 AWG",
+   "next_larger": "10 AWG"
+  },
+  {
+   "mm2": 6,
+   "cmil": 11841,
+   "nearest": "10 AWG",
+   "next_larger": "8 AWG"
+  },
+  {
+   "mm2": 10,
+   "cmil": 19735,
+   "nearest": "8 AWG",
+   "next_larger": "6 AWG"
+  },
+  {
+   "mm2": 16,
+   "cmil": 31576,
+   "nearest": "6 AWG",
+   "next_larger": "4 AWG"
+  },
+  {
+   "mm2": 25,
+   "cmil": 49338,
+   "nearest": "3 AWG",
+   "next_larger": "3 AWG"
+  },
+  {
+   "mm2": 35,
+   "cmil": 69073,
+   "nearest": "2 AWG",
+   "next_larger": "1 AWG"
+  },
+  {
+   "mm2": 50,
+   "cmil": 98676,
+   "nearest": "1/0 AWG",
+   "next_larger": "1/0 AWG"
+  },
+  {
+   "mm2": 70,
+   "cmil": 138147,
+   "nearest": "2/0 AWG",
+   "next_larger": "3/0 AWG"
+  },
+  {
+   "mm2": 95,
+   "cmil": 187485,
+   "nearest": "3/0 AWG",
+   "next_larger": "4/0 AWG"
+  },
+  {
+   "mm2": 120,
+   "cmil": 236823,
+   "nearest": "250 kcmil",
+   "next_larger": "250 kcmil"
+  },
+  {
+   "mm2": 150,
+   "cmil": 296029,
+   "nearest": "300 kcmil",
+   "next_larger": "300 kcmil"
+  },
+  {
+   "mm2": 185,
+   "cmil": 365102,
+   "nearest": "350 kcmil",
+   "next_larger": "400 kcmil"
+  },
+  {
+   "mm2": 240,
+   "cmil": 473646,
+   "nearest": "500 kcmil",
+   "next_larger": "500 kcmil"
+  },
+  {
+   "mm2": 300,
+   "cmil": 592058,
+   "nearest": "600 kcmil",
+   "next_larger": "600 kcmil"
+  },
+  {
+   "mm2": 400,
+   "cmil": 789410,
+   "nearest": "800 kcmil",
+   "next_larger": "800 kcmil"
+  },
+  {
+   "mm2": 500,
+   "cmil": 986762,
+   "nearest": "1000 kcmil",
+   "next_larger": "1000 kcmil"
+  }
+ ]
+}
