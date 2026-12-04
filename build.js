@@ -236,12 +236,26 @@ const UTIL_BAR = `<p>
 const AD_TOP = `<!-- AD_SLOT_TOP -->
 <hr>
 <div align="center" id="ad-top" style="min-height:100px; margin:10px 0;">
-<!-- PASTE ADSTERRA NATIVE BANNER CODE HERE -->
+<!-- AD_CODE_START -->
+<script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/65f235406828826e1dde5d5ff74b450c"></script>
+<div id="container-65f235406828826e1dde5d5ff74b450c"></div>
+<!-- AD_CODE_END -->
 </div>
 <hr>`;
 const AD_MID = `<!-- AD_SLOT_MID -->
 <div align="center" id="ad-mid" style="min-height:250px; margin:16px 0;">
-<!-- PASTE ADSTERRA 300x250 DISPLAY BANNER CODE HERE -->
+<!-- AD_CODE_START -->
+<script>
+  atOptions = {
+    'key' : '317badf1f9fdc80321195acefcf10a9c',
+    'format' : 'iframe',
+    'height' : 250,
+    'width' : 300,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bicea.org/22/317badf1f9fdc80321195acefcf10a9c"></script>
+<!-- AD_CODE_END -->
 </div>`;
 const AD_BOTTOM = `<!-- AD_SLOT_BOTTOM -->
 <div align="center" id="ad-bottom" style="min-height:90px; margin:16px 0;">
