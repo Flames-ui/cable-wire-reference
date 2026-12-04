@@ -26,7 +26,7 @@ const link = (p, label) => `<a href="${url(p)}">${esc(label || p.name)}</a>`;
 const amp = (v) => (v == null ? 'N/A' : v + 'A');
 // HTML5 optional end tags (</td>, </th>, </tr>) omitted to stay under 25KB
 const td = (cells, th) => '<tr>' + cells.map((c) => `<${th ? 'th' : 'td'}>${c}`).join('');
-const table = (head, rows) => `<table border="1" cellpadding="5" cellspacing="0">\n${td(head, true)}\n${rows.map((r) => td(r)).join('\n')}\n</table>`;
+const table = (head, rows) => `<table border="1" cellpadding="3" cellspacing="0" style="width:100%; max-width:100%; border-collapse:collapse; font-size:clamp(10px, 2.9vw, 16px); overflow-wrap:break-word;">\n${td(head, true)}\n${rows.map((r) => td(r)).join('\n')}\n</table>`;
 const kv = (pairs) => table(['Spec', 'Value'], pairs.map(([a, b]) => [esc(a), esc(b)]));
 
 // ---------- related pages (always 6) ----------
@@ -140,11 +140,11 @@ function plug(std, x) {
 }
 function rj45Svg(stds, label) {
   const w = stds.length * 190;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="140" viewBox="0 0 ${w} 140" role="img" aria-label="${label}" font-family="Arial" font-size="11"><title>${label}</title>${stds.map((s, i) => plug(s, i * 190)).join('')}<text x="${w / 2}" y="135" text-anchor="middle" font-size="9">Contacts up, clip facing down, cable toward you; pin 1 on the left</text></svg>`;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="140" viewBox="0 0 ${w} 140" style="max-width:100%; height:auto;" role="img" aria-label="${label}" font-family="Arial" font-size="11"><title>${label}</title>${stds.map((s, i) => plug(s, i * 190)).join('')}<text x="${w / 2}" y="135" text-anchor="middle" font-size="9">Contacts up, clip facing down, cable toward you; pin 1 on the left</text></svg>`;
 }
 function usbcSvg() {
   const top = ref.usbc_sym.map((r) => [r[0], r[1]]), bot = ref.usbc_sym.map((r) => [r[3], r[2]]).reverse().reverse();
-  let s = `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150" role="img" aria-label="USB-C 24-pin receptacle pinout diagram" font-family="Arial" font-size="7" text-anchor="middle"><title>USB-C 24-pin receptacle pinout, A1-A12 top row, B12-B1 bottom row</title><rect x="10" y="30" width="440" height="90" rx="45" fill="none" stroke="#000" stroke-width="2"/><rect x="40" y="68" width="380" height="14" fill="#ccc"/>`;
+  let s = `<svg xmlns="http://www.w3.org/2000/svg" width="460" height="150" viewBox="0 0 460 150" style="max-width:100%; height:auto;" role="img" aria-label="USB-C 24-pin receptacle pinout diagram" font-family="Arial" font-size="7" text-anchor="middle"><title>USB-C 24-pin receptacle pinout, A1-A12 top row, B12-B1 bottom row</title><rect x="10" y="30" width="440" height="90" rx="45" fill="none" stroke="#000" stroke-width="2"/><rect x="40" y="68" width="380" height="14" fill="#ccc"/>`;
   for (let i = 0; i < 12; i++) {
     const x = 52 + i * 32;
     s += `<rect x="${x - 6}" y="52" width="12" height="16" fill="#c90"/><text x="${x}" y="48">${top[i][0]}</text><text x="${x}" y="22">${top[i][1]}</text>`;
@@ -292,7 +292,7 @@ function page({ p, c, pageUrl, body, isHome }) {
 <p><a href="${BASE}"><img src="${BASE}favicon.svg" width="32" height="32" alt="${SITE} logo" align="absmiddle"> <b>${SITE}</b></a></p>
 ${isHome ? '' : `<p><a href="${BASE}">[&larr; Back to ${SITE} Master Cable Cheat Sheet]</a></p>\n`}${UTIL_BAR}
 <h1>${esc(isHome ? SITE + ': Master Cable & Wire Cheat Sheet (US / NEC)' : p.name)}</h1>
-<table border="1" cellpadding="8" cellspacing="0"><tr><td><b>Quick Answer: ${esc(c.quick_answer)}</b></td></tr></table>
+<table border="1" cellpadding="8" cellspacing="0" style="width:100%; max-width:100%; border-collapse:collapse; overflow-wrap:anywhere;"><tr><td><b>Quick Answer: ${esc(c.quick_answer)}</b></td></tr></table>
 ${AD_TOP}
 ${body}
 ${AD_MID}
