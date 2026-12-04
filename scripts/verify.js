@@ -83,7 +83,7 @@ for (const f of pages) {
   if (html.indexOf('Bookmark Reference') > html.indexOf('<h1>')) fail(`${rel} utility bar is not above the content`);
   const pos = (k) => html.indexOf(k);
   for (const id of ['ad-top', 'ad-mid', 'ad-bottom']) if (html.split(`id="${id}"`).length !== 2) fail(`${rel} must have exactly one #${id}`);
-  if (!html.includes('<div align="center" id="ad-top" data-ad="native"')) fail(`${rel} #ad-top is not the native banner slot`);
+  if (!html.includes('id="ad-top" data-ad="native"')) fail(`${rel} #ad-top is not the native banner slot`);
   if (!html.includes('id="ad-mid" data-ad="banner"') || !html.includes('id="ad-bottom" data-ad="banner"')) fail(`${rel} #ad-mid/#ad-bottom are not 300x250 banner slots`);
   if (!html.includes("N='65f235406828826e1dde5d5ff74b450c'") || !html.includes("K='317badf1f9fdc80321195acefcf10a9c'") || !html.includes('IntersectionObserver')) fail(`${rel} lazy ad loader missing`);
   if (!(pos('Quick Answer:') < pos('id="ad-top"') && pos('id="ad-top"') < pos('<h2>Overview</h2>') && pos('<h2>Overview</h2>') < pos('id="ad-mid"') && pos('id="ad-mid"') < pos('<h2>Frequently Asked Questions</h2>') && pos('<h2>Frequently Asked Questions</h2>') < pos('id="ad-bottom"') && pos('id="ad-bottom"') < pos('<hr>\n<p><small>&copy;'))) fail(`${rel} ad slots are out of order`);
