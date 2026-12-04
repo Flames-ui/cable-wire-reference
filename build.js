@@ -235,12 +235,12 @@ const UTIL_BAR = `<p>
 </p>`;
 const AD_TOP = `<!-- AD_SLOT_TOP -->
 <hr>
-<div align="center" id="ad-top" data-ad="native" style="min-height:100px; margin:10px 0;"></div>
+<div align="center" id="ad-top" data-ad="native" style="clear:both; width:100%; max-width:100%; box-sizing:border-box; overflow:hidden; text-align:center; margin:24px 0; padding:0 4px; min-height:100px;"></div>
 <hr>`;
 const AD_MID = `<!-- AD_SLOT_MID -->
-<div align="center" id="ad-mid" data-ad="banner" style="min-height:250px; margin:16px 0;"></div>`;
+<div align="center" id="ad-mid" data-ad="banner" style="clear:both; width:100%; max-width:100%; box-sizing:border-box; overflow:hidden; text-align:center; margin:24px 0; padding:0 4px; min-height:250px;"></div>`;
 const AD_BOTTOM = `<!-- AD_SLOT_BOTTOM -->
-<div align="center" id="ad-bottom" data-ad="banner" style="min-height:250px; margin:16px 0;"></div>`;
+<div align="center" id="ad-bottom" data-ad="banner" style="clear:both; width:100%; max-width:100%; box-sizing:border-box; overflow:hidden; text-align:center; margin:24px 0; padding:0 4px; min-height:250px;"></div>`;
 const SUBSCRIBE_BOX = `<hr>
 <div align="center" id="subscribe-box">
 <p><b>Get New NEC Ampacity &amp; Pinout Updates:</b> Enter your email to receive alerts when we add new wiring tables and offline reference sheets.</p>
@@ -254,7 +254,7 @@ const SCRIPT = `<script>
 function bookmarkPage(){var m=navigator.platform.toUpperCase().indexOf('MAC')>=0;document.getElementById('action-status').textContent=' Press '+(m?'Cmd+D':'Ctrl+D')+' (or tap browser menu -> Add Bookmark) to save.';}
 function sharePage(){var s=document.getElementById('action-status');if(navigator.share){navigator.share({title:document.title,url:location.href}).catch(function(){});}else if(navigator.clipboard){navigator.clipboard.writeText(location.href).then(function(){s.textContent=' Link copied to clipboard!';});}else{s.textContent=' Copy this link: '+location.href;}}
 ${SUBSCRIBE_URL ? `function submitEmail(e){e.preventDefault();var i=document.getElementById('sub-email'),s=document.getElementById('sub-status');s.textContent=' Saving...';fetch('${SUBSCRIBE_URL}',{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({email:i.value,source:location.href})}).then(function(){s.textContent=' Subscribed! Thanks for joining.';i.value='';}).catch(function(){s.textContent=' Error saving email. Please try again.';});}\n` : ''}(function(){var S='scr'+'ipt',T='sty'+'le',N='65f235406828826e1dde5d5ff74b450c',K='317badf1f9fdc80321195acefcf10a9c';
-function load(el){if(el.getAttribute('data-ad')==='native'){var d=document.createElement('div');d.id='container-'+N;el.appendChild(d);var s=document.createElement(S);s.async=true;s.setAttribute('data-cfasync','false');s.src='https://bicea.org/21/'+N;el.appendChild(s);}else{var f=document.createElement('iframe');f.width='300';f.height='250';f.title='Advertisement';f.setAttribute('scrolling','no');f.setAttribute('frameborder','0');f.style.border='0';f.srcdoc='<!DOCTYPE html><html><head><'+T+'>html,body{margin:0;padding:0;overflow:hidden}</'+T+'></head><body><'+S+'>atOptions={"key":"'+K+'","format":"iframe","height":250,"width":300,"params":{}};</'+S+'><'+S+' data-cfasync="false" src="https://bicea.org/22/'+K+'"></'+S+'></body></html>';el.appendChild(f);}}
+function load(el){if(el.getAttribute('data-ad')==='native'){var d=document.createElement('div');d.id='container-'+N;d.style.width='100%';d.style.maxWidth='100%';d.style.overflow='hidden';el.appendChild(d);var s=document.createElement(S);s.async=true;s.setAttribute('data-cfasync','false');s.src='https://bicea.org/21/'+N;el.appendChild(s);}else{var f=document.createElement('iframe');f.width='300';f.height='250';f.title='Advertisement';f.setAttribute('scrolling','no');f.setAttribute('frameborder','0');f.style.border='0';f.style.display='block';f.style.transformOrigin='0 0';var w=document.createElement('div');w.style.margin='0 auto';w.style.width='300px';w.style.height='250px';w.style.overflow='hidden';w.appendChild(f);var fit=function(){var a=el.clientWidth-8,s=a<300?a/300:1;w.style.width=(300*s)+'px';w.style.height=(250*s)+'px';el.style.minHeight=(250*s)+'px';f.style.transform=s<1?'scale('+s+')':'';};fit();window.addEventListener('resize',fit);f.srcdoc='<!DOCTYPE html><html><head><'+T+'>html,body{margin:0;padding:0;overflow:hidden}</'+T+'></head><body><'+S+'>atOptions={"key":"'+K+'","format":"iframe","height":250,"width":300,"params":{}};</'+S+'><'+S+' data-cfasync="false" src="https://bicea.org/22/'+K+'"></'+S+'></body></html>';el.appendChild(w);}}
 var els=[].slice.call(document.querySelectorAll('[data-ad]'));
 if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){io.unobserve(x.target);load(x.target);}});},{rootMargin:'300px 0px'});els.forEach(function(el){io.observe(el);});}else{els.forEach(load);}})();
 </script>`;
@@ -266,6 +266,7 @@ function page({ p, c, pageUrl, body, isHome }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="google-site-verification" content="Qosq_Tb4LhC5GGCQvW9WuhDphIsk30A_gec3hgm3EyE" />
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(c.description)}">
 <meta name="geo.region" content="US">
