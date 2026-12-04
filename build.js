@@ -266,7 +266,7 @@ function page({ p, c, pageUrl, body, isHome }) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="google-site-verification" content="Qosq_Tb4LhC5GGCQvW9WuhDphIsk30A_gec3hgm3EyE" />
+<meta name="google-site-verification" content="TPdBwSddVhn7c5NyU_bNYVCob-6CyyUWEP79Iuq-ook" />
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(c.description)}">
 <meta name="geo.region" content="US">
