@@ -19,7 +19,7 @@ const internal = (href) => { href = href.split('#')[0]; return href.startsWith(B
 const exists = (href) => fs.existsSync(path.join(DIST, href.slice(BASE.length), href.endsWith('/') ? 'index.html' : ''));
 
 if (pages.length !== 101) fail(`expected 101 pages, found ${pages.length}`);
-for (const f of ['favicon.svg', 'favicon.ico']) if (!fs.existsSync(path.join(DIST, f))) fail(`missing ${f}`);
+for (const f of ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'og-image.png']) if (!fs.existsSync(path.join(DIST, f))) fail(`missing ${f}`);
 const svg = fs.existsSync(path.join(DIST, 'favicon.svg')) ? fs.readFileSync(path.join(DIST, 'favicon.svg'), 'utf8') : '';
 if (!/width="48" height="48"/.test(svg)) fail('favicon.svg is not 48x48');
 
@@ -34,7 +34,9 @@ for (const f of pages) {
   if (kb >= MAX_KB) fail(`${rel} is ${kb.toFixed(1)}KB (limit ${MAX_KB}KB)`);
   const head = (html.match(/<head>([\s\S]*?)<\/head>/) || [])[1] || '';
 
-  // 1. favicon
+  // 1. favicon + social preview
+  if (!head.includes(`<meta property="og:image" content="${BASE}og-image.png">`)) fail(`${rel} missing og:image`);
+  if (!head.includes('<meta name="twitter:card" content="summary_large_image">')) fail(`${rel} missing twitter:card`);
   if (!head.includes(`<link rel="icon" href="${BASE}favicon.svg" type="image/svg+xml">`)) fail(`${rel} missing favicon.svg link`);
   if (!head.includes(`<link rel="icon" href="${BASE}favicon.ico"`)) fail(`${rel} missing favicon.ico link`);
 
@@ -87,7 +89,7 @@ for (const f of pages) {
   else if (html.includes('subscribe-form')) fail(`${rel} has a subscribe form but no endpoint is configured`);
   if (!unesc(t).endsWith(` | ${SITE}`)) fail(`${rel} title missing "| ${SITE}" suffix`);
   if (!html.includes(`&copy; ${YEAR} ${SITE}`)) fail(`${rel} footer missing © ${YEAR} ${SITE}`);
-  if (/<(img|iframe|video|audio)[^>]+src="https?:/i.test(html)) fail(`${rel} loads external media`);
+  for (const m of html.matchAll(/<(?:img|iframe|video|audio)[^>]+src="(https?:[^"]*)"/gi)) if (!m[1].startsWith(BASE)) fail(`${rel} loads external media ${m[1]}`);
 
   // 4. Links: every href internal, absolute and resolving
   const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
@@ -123,4 +125,4 @@ if (locs.length !== 101 || new Set(locs).size !== 101) fail('sitemap does not li
 for (const u of locs) if (!u.startsWith(BASE) || !exists(u)) fail(`sitemap URL does not resolve: ${u}`);
 if (!fs.readFileSync(path.join(DIST, 'robots.txt'), 'utf8').includes(`Sitemap: ${BASE}sitemap.xml`)) fail('robots.txt sitemap line');
 if (errors) { console.error(`${errors} problem(s)`); process.exit(1); }
-console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS | bookmark/share + #ad-top/#ad-mid/#ad-bottom on all | brand ${SITE} | subscribe form ${SUB ? 'ON' : 'OFF (no endpoint yet)'}`);
+console.log(`OK: ${pages.length} pages | favicon.svg + favicon.ico | canonical/hreflang/geo on all | ${titles.size} unique titles, ${descs.size} unique descriptions | Quick Answer + 3 FAQs + TechArticle/FAQPage JSON-LD on all | ${totalLinks} links, 0 broken | homepage -> ${homeLinked} sub-pages, every sub-page -> home + 6 related | largest page ${maxKb.toFixed(1)}KB, zero external CSS/JS | bookmark/share + #ad-top/#ad-mid/#ad-bottom on all | wire logo + og:image on all | brand ${SITE} | subscribe form ${SUB ? 'ON' : 'OFF (no endpoint yet)'}`);

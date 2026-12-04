@@ -273,11 +273,24 @@ function page({ p, c, pageUrl, body, isHome }) {
 <meta name="geo.region" content="US">
 <link rel="icon" href="${BASE}favicon.svg" type="image/svg+xml">
 <link rel="icon" href="${BASE}favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="${BASE}apple-touch-icon.png">
+<meta property="og:type" content="${isHome ? 'website' : 'article'}">
+<meta property="og:site_name" content="${SITE}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(c.description)}">
+<meta property="og:url" content="${pageUrl}">
+<meta property="og:image" content="${BASE}og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${SITE} logo: free US wiring reference charts">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="${BASE}og-image.png">
 <link rel="canonical" href="${pageUrl}">
 <link rel="alternate" hreflang="en-US" href="${pageUrl}">
 <script type="application/ld+json">${jsonld(p, { ...c, title }, pageUrl, isHome)}</script>
 </head>
 <body>
+<p><a href="${BASE}"><img src="${BASE}favicon.svg" width="32" height="32" alt="${SITE} logo" align="absmiddle"> <b>${SITE}</b></a></p>
 ${isHome ? '' : `<p><a href="${BASE}">[&larr; Back to ${SITE} Master Cable Cheat Sheet]</a></p>\n`}${UTIL_BAR}
 <h1>${esc(isHome ? SITE + ': Master Cable & Wire Cheat Sheet (US / NEC)' : p.name)}</h1>
 <table border="1" cellpadding="8" cellspacing="0"><tr><td><b>Quick Answer: ${esc(c.quick_answer)}</b></td></tr></table>
@@ -358,5 +371,5 @@ write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="htt
   [BASE, ...all.map(url)].map((u) => `<url><loc>${u}</loc><lastmod>${BUILD_DATE}</lastmod></url>`).join('\n') + '\n</urlset>\n');
 write('robots.txt', `User-agent: *\nAllow: /\n\nSitemap: ${BASE}sitemap.xml\n`);
 write('.nojekyll', '');
-for (const f of ['favicon.svg', 'favicon.ico']) fs.copyFileSync(path.join(__dirname, 'static', f), path.join(DIST, f));
+for (const f of ['favicon.svg', 'favicon.ico', 'apple-touch-icon.png', 'og-image.png']) fs.copyFileSync(path.join(__dirname, 'static', f), path.join(DIST, f));
 console.log(`Built ${all.length + 1} pages for ${BASE} on ${BUILD_DATE}`);
